@@ -97,3 +97,17 @@
 }
 @media(max-width:480px){.chart-svg-wide{display:none}.chart-svg-narrow{display:block}}
 @media print{.chart-toc,.chart-ranges,.chart-date-label,.chart-data-table,.chart-source-detail,.chart-payload,.chart-svg-narrow{display:none!important}.chart-svg-wide{display:block!important}.has-chart-toc{display:block}.macro-chart{break-inside:avoid}.chart-panel{break-inside:avoid}.chart-content{max-width:none}.chart-detail-link{font-size:10px}.chart-main{padding:0}}
+
+/* Report excerpts use small multiples, with an independent scale per measure. */
+@media (min-width: 1000px) {
+ .macro-chart[data-source-kind="report-excerpt"] .chart-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 28px;
+ }
+ .macro-chart[data-source-kind="report-excerpt"] .chart-svg-wide {display: none}
+ .macro-chart[data-source-kind="report-excerpt"] .chart-svg-narrow {display: block}
+}
+@media print {
+ .macro-chart[data-source-kind="report-excerpt"] .chart-panels {display: block}
+}

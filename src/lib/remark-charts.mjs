@@ -24,6 +24,7 @@ export default function remarkCharts({base=process.env.PAGES_BASE_PATH??'/'}={})
       if(periodEnd(config.range.from,series.frequency)>periodEnd(config.range.to,series.frequency))throw new Error(`Invalid report range: ${id}`);
      }
      if(resolved.panels.some(p=>p.type==='yield-curve')&&!config.selectedPeriod)throw new Error('Report yield curve requires selectedPeriod');
+     if(config.selectedPeriod && (config.selectedPeriod<config.range.from || config.selectedPeriod>config.range.to))throw new Error('Selected observation outside report range');
      found.add(id);
      node.value=renderChartFigure(resolved,{...config,locale,mode:'report',instanceId:`report-chart-${id}`,detailHref:`${base.replace(/\/$/,'')}/${locale==='en'?'en/':''}charts/${resolved.definition.topic}/#${id}`});
     }

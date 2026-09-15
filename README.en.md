@@ -47,6 +47,12 @@ Both languages share chart components, historical observations and data releases
 
 After initialization, an Agent adds or revises observations through standardized batches, retaining releases referenced by earlier reports. Public data sources are labeled Wind and Bloomberg. Data update dates remain distinct from each series’ latest reference period. Definition and methodology links in the indicator explanations describe the concepts separately from the historical data sources.
 
+Report charts cover every Liquidity and high-frequency indicators and US economy subsection, plus the Federal Reserve section: 19 figures for September 11 and 14 for September 5, identical across languages. Treasury curves are pinned to September 10 and September 4 respectively. Historical charts retain an explicit notice that the later database may differ from the report text.
+
+NFIB, job openings, trade and selected employment, housing and ISM components absent from the historical database use report-excerpt charts. Only explicitly quoted observations are plotted; single points do not imply a trend. Immutable releases `report-excerpts-20260905` / `report-excerpts-20260911` do not replace `current.json`. These figures identify their source as report text excerpts and do not link to nonexistent Chart Pages. Their display translations live in `src/data/report-chart-copy.en.mjs`.
+
+See the [report chart acceptance checklist](docs/report-chart-acceptance.md) for manual browser verification.
+
 ## Content and component structure
 
 | Content | Maintenance location |

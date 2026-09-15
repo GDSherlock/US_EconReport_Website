@@ -33,12 +33,24 @@ for(const file of walk(root).filter(f=>f.endsWith('.html'))) {
   if(url.hash)assert.ok(fs.readFileSync(target,'utf8').includes(`id="${decodeURIComponent(url.hash.slice(1))}"`),`Broken anchor ${value}`);
  }
 }
-const home=read(''),latest=read('report/2026-09-11'),old=read('report/2026-09-05');
-for(const html of [home,latest]) {
- assert.ok(!html.includes('class="indicator-explanation"'),'Full indicator guides belong on Chart Pages');
- assert.equal((html.match(/class="macro-chart"/g)??[]).length,3);
- assert.equal((html.match(/class="chart-svg-narrow"/g)??[]).length,3,'Stale cached report graphics');
- assert.ok(!html.includes('<!-- chart:'),'Unrendered report marker');
+// Verify every authored embed instead of a fixed count for one issue.
+for(const date of ['2026-09-11','2026-09-05'])for(const locale of ['zh','en']) {
+ const prefix=locale==='en'?'en/':'';
+ const source=fs.readFileSync(`src/content/reports/${prefix}${date}.md`,'utf8');
+ const expected=[...source.matchAll(/<!-- chart: ([a-z0-9-]+) -->/g)].map(m=>m[1]);
+ const routes=[`${prefix}report/${date}`,...date==='2026-09-11'?[prefix]:[]];
+ for(const route of routes){
+  const html=read(route);
+  assert.ok(!html.includes('class="indicator-explanation"'),'Full guides belong on Chart Pages');
+  assert.deepEqual([...html.matchAll(/data-chart-id="([^"]+)"/g)].map(m=>m[1]),expected,`${route}: report chart coverage/order`);
+  assert.ok(!html.includes('<!-- chart:'),'Unrendered report marker');
+  assert.ok(!html.includes('No observations available')&&!html.includes('暂无可用观测'),`${route}: empty chart`);
+  const panelCount=(html.match(/class="chart-panel"/g)??[]).length;
+  assert.equal((html.match(/class="chart-svg-narrow"/g)??[]).length,panelCount,'Missing narrow SVG');
+  const curve=html.match(/<figure[^>]*data-chart-id="yield-curve"[\s\S]*?<\/figure>/)?.[0];
+  assert.ok(curve?.includes(date==='2026-09-11'?'2026-09-10':'2026-09-04'),'Wrong curve date');
+  assert.equal((curve.match(/<tbody>[\s\S]*?<\/tbody>/g)??[]).length,1);
+  assert.equal((curve.match(/<th scope="row">/g)??[]).length,12,'Curve must include all 12 tenors');
+ }
 }
-assert.equal((old.match(/class="macro-chart"/g)??[]).length,0);
-console.log(`Verified 8 chart routes, all local targets, report embeds, narrow SVGs and base ${base}`);
+console.log(`Verified chart routes, local targets, all bilingual report embeds, curves, narrow SVGs and base ${base}`);

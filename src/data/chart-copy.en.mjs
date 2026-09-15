@@ -1,3 +1,4 @@
+import reportChartCopy from './report-chart-copy.en.mjs';
 // Display-only translations. Never alter the immutable data objects or numeric units.
 const pairs=`金融流动性规模|Financial liquidity
 按工作簿口径：美联储负债 − TGA − 逆回购。该口径是研究用代理指标。|Federal Reserve liabilities minus TGA and reverse repos; a research proxy.
@@ -113,7 +114,7 @@ VIX 指数|VIX index
 全部按“1美元兑多少外币”报价；数值上升表示美元相对该货币升值。不同货币分别使用自己的纵轴。|All quotes are foreign currency units per US dollar. An increase means dollar appreciation. Each currency has its own vertical scale.
 美元兑其他欧洲货币|US dollar against other European currencies
 美元兑其他亚洲与美洲货币|US dollar against other Asian and American currencies`;
-export const chartCopyEn=Object.fromEntries(pairs.split('\n').map(line=>line.split('|')));
+export const chartCopyEn={...Object.fromEntries(pairs.split('\n').map(line=>line.split('|'))),...reportChartCopy};
 for (const n of [1,2,3,6]) chartCopyEn[`美国国债 ${n}个月`]=`US Treasury ${n}-month`;
 for (const n of [1,2,3,5,7,10,20,30]) chartCopyEn[`美国国债 ${n}年`]=`US Treasury ${n}-year`;
 for (const n of [1,3,5]) chartCopyEn[`${n}年通胀预期中位数`]=`${n}-year median inflation expectation`;
