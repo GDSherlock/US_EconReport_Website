@@ -21,6 +21,14 @@ for(const topic of topics) {
 function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.join(dir,e.name)]);}
 for(const file of walk(root).filter(f=>f.endsWith('.html'))) {
  const html=fs.readFileSync(file,'utf8');
+ for(const match of html.matchAll(/<script type="application\/json" class="chart-payload">(.*?)<\/script>/gs)){
+  const descriptor=JSON.parse(match[1]);if(!descriptor.src)continue;
+  assert.ok(descriptor.src.startsWith(base),'Chart data URL missing base');
+  const payload=JSON.parse(fs.readFileSync(path.join(root,descriptor.src.slice(base.length)),'utf8'));
+  assert.ok(payload.definition.chartId&&payload.panels.length,'Invalid deferred chart data');
+  assert.deepEqual(payload.sources,[],'Private source locators must not be shipped');
+ }
+
  for(const match of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
   const value=match[1].replaceAll('&amp;','&');
   if(!value.startsWith('/')||value.startsWith('//'))continue;

@@ -1,19 +1,36 @@
 import { renderPanels, formatValue, displayUnit } from '../lib/chart-render.mjs';
 import { selectRange, curveDates, periodTime } from '../lib/chart-geometry.mjs';
 
-document.querySelectorAll<HTMLElement>('.macro-chart[data-mode="page"]').forEach(figure => {
+async function initializeChart(figure: HTMLElement) {
  const payload=figure.querySelector('.chart-payload');
  if (!payload?.textContent) return;
  const locale=figure.dataset.locale??'zh';
- const data=JSON.parse(payload.textContent);
+ const descriptor=JSON.parse(payload.textContent);
+ const controls=figure.querySelectorAll<HTMLButtonElement|HTMLSelectElement>('button, select');
+ controls.forEach(control=>control.disabled=true);
+ let data;
+ try {
+  if(descriptor.src){
+   const response=await fetch(descriptor.src);
+   if(!response.ok)throw new Error('Chart data unavailable');
+   data=await response.json();
+  }else data=descriptor;
+ }catch{
+  const message=document.createElement('p');
+  message.className='chart-method';message.setAttribute('role','status');
+  message.textContent=locale==='en'?'Historical controls are unavailable. Refresh to retry.':'历史数据暂未加载，刷新页面可重试。';
+  figure.append(message);return;
+ }
+ controls.forEach(control=>control.disabled=false);
  let range=data.definition.defaultRange;
  const curve=data.panels.find((p: any)=>p.type==='yield-curve');
  let selectedPeriod=curve?curveDates(curve).at(-1):undefined;
+ let selectedPanel=data.definition.selectablePanels?0:undefined;
  let lastWidth=0;
  const update=()=>{
   const width=Math.max(280,Math.round(figure.clientWidth));
   const container=figure.querySelector<HTMLElement>('.chart-panels')!;
-  container.innerHTML=renderPanels(data,{locale,range,selectedPeriod,instanceId:figure.id,width});
+  container.innerHTML=renderPanels(data,{locale,range,selectedPeriod,selectedPanel,instanceId:figure.id,width});
   lastWidth=width;
  };
  figure.querySelectorAll<HTMLButtonElement>('[data-range]').forEach(button=>button.addEventListener('click',()=>{
@@ -21,6 +38,9 @@ document.querySelectorAll<HTMLElement>('.macro-chart[data-mode="page"]').forEach
   figure.querySelectorAll('[data-range]').forEach(el=>el.setAttribute('aria-pressed',String(el===button)));
   update();
  }));
+ figure.querySelector<HTMLSelectElement>('[data-panel-select]')?.addEventListener('change',event=>{
+  selectedPanel=Number((event.target as HTMLSelectElement).value);update();
+ });
  figure.querySelector<HTMLSelectElement>('[data-curve-date]')?.addEventListener('change',event=>{
   selectedPeriod=(event.target as HTMLSelectElement).value;update();
  });
@@ -47,4 +67,14 @@ document.querySelectorAll<HTMLElement>('.macro-chart[data-mode="page"]').forEach
   const readout=section.querySelector('.chart-readout');if(readout)readout.textContent=text;
  });
  new ResizeObserver(()=>{if(Math.abs(figure.clientWidth-lastWidth)>5)update();}).observe(figure);
-});
+}
+// Default figures and their tables are already rendered; fetch full histories near the viewport.
+const figures=document.querySelectorAll<HTMLElement>('.macro-chart[data-mode="page"]');
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>{
+  for(const entry of entries)if(entry.isIntersecting){
+   observer.unobserve(entry.target);void initializeChart(entry.target as HTMLElement);
+  }
+ },{rootMargin:'600px'});
+ figures.forEach(figure=>observer.observe(figure));
+}else figures.forEach(figure=>void initializeChart(figure));

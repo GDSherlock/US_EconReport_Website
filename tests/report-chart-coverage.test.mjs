@@ -42,5 +42,5 @@ test('excerpt data preserve negative trade balances and reported job-opening uni
  const jobs=resolveChart(DATA_ROOT,release,'job-openings');
  assert.equal(jobs.panels[0].series[0].points.at(-1).value,727.1);
  assert.equal(jobs.panels[0].unit,'万人');
- assert.equal(readRelease().releaseId,'international-20260911','Report excerpts must not replace the chart-page release');
+ assert.ok(!Object.keys(readRelease().series).some(id=>id.startsWith('excerpt-')),'Report excerpts must not replace historical chart-page series');
 });

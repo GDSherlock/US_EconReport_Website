@@ -18,7 +18,7 @@ for(const route of ['', 'archive','contact','charts',...topics.map(t=>'charts/'+
  }
  const pending=en.includes('class="translation-pending"');
  if(pending){assert.ok(en.includes('noindex,follow'));assert.ok(!en.includes('class="report-article"'));continue;}
- const payloads=html=>[...html.matchAll(/<script type="application\/json" class="chart-payload">(.*?)<\/script>/gs)].map(m=>JSON.parse(m[1]));
+ const payloads=html=>[...html.matchAll(/<script type="application\/json" class="chart-payload">(.*?)<\/script>/gs)].map(m=>{const value=JSON.parse(m[1]);return value.src?JSON.parse(fs.readFileSync(path.join(root,new URL(value.src,'https://example.org').pathname.slice(base.length)),'utf8')):value;});
  const a=payloads(zh),b=payloads(en);
  assert.equal(a.length,b.length,`${route}: chart count`);
  a.forEach((c,i)=>{

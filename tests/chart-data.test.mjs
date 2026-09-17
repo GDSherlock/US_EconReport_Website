@@ -61,3 +61,8 @@ test('revisions preserve old release and chart definition, dry run is read only,
   assert.throws(()=>resolveChart(root,'a','test-chart'),/hash/i);
  } finally { fs.rmSync(root,{recursive:true,force:true}); }
 });
+test('annual source weights retain annual periods rather than fabricated monthly observations',()=>{
+ const s={...series(),frequency:'annual',points:[point('2023',13.743),point('2024',13.698)]};
+ assert.doesNotThrow(()=>validateSeries(s,'2026-09-11'));
+ assert.throws(()=>validateSeries({...s,points:[point('2026',13)]},'2026-09-11'),/future/);
+});

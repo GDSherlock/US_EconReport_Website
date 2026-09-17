@@ -1,0 +1,1 @@
+{"chartId":"bank-assets","version":1,"title":"存款机构资产","topic":"liquidity","defaultRange":"5y","selectablePanels":false,"note":"机构总资产口径与美联储负债不同，不能替代用于净流动性公式。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。","panels":[{"title":"存款机构总资产","type":"line","unit":"亿美元","seriesIds":["depository-assets"],"derive":null}]}

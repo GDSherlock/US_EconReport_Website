@@ -1,9 +1,10 @@
+import {expansionGuides} from '../data/macro-expansion-guides.mjs';
 import {indicatorGuides} from '../data/indicator-guides.mjs';
 
 import {indicatorGuidesEn} from '../data/indicator-guides.en.mjs';
 
 export function getIndicatorGuide(chartId,locale='zh') {
- const guide=(locale==='en'?indicatorGuidesEn:indicatorGuides)[chartId];
+ const guide=(locale==='en'?indicatorGuidesEn:indicatorGuides)[chartId]??expansionGuides[locale==='en'?'en':'zh'][chartId];
  if(!guide)throw new Error(`Missing indicator explanation: ${chartId}`);
  return guide;
 }

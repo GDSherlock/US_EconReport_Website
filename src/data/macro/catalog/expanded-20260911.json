@@ -1,0 +1,6239 @@
+{
+  "releaseId": "expanded-20260911",
+  "sourceEdition": "2026-09-11",
+  "series": [
+    {
+      "seriesId": "fed-liabilities",
+      "name": "美联储负债",
+      "unit": "百万美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-09",
+      "observations": 1106,
+      "missing": 0,
+      "chartIds": [
+        "net-liquidity",
+        "liquidity-components",
+        "liquidity-weekly-change"
+      ]
+    },
+    {
+      "seriesId": "tga",
+      "name": "财政部一般账户（TGA）",
+      "unit": "百万美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-09",
+      "observations": 1106,
+      "missing": 0,
+      "chartIds": [
+        "net-liquidity",
+        "liquidity-components",
+        "liquidity-weekly-change"
+      ]
+    },
+    {
+      "seriesId": "reverse-repo",
+      "name": "逆回购",
+      "unit": "百万美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-09",
+      "observations": 1106,
+      "missing": 0,
+      "chartIds": [
+        "net-liquidity",
+        "liquidity-components",
+        "liquidity-weekly-change"
+      ]
+    },
+    {
+      "seriesId": "sofr",
+      "name": "SOFR",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-11",
+      "observations": 437,
+      "missing": 0,
+      "chartIds": [
+        "sofr-ois"
+      ]
+    },
+    {
+      "seriesId": "ois",
+      "name": "OIS",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-11",
+      "observations": 437,
+      "missing": 0,
+      "chartIds": [
+        "sofr-ois"
+      ],
+      "qualityStatus": "disputed",
+      "disputedPeriods": [
+        "2026-09-04"
+      ]
+    },
+    {
+      "seriesId": "treasury-1m",
+      "name": "美国国债 1个月",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6280,
+      "missing": 0,
+      "chartIds": [
+        "yield-curve"
+      ]
+    },
+    {
+      "seriesId": "treasury-2m",
+      "name": "美国国债 2个月",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 1975,
+      "missing": 0,
+      "chartIds": [
+        "yield-curve"
+      ]
+    },
+    {
+      "seriesId": "treasury-3m",
+      "name": "美国国债 3个月",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6673,
+      "missing": 3,
+      "chartIds": [
+        "yield-curve",
+        "additional-term-spreads"
+      ]
+    },
+    {
+      "seriesId": "treasury-6m",
+      "name": "美国国债 6个月",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6676,
+      "missing": 0,
+      "chartIds": [
+        "yield-curve"
+      ]
+    },
+    {
+      "seriesId": "treasury-1y",
+      "name": "美国国债 1年",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6676,
+      "missing": 0,
+      "chartIds": [
+        "yield-curve"
+      ]
+    },
+    {
+      "seriesId": "treasury-2y",
+      "name": "美国国债 2年",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6676,
+      "missing": 0,
+      "chartIds": [
+        "treasury-yields",
+        "yield-curve"
+      ]
+    },
+    {
+      "seriesId": "treasury-3y",
+      "name": "美国国债 3年",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6676,
+      "missing": 0,
+      "chartIds": [
+        "yield-curve"
+      ]
+    },
+    {
+      "seriesId": "treasury-5y",
+      "name": "美国国债 5年",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6676,
+      "missing": 0,
+      "chartIds": [
+        "yield-curve"
+      ]
+    },
+    {
+      "seriesId": "treasury-7y",
+      "name": "美国国债 7年",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6676,
+      "missing": 0,
+      "chartIds": [
+        "yield-curve"
+      ]
+    },
+    {
+      "seriesId": "treasury-10y",
+      "name": "美国国债 10年",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6676,
+      "missing": 0,
+      "chartIds": [
+        "treasury-yields",
+        "yield-curve",
+        "additional-term-spreads"
+      ]
+    },
+    {
+      "seriesId": "treasury-20y",
+      "name": "美国国债 20年",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6676,
+      "missing": 0,
+      "chartIds": [
+        "yield-curve"
+      ]
+    },
+    {
+      "seriesId": "treasury-30y",
+      "name": "美国国债 30年",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6676,
+      "missing": 0,
+      "chartIds": [
+        "treasury-yields",
+        "yield-curve",
+        "additional-term-spreads"
+      ]
+    },
+    {
+      "seriesId": "tips-10y",
+      "name": "10年 TIPS 实际收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 5927,
+      "missing": 0,
+      "chartIds": [
+        "real-yield",
+        "tips-term-structure"
+      ]
+    },
+    {
+      "seriesId": "real-gdp-growth",
+      "name": "实际 GDP 环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "real-gdp"
+      ]
+    },
+    {
+      "seriesId": "ism-manufacturing",
+      "name": "ISM 制造业 PMI",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 944,
+      "missing": 0,
+      "chartIds": [
+        "ism-activity"
+      ]
+    },
+    {
+      "seriesId": "ism-services",
+      "name": "ISM 非制造业 PMI",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-activity"
+      ]
+    },
+    {
+      "seriesId": "redbook",
+      "name": "红皮书零售周同比",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 926,
+      "missing": 0,
+      "chartIds": [
+        "weekly-activity"
+      ]
+    },
+    {
+      "seriesId": "weekly-economic-index",
+      "name": "周度经济指数",
+      "unit": "指数",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 975,
+      "missing": 0,
+      "chartIds": [
+        "weekly-activity"
+      ]
+    },
+    {
+      "seriesId": "cpi",
+      "name": "CPI 同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 1350,
+      "missing": 0,
+      "chartIds": [
+        "cpi-inflation"
+      ]
+    },
+    {
+      "seriesId": "core-cpi",
+      "name": "核心 CPI 同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 822,
+      "missing": 0,
+      "chartIds": [
+        "cpi-inflation",
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "pce",
+      "name": "PCE 同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 799,
+      "missing": 0,
+      "chartIds": [
+        "pce-inflation"
+      ]
+    },
+    {
+      "seriesId": "core-pce",
+      "name": "核心 PCE 同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 799,
+      "missing": 0,
+      "chartIds": [
+        "pce-inflation"
+      ]
+    },
+    {
+      "seriesId": "inflation-expectation-1y",
+      "name": "1年通胀预期中位数",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 159,
+      "missing": 0,
+      "chartIds": [
+        "inflation-expectations"
+      ]
+    },
+    {
+      "seriesId": "inflation-expectation-3y",
+      "name": "3年通胀预期中位数",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 159,
+      "missing": 0,
+      "chartIds": [
+        "inflation-expectations"
+      ]
+    },
+    {
+      "seriesId": "inflation-expectation-5y",
+      "name": "5年通胀预期中位数",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 56,
+      "missing": 0,
+      "chartIds": [
+        "inflation-expectations"
+      ]
+    },
+    {
+      "seriesId": "gscpi",
+      "name": "全球供应链压力指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 344,
+      "missing": 0,
+      "chartIds": [
+        "supply-chain-pressure"
+      ]
+    },
+    {
+      "seriesId": "payroll-change",
+      "name": "新增非农就业",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "payrolls"
+      ]
+    },
+    {
+      "seriesId": "unemployment-rate",
+      "name": "失业率",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 943,
+      "missing": 0,
+      "chartIds": [
+        "unemployment",
+        "labor-underutilization"
+      ]
+    },
+    {
+      "seriesId": "wage-yoy",
+      "name": "平均时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "wage-growth"
+      ]
+    },
+    {
+      "seriesId": "wage-mom",
+      "name": "平均时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "wage-growth"
+      ]
+    },
+    {
+      "seriesId": "initial-claims",
+      "name": "初次申请失业金",
+      "unit": "万人",
+      "frequency": "weekly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 3114,
+      "missing": 0,
+      "chartIds": [
+        "jobless-claims"
+      ]
+    },
+    {
+      "seriesId": "continued-claims",
+      "name": "持续领取失业金",
+      "unit": "万人",
+      "frequency": "weekly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08-28",
+      "observations": 3113,
+      "missing": 0,
+      "chartIds": [
+        "jobless-claims"
+      ]
+    },
+    {
+      "seriesId": "home-sales",
+      "name": "成屋销售季调折年数",
+      "unit": "万套",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 332,
+      "missing": 0,
+      "chartIds": [
+        "existing-home-sales"
+      ]
+    },
+    {
+      "seriesId": "home-inventory",
+      "name": "成屋库存",
+      "unit": "万套",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 332,
+      "missing": 0,
+      "chartIds": [
+        "housing-inventory"
+      ]
+    },
+    {
+      "seriesId": "home-months-supply",
+      "name": "成屋可供销售月数",
+      "unit": "月",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 332,
+      "missing": 0,
+      "chartIds": [
+        "housing-inventory"
+      ]
+    },
+    {
+      "seriesId": "mortgage-30y",
+      "name": "30年固定按揭利率",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2893,
+      "missing": 0,
+      "chartIds": [
+        "mortgage-rate"
+      ]
+    },
+    {
+      "seriesId": "nfci",
+      "name": "芝加哥联储全国金融状况指数",
+      "unit": "指数",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2905,
+      "missing": 0,
+      "chartIds": [
+        "financial-conditions"
+      ]
+    },
+    {
+      "seriesId": "stl-stress",
+      "name": "圣路易斯金融压力指数",
+      "unit": "指数",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 1706,
+      "missing": 0,
+      "chartIds": [
+        "financial-stress"
+      ]
+    },
+    {
+      "seriesId": "move",
+      "name": "MOVE 指数",
+      "unit": "指数",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-06",
+      "observations": 1110,
+      "missing": 0,
+      "chartIds": [
+        "market-volatility"
+      ]
+    },
+    {
+      "seriesId": "vix",
+      "name": "VIX 指数",
+      "unit": "指数",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-06",
+      "observations": 1914,
+      "missing": 0,
+      "chartIds": [
+        "market-volatility"
+      ]
+    },
+    {
+      "seriesId": "international-us-10y",
+      "name": "美国10年期国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 26797,
+      "missing": 0,
+      "chartIds": [
+        "international-yield-spreads"
+      ]
+    },
+    {
+      "seriesId": "international-de-10y",
+      "name": "德国10年期国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 9111,
+      "missing": 0,
+      "chartIds": [
+        "international-yield-spreads",
+        "de-treasury-yields",
+        "de-yield-curve",
+        "additional-term-spreads"
+      ]
+    },
+    {
+      "seriesId": "international-jp-10y",
+      "name": "日本10年期国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 14678,
+      "missing": 0,
+      "chartIds": [
+        "international-yield-spreads",
+        "jp-treasury-yields",
+        "jp-yield-curve",
+        "additional-term-spreads"
+      ]
+    },
+    {
+      "seriesId": "international-cn-10y",
+      "name": "中国10年期国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 9016,
+      "missing": 0,
+      "chartIds": [
+        "international-yield-spreads"
+      ]
+    },
+    {
+      "seriesId": "dollar-index",
+      "name": "美元指数",
+      "unit": "指数",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2905,
+      "missing": 0,
+      "chartIds": [
+        "dollar-indices"
+      ]
+    },
+    {
+      "seriesId": "broad-dollar-index",
+      "name": "广义名义美元指数",
+      "unit": "指数",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 1079,
+      "missing": 0,
+      "chartIds": [
+        "dollar-indices"
+      ]
+    },
+    {
+      "seriesId": "advanced-dollar-index",
+      "name": "对发达经济体名义美元指数",
+      "unit": "指数",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 1079,
+      "missing": 0,
+      "chartIds": [
+        "dollar-indices"
+      ]
+    },
+    {
+      "seriesId": "emerging-dollar-index",
+      "name": "对新兴经济体名义美元指数",
+      "unit": "指数",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 1079,
+      "missing": 0,
+      "chartIds": [
+        "dollar-indices"
+      ]
+    },
+    {
+      "seriesId": "usd-eur",
+      "name": "美元兑欧元",
+      "unit": "欧元/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2697,
+      "missing": 0,
+      "chartIds": [
+        "fx-major"
+      ]
+    },
+    {
+      "seriesId": "usd-gbp",
+      "name": "美元兑英镑",
+      "unit": "英镑/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2524,
+      "missing": 0,
+      "chartIds": [
+        "fx-major"
+      ]
+    },
+    {
+      "seriesId": "usd-jpy",
+      "name": "美元兑日元",
+      "unit": "日元/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2524,
+      "missing": 0,
+      "chartIds": [
+        "fx-major"
+      ]
+    },
+    {
+      "seriesId": "usd-aud",
+      "name": "美元兑澳元",
+      "unit": "澳元/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2501,
+      "missing": 0,
+      "chartIds": [
+        "fx-major"
+      ]
+    },
+    {
+      "seriesId": "usd-cny",
+      "name": "美元兑人民币",
+      "unit": "人民币/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2384,
+      "missing": 0,
+      "chartIds": [
+        "fx-major"
+      ]
+    },
+    {
+      "seriesId": "usd-cad",
+      "name": "美元兑加元",
+      "unit": "加元/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2905,
+      "missing": 0,
+      "chartIds": [
+        "fx-major"
+      ]
+    },
+    {
+      "seriesId": "usd-dkk",
+      "name": "美元兑丹麦克朗",
+      "unit": "丹麦克朗/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2904,
+      "missing": 1,
+      "chartIds": [
+        "fx-europe"
+      ]
+    },
+    {
+      "seriesId": "usd-inr",
+      "name": "美元兑印度卢比",
+      "unit": "印度卢比/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2801,
+      "missing": 0,
+      "chartIds": [
+        "fx-asia-americas"
+      ]
+    },
+    {
+      "seriesId": "usd-mxn",
+      "name": "美元兑墨西哥比索",
+      "unit": "墨西哥比索/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 1713,
+      "missing": 0,
+      "chartIds": [
+        "fx-asia-americas"
+      ]
+    },
+    {
+      "seriesId": "usd-krw",
+      "name": "美元兑韩元",
+      "unit": "韩元/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2369,
+      "missing": 0,
+      "chartIds": [
+        "fx-asia-americas"
+      ]
+    },
+    {
+      "seriesId": "usd-thb",
+      "name": "美元兑泰铢",
+      "unit": "泰铢/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2383,
+      "missing": 1,
+      "chartIds": [
+        "fx-asia-americas"
+      ]
+    },
+    {
+      "seriesId": "usd-chf",
+      "name": "美元兑瑞士法郎",
+      "unit": "瑞士法郎/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2904,
+      "missing": 1,
+      "chartIds": [
+        "fx-europe"
+      ]
+    },
+    {
+      "seriesId": "usd-sek",
+      "name": "美元兑瑞典克朗",
+      "unit": "瑞典克朗/美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2904,
+      "missing": 1,
+      "chartIds": [
+        "fx-europe"
+      ]
+    },
+    {
+      "seriesId": "productivity-yoy",
+      "name": "企业每小时产出同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 314,
+      "missing": 0,
+      "chartIds": [
+        "productivity"
+      ]
+    },
+    {
+      "seriesId": "productivity-qoq-saar",
+      "name": "企业每小时产出环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "productivity"
+      ]
+    },
+    {
+      "seriesId": "current-account-balance",
+      "name": "经常账户差额",
+      "unit": "亿美元",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q1",
+      "observations": 265,
+      "missing": 0,
+      "chartIds": [
+        "current-account"
+      ]
+    },
+    {
+      "seriesId": "current-account-gdp",
+      "name": "经常账户占GDP",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q1",
+      "observations": 253,
+      "missing": 0,
+      "chartIds": [
+        "current-account"
+      ]
+    },
+    {
+      "seriesId": "rental-vacancy",
+      "name": "出租空置率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 282,
+      "missing": 0,
+      "chartIds": [
+        "housing-structure"
+      ]
+    },
+    {
+      "seriesId": "homeowner-vacancy",
+      "name": "房屋空置率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 282,
+      "missing": 0,
+      "chartIds": [
+        "housing-structure"
+      ]
+    },
+    {
+      "seriesId": "homeownership",
+      "name": "自有住房率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 250,
+      "missing": 0,
+      "chartIds": [
+        "housing-structure"
+      ]
+    },
+    {
+      "seriesId": "leverage-corporate",
+      "name": "非金融企业杠杆率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2025-Q4",
+      "observations": 313,
+      "missing": 0,
+      "chartIds": [
+        "leverage"
+      ]
+    },
+    {
+      "seriesId": "leverage-household",
+      "name": "居民杠杆率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2025-Q4",
+      "observations": 313,
+      "missing": 0,
+      "chartIds": [
+        "leverage"
+      ]
+    },
+    {
+      "seriesId": "leverage-government",
+      "name": "政府杠杆率（名义价值）",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2025-Q4",
+      "observations": 313,
+      "missing": 0,
+      "chartIds": [
+        "leverage"
+      ]
+    },
+    {
+      "seriesId": "personal-income-mom",
+      "name": "个人收入环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 810,
+      "missing": 0,
+      "chartIds": [
+        "income-spending"
+      ]
+    },
+    {
+      "seriesId": "nominal-pce-mom",
+      "name": "名义个人消费支出环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 810,
+      "missing": 0,
+      "chartIds": [
+        "income-spending"
+      ]
+    },
+    {
+      "seriesId": "durable-orders-mom",
+      "name": "耐用品订单环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 413,
+      "missing": 0,
+      "chartIds": [
+        "durable-orders"
+      ]
+    },
+    {
+      "seriesId": "durable-orders-yoy",
+      "name": "耐用品订单同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 402,
+      "missing": 0,
+      "chartIds": [
+        "durable-orders"
+      ]
+    },
+    {
+      "seriesId": "durable-nondefense-yoy",
+      "name": "除国防耐用品订单同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 402,
+      "missing": 0,
+      "chartIds": [
+        "durable-orders"
+      ]
+    },
+    {
+      "seriesId": "durable-ex-transport-yoy",
+      "name": "除运输耐用品订单同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 402,
+      "missing": 0,
+      "chartIds": [
+        "durable-orders"
+      ]
+    },
+    {
+      "seriesId": "nondefense-shipments-minus-inventory",
+      "name": "除国防耐用品出货减库存",
+      "unit": "亿美元",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-derived",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 415,
+      "missing": 0,
+      "chartIds": [
+        "durable-orders"
+      ]
+    },
+    {
+      "seriesId": "capacity-total",
+      "name": "工业产能利用率",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 715,
+      "missing": 0,
+      "chartIds": [
+        "capacity-construction"
+      ]
+    },
+    {
+      "seriesId": "capacity-manufacturing",
+      "name": "制造业产能利用率",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 655,
+      "missing": 0,
+      "chartIds": [
+        "capacity-construction"
+      ]
+    },
+    {
+      "seriesId": "construction-spending-mom",
+      "name": "建造支出环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 402,
+      "missing": 0,
+      "chartIds": [
+        "capacity-construction"
+      ]
+    },
+    {
+      "seriesId": "exports-yoy",
+      "name": "出口同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "trade-history"
+      ]
+    },
+    {
+      "seriesId": "imports-yoy",
+      "name": "进口同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "trade-history"
+      ]
+    },
+    {
+      "seriesId": "trade-balance",
+      "name": "贸易差额",
+      "unit": "亿美元",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 415,
+      "missing": 0,
+      "chartIds": [
+        "trade-history"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-total",
+      "name": "职位空缺总数",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 308,
+      "missing": 0,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "case-shiller-20-yoy",
+      "name": "CS20城市房价同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-06",
+      "observations": 306,
+      "missing": 0,
+      "chartIds": [
+        "housing-starts-prices"
+      ]
+    },
+    {
+      "seriesId": "housing-starts",
+      "name": "新屋开工折年数",
+      "unit": "万套",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 811,
+      "missing": 0,
+      "chartIds": [
+        "housing-starts-prices"
+      ]
+    },
+    {
+      "seriesId": "housing-starts-mom",
+      "name": "新屋开工环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 810,
+      "missing": 0,
+      "chartIds": [
+        "housing-starts-prices"
+      ]
+    },
+    {
+      "seriesId": "michigan-sentiment",
+      "name": "密歇根消费者信心",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 676,
+      "missing": 210,
+      "chartIds": [
+        "consumer-confidence"
+      ]
+    },
+    {
+      "seriesId": "michigan-expectations",
+      "name": "密歇根消费者预期",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 671,
+      "missing": 215,
+      "chartIds": [
+        "consumer-confidence"
+      ]
+    },
+    {
+      "seriesId": "michigan-current",
+      "name": "密歇根消费者现状",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 675,
+      "missing": 232,
+      "chartIds": [
+        "consumer-confidence"
+      ]
+    },
+    {
+      "seriesId": "michigan-inflation-expected",
+      "name": "密歇根通胀预期",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 584,
+      "missing": 0,
+      "chartIds": [
+        "michigan-expectations"
+      ]
+    },
+    {
+      "seriesId": "michigan-inflation-5y",
+      "name": "密歇根5年通胀预期",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 479,
+      "missing": 92,
+      "chartIds": [
+        "michigan-expectations"
+      ]
+    },
+    {
+      "seriesId": "sentix-total",
+      "name": "Sentix投资信心",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 284,
+      "missing": 0,
+      "chartIds": [
+        "sentix-confidence"
+      ]
+    },
+    {
+      "seriesId": "sentix-current",
+      "name": "Sentix现状",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 213,
+      "missing": 0,
+      "chartIds": [
+        "sentix-confidence"
+      ]
+    },
+    {
+      "seriesId": "sentix-expectations",
+      "name": "Sentix预期",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 213,
+      "missing": 0,
+      "chartIds": [
+        "sentix-confidence"
+      ]
+    },
+    {
+      "seriesId": "chicago-activity",
+      "name": "芝加哥全国活动指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 713,
+      "missing": 0,
+      "chartIds": [
+        "activity-financial-monthly"
+      ]
+    },
+    {
+      "seriesId": "stl-stress-monthly",
+      "name": "圣路易斯金融压力月度",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 393,
+      "missing": 0,
+      "chartIds": [
+        "activity-financial-monthly"
+      ]
+    },
+    {
+      "seriesId": "nfci-monthly",
+      "name": "芝加哥金融状况月度",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 668,
+      "missing": 0,
+      "chartIds": [
+        "activity-financial-monthly"
+      ]
+    },
+    {
+      "seriesId": "kansas-stress",
+      "name": "堪萨斯金融压力",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 439,
+      "missing": 0,
+      "chartIds": [
+        "activity-financial-monthly"
+      ]
+    },
+    {
+      "seriesId": "nfib-optimism",
+      "name": "NFIB小企业乐观指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 284,
+      "missing": 0,
+      "chartIds": [
+        "nfib-confidence"
+      ]
+    },
+    {
+      "seriesId": "m2-mom",
+      "name": "M2环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 810,
+      "missing": 0,
+      "chartIds": [
+        "money-growth"
+      ]
+    },
+    {
+      "seriesId": "m2-yoy",
+      "name": "M2同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 799,
+      "missing": 0,
+      "chartIds": [
+        "money-growth"
+      ]
+    },
+    {
+      "seriesId": "steel-output",
+      "name": "粗钢产量",
+      "unit": "万短吨",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 3322,
+      "missing": 1,
+      "chartIds": [
+        "steel-activity"
+      ]
+    },
+    {
+      "seriesId": "steel-output-wow",
+      "name": "粗钢产量环比",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 3321,
+      "missing": 1,
+      "chartIds": [
+        "steel-activity"
+      ]
+    },
+    {
+      "seriesId": "steel-output-yoy",
+      "name": "粗钢产量同比",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 922,
+      "missing": 1,
+      "chartIds": [
+        "steel-activity"
+      ]
+    },
+    {
+      "seriesId": "depository-assets",
+      "name": "存款机构总资产",
+      "unit": "亿美元",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-09",
+      "observations": 1239,
+      "missing": 0,
+      "chartIds": [
+        "bank-assets"
+      ]
+    },
+    {
+      "seriesId": "gdp-consumption-qoq-saar",
+      "name": "个人消费环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-goods-qoq-saar",
+      "name": "商品消费环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-durables-qoq-saar",
+      "name": "耐用品消费环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-nondurables-qoq-saar",
+      "name": "非耐用品消费环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-services-qoq-saar",
+      "name": "服务消费环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-investment-qoq-saar",
+      "name": "私人投资环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-fixed-qoq-saar",
+      "name": "固定投资环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-nonresidential-qoq-saar",
+      "name": "非住宅投资环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-structures-qoq-saar",
+      "name": "建筑投资环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-equipment-qoq-saar",
+      "name": "设备投资环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-ip-qoq-saar",
+      "name": "知识产权投资环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-residential-qoq-saar",
+      "name": "住宅投资环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-government-qoq-saar",
+      "name": "政府消费投资环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-federal-qoq-saar",
+      "name": "联邦政府环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-state-local-qoq-saar",
+      "name": "州地方政府环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-defense-qoq-saar",
+      "name": "国防环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-nondefense-qoq-saar",
+      "name": "非国防环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-exports-qoq-saar",
+      "name": "商品服务出口环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-goods-exports-qoq-saar",
+      "name": "商品出口环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-services-exports-qoq-saar",
+      "name": "服务出口环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-imports-qoq-saar",
+      "name": "商品服务进口环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-goods-imports-qoq-saar",
+      "name": "商品进口环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "gdp-services-imports-qoq-saar",
+      "name": "服务进口环比折年率",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-qoq-saar"
+      ]
+    },
+    {
+      "seriesId": "real-gdp-yoy",
+      "name": "实际GDP同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 314,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-consumption-yoy",
+      "name": "个人消费同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 314,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-goods-yoy",
+      "name": "商品消费同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-durables-yoy",
+      "name": "耐用品消费同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-nondurables-yoy",
+      "name": "非耐用品消费同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-services-yoy",
+      "name": "服务消费同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-investment-yoy",
+      "name": "私人投资同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 314,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-fixed-yoy",
+      "name": "固定投资同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-nonresidential-yoy",
+      "name": "非住宅投资同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-structures-yoy",
+      "name": "建筑投资同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-equipment-yoy",
+      "name": "设备投资同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 106,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-ip-yoy",
+      "name": "知识产权投资同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 106,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-residential-yoy",
+      "name": "住宅投资同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-government-yoy",
+      "name": "政府消费投资同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 314,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-federal-yoy",
+      "name": "联邦政府同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-state-local-yoy",
+      "name": "州地方政府同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-defense-yoy",
+      "name": "国防同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-nondefense-yoy",
+      "name": "非国防同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 122,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-exports-yoy",
+      "name": "商品服务出口同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 314,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-goods-exports-yoy",
+      "name": "商品出口同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 222,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-services-exports-yoy",
+      "name": "服务出口同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 222,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-imports-yoy",
+      "name": "商品服务进口同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 314,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-goods-imports-yoy",
+      "name": "商品进口同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 222,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-services-imports-yoy",
+      "name": "服务进口同比",
+      "unit": "%",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 222,
+      "missing": 0,
+      "chartIds": [
+        "gdp-yoy"
+      ]
+    },
+    {
+      "seriesId": "gdp-consumption-contribution",
+      "name": "个人消费增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-goods-contribution",
+      "name": "商品消费增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-durables-contribution",
+      "name": "耐用品消费增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-nondurables-contribution",
+      "name": "非耐用品消费增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-services-contribution",
+      "name": "服务消费增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-investment-contribution",
+      "name": "私人投资增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-fixed-contribution",
+      "name": "固定投资增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-nonresidential-contribution",
+      "name": "非住宅投资增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-structures-contribution",
+      "name": "建筑投资增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-equipment-contribution",
+      "name": "设备投资增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-ip-contribution",
+      "name": "知识产权投资增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-residential-contribution",
+      "name": "住宅投资增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-inventories-contribution",
+      "name": "库存变化增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-government-contribution",
+      "name": "政府消费投资增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-federal-contribution",
+      "name": "联邦政府增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-state-local-contribution",
+      "name": "州地方政府增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-defense-contribution",
+      "name": "国防增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-nondefense-contribution",
+      "name": "非国防增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-net-exports-contribution",
+      "name": "净出口增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-exports-contribution",
+      "name": "商品服务出口增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-goods-exports-contribution",
+      "name": "商品出口增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-services-exports-contribution",
+      "name": "服务出口增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-imports-contribution",
+      "name": "商品服务进口增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-goods-imports-contribution",
+      "name": "商品进口增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "gdp-services-imports-contribution",
+      "name": "服务进口增长贡献",
+      "unit": "个百分点",
+      "frequency": "quarterly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-Q2",
+      "observations": 317,
+      "missing": 0,
+      "chartIds": [
+        "gdp-contribution"
+      ]
+    },
+    {
+      "seriesId": "cpi-headline-mom",
+      "name": "总体CPI环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 952,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-food-mom",
+      "name": "食品环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 952,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-food-home-mom",
+      "name": "家庭食品环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 892,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-food-away-mom",
+      "name": "外出餐饮环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 880,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-energy-mom",
+      "name": "能源环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 832,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-energy-goods-mom",
+      "name": "能源商品环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 832,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-gasoline-mom",
+      "name": "汽油环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 714,
+      "missing": 0,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-fuel-oil-mom",
+      "name": "燃油环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 892,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-energy-services-mom",
+      "name": "能源服务环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 952,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-electricity-mom",
+      "name": "电力环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 892,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-gas-service-mom",
+      "name": "管道燃气环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 892,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-core-mom",
+      "name": "核心CPI环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 832,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-core-goods-mom",
+      "name": "核心商品环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 832,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-new-vehicles-mom",
+      "name": "新车环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 882,
+      "missing": 0,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-used-vehicles-mom",
+      "name": "二手车卡车环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 882,
+      "missing": 0,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-apparel-mom",
+      "name": "服装环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 952,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-medical-goods-mom",
+      "name": "医疗商品环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 712,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-core-services-mom",
+      "name": "非能源服务环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 712,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-shelter-mom",
+      "name": "住房租金环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 436,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-rent-mom",
+      "name": "主要居所租金环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 544,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-oer-mom",
+      "name": "业主等价租金环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 520,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-transport-services-mom",
+      "name": "交通服务环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 844,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-medical-services-mom",
+      "name": "医疗服务环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 844,
+      "missing": 2,
+      "chartIds": [
+        "cpi-components-mom"
+      ]
+    },
+    {
+      "seriesId": "cpi-sa-yoy",
+      "name": "总体CPI季调同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 942,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-food-yoy",
+      "name": "食品同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 942,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-food-home-yoy",
+      "name": "家庭食品同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 882,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-food-away-yoy",
+      "name": "外出餐饮同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 870,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-energy-yoy",
+      "name": "能源同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 822,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-energy-goods-yoy",
+      "name": "能源商品同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 822,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-gasoline-yoy",
+      "name": "汽油同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 703,
+      "missing": 0,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-fuel-oil-yoy",
+      "name": "燃油同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 882,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-energy-services-yoy",
+      "name": "能源服务同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 942,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-electricity-yoy",
+      "name": "电力同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 882,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-gas-service-yoy",
+      "name": "管道燃气同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 882,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-core-goods-yoy",
+      "name": "核心商品同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 822,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-new-vehicles-yoy",
+      "name": "新车同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 871,
+      "missing": 0,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-used-vehicles-yoy",
+      "name": "二手车卡车同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 871,
+      "missing": 0,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-apparel-yoy",
+      "name": "服装同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 942,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-medical-goods-yoy",
+      "name": "医疗商品同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 702,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-core-services-yoy",
+      "name": "非能源服务同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 702,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-shelter-yoy",
+      "name": "住房租金同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 426,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-rent-yoy",
+      "name": "主要居所租金同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 534,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-oer-yoy",
+      "name": "业主等价租金同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 510,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-transport-services-yoy",
+      "name": "交通服务同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 834,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-medical-services-yoy",
+      "name": "医疗服务同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 834,
+      "missing": 1,
+      "chartIds": [
+        "cpi-components-yoy"
+      ]
+    },
+    {
+      "seriesId": "cpi-food-weight",
+      "name": "食品权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-food-home-weight",
+      "name": "家庭食品权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-food-away-weight",
+      "name": "外出餐饮权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-energy-weight",
+      "name": "能源权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-energy-goods-weight",
+      "name": "能源商品权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-gasoline-weight",
+      "name": "汽油权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-fuel-oil-weight",
+      "name": "燃油权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-energy-services-weight",
+      "name": "能源服务权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-electricity-weight",
+      "name": "电力权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-gas-service-weight",
+      "name": "管道燃气权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-core-goods-weight",
+      "name": "核心商品权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-new-vehicles-weight",
+      "name": "新车权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-used-vehicles-weight",
+      "name": "二手车卡车权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-apparel-weight",
+      "name": "服装权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-medical-goods-weight",
+      "name": "医疗商品权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-core-services-weight",
+      "name": "非能源服务权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-shelter-weight",
+      "name": "住房租金权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-rent-weight",
+      "name": "主要居所租金权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-oer-weight",
+      "name": "业主等价租金权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-transport-services-weight",
+      "name": "交通服务权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "cpi-medical-services-weight",
+      "name": "医疗服务权重",
+      "unit": "%",
+      "frequency": "annual",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2024",
+      "observations": 11,
+      "missing": 6,
+      "chartIds": [
+        "cpi-weights"
+      ]
+    },
+    {
+      "seriesId": "ism-mfg-orders",
+      "name": "新订单指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 944,
+      "missing": 0,
+      "chartIds": [
+        "ism-mfg-components"
+      ]
+    },
+    {
+      "seriesId": "ism-mfg-output",
+      "name": "产出指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 944,
+      "missing": 0,
+      "chartIds": [
+        "ism-mfg-components"
+      ]
+    },
+    {
+      "seriesId": "ism-mfg-employment",
+      "name": "就业指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 944,
+      "missing": 0,
+      "chartIds": [
+        "ism-mfg-components"
+      ]
+    },
+    {
+      "seriesId": "ism-mfg-deliveries",
+      "name": "供应商交付指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 944,
+      "missing": 0,
+      "chartIds": [
+        "ism-mfg-components"
+      ]
+    },
+    {
+      "seriesId": "ism-mfg-inventory",
+      "name": "自有库存指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 944,
+      "missing": 0,
+      "chartIds": [
+        "ism-mfg-components"
+      ]
+    },
+    {
+      "seriesId": "ism-mfg-customer-inventory",
+      "name": "客户库存指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 356,
+      "missing": 0,
+      "chartIds": [
+        "ism-mfg-components"
+      ]
+    },
+    {
+      "seriesId": "ism-mfg-prices",
+      "name": "价格指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 944,
+      "missing": 0,
+      "chartIds": [
+        "ism-mfg-components"
+      ]
+    },
+    {
+      "seriesId": "ism-mfg-backlog",
+      "name": "订单库存指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 404,
+      "missing": 0,
+      "chartIds": [
+        "ism-mfg-components"
+      ]
+    },
+    {
+      "seriesId": "ism-mfg-export-orders",
+      "name": "新出口订单指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 464,
+      "missing": 0,
+      "chartIds": [
+        "ism-mfg-components"
+      ]
+    },
+    {
+      "seriesId": "ism-mfg-imports",
+      "name": "进口指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 443,
+      "missing": 0,
+      "chartIds": [
+        "ism-mfg-components"
+      ]
+    },
+    {
+      "seriesId": "ism-services-activity",
+      "name": "商业活动指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-services-components"
+      ]
+    },
+    {
+      "seriesId": "ism-services-orders",
+      "name": "新订单指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-services-components"
+      ]
+    },
+    {
+      "seriesId": "ism-services-employment",
+      "name": "就业指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-services-components"
+      ]
+    },
+    {
+      "seriesId": "ism-services-deliveries",
+      "name": "供应商交付指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-services-components"
+      ]
+    },
+    {
+      "seriesId": "ism-services-inventory",
+      "name": "库存指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-services-components"
+      ]
+    },
+    {
+      "seriesId": "ism-services-prices",
+      "name": "价格指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-services-components"
+      ]
+    },
+    {
+      "seriesId": "ism-services-backlog",
+      "name": "订单库存指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-services-components"
+      ]
+    },
+    {
+      "seriesId": "ism-services-export-orders",
+      "name": "新出口订单指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-services-components"
+      ]
+    },
+    {
+      "seriesId": "ism-services-imports",
+      "name": "进口指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-services-components"
+      ]
+    },
+    {
+      "seriesId": "ism-services-inventory-sentiment",
+      "name": "库存情绪指数",
+      "unit": "指数",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 350,
+      "missing": 0,
+      "chartIds": [
+        "ism-services-components"
+      ]
+    },
+    {
+      "seriesId": "retail-total-mom",
+      "name": "零售总额环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-misc-mom",
+      "name": "杂货店零售业环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-sport-mom",
+      "name": "运动爱好书籍音乐环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-clothing-mom",
+      "name": "服装配饰环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-electronics-mom",
+      "name": "电子家电环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-gasoline-mom",
+      "name": "加油站环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-general-mom",
+      "name": "日用品商场环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-auto-mom",
+      "name": "机动车零部件环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-health-mom",
+      "name": "保健护理环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-food-beverage-mom",
+      "name": "食品饮料环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-furniture-mom",
+      "name": "家具家饰环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-food-service-mom",
+      "name": "食品服务饮吧环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-building-mom",
+      "name": "建材园林环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-nonstore-mom",
+      "name": "无店铺零售环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 414,
+      "missing": 0,
+      "chartIds": [
+        "retail-mom"
+      ]
+    },
+    {
+      "seriesId": "retail-total-yoy",
+      "name": "零售总额同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-misc-yoy",
+      "name": "杂货店零售业同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-sport-yoy",
+      "name": "运动爱好书籍音乐同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-clothing-yoy",
+      "name": "服装配饰同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-electronics-yoy",
+      "name": "电子家电同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-gasoline-yoy",
+      "name": "加油站同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-general-yoy",
+      "name": "日用品商场同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-auto-yoy",
+      "name": "机动车零部件同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-health-yoy",
+      "name": "保健护理同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-food-beverage-yoy",
+      "name": "食品饮料同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-furniture-yoy",
+      "name": "家具家饰同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-food-service-yoy",
+      "name": "食品服务饮吧同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-building-yoy",
+      "name": "建材园林同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "retail-nonstore-yoy",
+      "name": "无店铺零售同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 403,
+      "missing": 0,
+      "chartIds": [
+        "retail-yoy"
+      ]
+    },
+    {
+      "seriesId": "participation-rate",
+      "name": "劳动参与率",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 943,
+      "missing": 1,
+      "chartIds": [
+        "labor-participation"
+      ]
+    },
+    {
+      "seriesId": "payroll-change-3m-average",
+      "name": "新增非农三个月移动平均",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-derived",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1049,
+      "missing": 0,
+      "chartIds": [
+        "payroll-trend"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-private",
+      "name": "私人部门职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 308,
+      "missing": 0,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "payroll-mining",
+      "name": "采矿业就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-construction",
+      "name": "建筑业就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-manufacturing",
+      "name": "制造业就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-durable",
+      "name": "耐用品制造就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-nondurable",
+      "name": "非耐用品制造就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-wholesale",
+      "name": "批发业就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-retail",
+      "name": "零售业就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-transport",
+      "name": "运输仓储就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 655,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-utilities",
+      "name": "公用事业就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 751,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-information",
+      "name": "信息业就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-finance",
+      "name": "金融业就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-professional",
+      "name": "专业商业服务就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-temporary",
+      "name": "临时支持服务就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 439,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-education-health",
+      "name": "教育保健就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-health-social",
+      "name": "医疗社会救助就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 439,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-leisure",
+      "name": "休闲酒店就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-other",
+      "name": "其他服务就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "payroll-government",
+      "name": "政府就业月增量",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 1051,
+      "missing": 0,
+      "chartIds": [
+        "industry-payrolls"
+      ]
+    },
+    {
+      "seriesId": "unemployment-white",
+      "name": "白人失业率",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 871,
+      "missing": 1,
+      "chartIds": [
+        "labor-underutilization"
+      ]
+    },
+    {
+      "seriesId": "unemployment-black",
+      "name": "黑人失业率",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 655,
+      "missing": 1,
+      "chartIds": [
+        "labor-underutilization"
+      ]
+    },
+    {
+      "seriesId": "unemployment-hispanic",
+      "name": "西班牙裔失业率",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 641,
+      "missing": 1,
+      "chartIds": [
+        "labor-underutilization"
+      ]
+    },
+    {
+      "seriesId": "unemployment-asian",
+      "name": "亚洲裔失业率",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 283,
+      "missing": 1,
+      "chartIds": [
+        "labor-underutilization"
+      ]
+    },
+    {
+      "seriesId": "unemployment-u1",
+      "name": "U1失业指标",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 943,
+      "missing": 1,
+      "chartIds": [
+        "labor-underutilization"
+      ]
+    },
+    {
+      "seriesId": "unemployment-u2",
+      "name": "U2失业指标",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 715,
+      "missing": 1,
+      "chartIds": [
+        "labor-underutilization"
+      ]
+    },
+    {
+      "seriesId": "unemployment-u4",
+      "name": "U4失业指标",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 391,
+      "missing": 1,
+      "chartIds": [
+        "labor-underutilization"
+      ]
+    },
+    {
+      "seriesId": "unemployment-u5",
+      "name": "U5失业指标",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 391,
+      "missing": 1,
+      "chartIds": [
+        "labor-underutilization"
+      ]
+    },
+    {
+      "seriesId": "unemployment-u6",
+      "name": "U6失业指标",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 391,
+      "missing": 1,
+      "chartIds": [
+        "labor-underutilization"
+      ]
+    },
+    {
+      "seriesId": "wage-goods-mom",
+      "name": "商品生产时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-mining-mom",
+      "name": "采矿业时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-construction-mom",
+      "name": "建筑业时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-manufacturing-mom",
+      "name": "制造业时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-durable-mom",
+      "name": "耐用品制造时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-nondurable-mom",
+      "name": "非耐用品制造时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-services-mom",
+      "name": "私人服务时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-trade-transport-utilities-mom",
+      "name": "贸易运输公用事业时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-wholesale-mom",
+      "name": "批发业时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-retail-mom",
+      "name": "零售业时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-transport-mom",
+      "name": "运输仓储时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-utilities-mom",
+      "name": "公用事业时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-information-mom",
+      "name": "信息业时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-finance-mom",
+      "name": "金融业时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-professional-mom",
+      "name": "专业商业服务时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-education-health-mom",
+      "name": "教育保健时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-leisure-mom",
+      "name": "休闲酒店时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-other-mom",
+      "name": "其他服务时薪环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 245,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-mom"
+      ]
+    },
+    {
+      "seriesId": "wage-goods-yoy",
+      "name": "商品生产时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-mining-yoy",
+      "name": "采矿业时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-construction-yoy",
+      "name": "建筑业时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-manufacturing-yoy",
+      "name": "制造业时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-durable-yoy",
+      "name": "耐用品制造时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-nondurable-yoy",
+      "name": "非耐用品制造时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-services-yoy",
+      "name": "私人服务时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-trade-transport-utilities-yoy",
+      "name": "贸易运输公用事业时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-wholesale-yoy",
+      "name": "批发业时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-retail-yoy",
+      "name": "零售业时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-transport-yoy",
+      "name": "运输仓储时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-utilities-yoy",
+      "name": "公用事业时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-information-yoy",
+      "name": "信息业时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-finance-yoy",
+      "name": "金融业时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-professional-yoy",
+      "name": "专业商业服务时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-education-health-yoy",
+      "name": "教育保健时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-leisure-yoy",
+      "name": "休闲酒店时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "wage-other-yoy",
+      "name": "其他服务时薪同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 234,
+      "missing": 0,
+      "chartIds": [
+        "industry-wages-yoy"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-construction",
+      "name": "建筑业职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-manufacturing",
+      "name": "制造业职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-trade-transport-utilities",
+      "name": "贸易运输公用事业职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-retail",
+      "name": "零售业职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-professional",
+      "name": "专业商业服务职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-education-health",
+      "name": "教育保健职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-health-social",
+      "name": "医疗社会救助职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-leisure",
+      "name": "休闲住宿职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-arts",
+      "name": "艺术娱乐休闲职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-accommodation-food",
+      "name": "住宿餐饮职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-government",
+      "name": "政府职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-state-local",
+      "name": "州和地方政府职位空缺",
+      "unit": "万人",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 301,
+      "missing": 7,
+      "chartIds": [
+        "jolts-openings"
+      ]
+    },
+    {
+      "seriesId": "employment-population-ratio",
+      "name": "就业人口比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 943,
+      "missing": 1,
+      "chartIds": [
+        "labor-participation"
+      ]
+    },
+    {
+      "seriesId": "jolts-openings-rate",
+      "name": "职位空缺率",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 308,
+      "missing": 0,
+      "chartIds": [
+        "jolts-rates"
+      ]
+    },
+    {
+      "seriesId": "jolts-hiring-rate",
+      "name": "雇佣率",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-07",
+      "observations": 308,
+      "missing": 0,
+      "chartIds": [
+        "jolts-rates"
+      ]
+    },
+    {
+      "seriesId": "tips-5y",
+      "name": "TIPS实际收益率 5y",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 5927,
+      "missing": 0,
+      "chartIds": [
+        "tips-term-structure"
+      ]
+    },
+    {
+      "seriesId": "tips-7y",
+      "name": "TIPS实际收益率 7y",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 5927,
+      "missing": 0,
+      "chartIds": [
+        "tips-term-structure"
+      ]
+    },
+    {
+      "seriesId": "tips-20y",
+      "name": "TIPS实际收益率 20y",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 5536,
+      "missing": 0,
+      "chartIds": [
+        "tips-term-structure"
+      ]
+    },
+    {
+      "seriesId": "tips-30y",
+      "name": "TIPS实际收益率 30y",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 4142,
+      "missing": 0,
+      "chartIds": [
+        "tips-term-structure"
+      ]
+    },
+    {
+      "seriesId": "tips-long",
+      "name": "TIPS实际收益率 long",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6676,
+      "missing": 0,
+      "chartIds": [
+        "tips-term-structure"
+      ]
+    },
+    {
+      "seriesId": "treasury-3m-weekly",
+      "name": "美国国债3个月周度收益率",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2349,
+      "missing": 0,
+      "chartIds": [
+        "weekly-treasury-yields"
+      ]
+    },
+    {
+      "seriesId": "treasury-2y-weekly",
+      "name": "美国国债2年周度收益率",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2623,
+      "missing": 0,
+      "chartIds": [
+        "weekly-treasury-yields"
+      ]
+    },
+    {
+      "seriesId": "treasury-5y-weekly",
+      "name": "美国国债5年周度收益率",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 3479,
+      "missing": 349,
+      "chartIds": [
+        "weekly-treasury-yields"
+      ]
+    },
+    {
+      "seriesId": "treasury-7y-weekly",
+      "name": "美国国债7年周度收益率",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 2984,
+      "missing": 0,
+      "chartIds": [
+        "weekly-treasury-yields"
+      ]
+    },
+    {
+      "seriesId": "treasury-10y-weekly",
+      "name": "美国国债10年周度收益率",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 3479,
+      "missing": 349,
+      "chartIds": [
+        "weekly-treasury-yields"
+      ]
+    },
+    {
+      "seriesId": "tips-5y-weekly",
+      "name": "TIPS实际5年周度收益率",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 1236,
+      "missing": 0,
+      "chartIds": [
+        "weekly-treasury-yields"
+      ]
+    },
+    {
+      "seriesId": "tips-7y-weekly",
+      "name": "TIPS实际7年周度收益率",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 1236,
+      "missing": 0,
+      "chartIds": [
+        "weekly-treasury-yields"
+      ]
+    },
+    {
+      "seriesId": "tips-10y-weekly",
+      "name": "TIPS实际10年周度收益率",
+      "unit": "%",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 1236,
+      "missing": 0,
+      "chartIds": [
+        "weekly-treasury-yields"
+      ]
+    },
+    {
+      "seriesId": "credit-aaa-spread",
+      "name": "AAA企业债利差",
+      "unit": "个百分点",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-derived",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 1549,
+      "missing": 0,
+      "chartIds": [
+        "credit-spreads"
+      ]
+    },
+    {
+      "seriesId": "credit-bb-spread",
+      "name": "BB企业债利差",
+      "unit": "个百分点",
+      "frequency": "weekly",
+      "adjustment": "unknown",
+      "dataKind": "source-derived",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-04",
+      "observations": 1549,
+      "missing": 0,
+      "chartIds": [
+        "credit-spreads"
+      ]
+    },
+    {
+      "seriesId": "de-treasury-2y",
+      "name": "德国2年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 3218,
+      "missing": 0,
+      "chartIds": [
+        "de-treasury-yields",
+        "de-yield-curve",
+        "additional-term-spreads"
+      ]
+    },
+    {
+      "seriesId": "de-treasury-5y",
+      "name": "德国5年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 5063,
+      "missing": 1,
+      "chartIds": [
+        "de-treasury-yields",
+        "de-yield-curve"
+      ]
+    },
+    {
+      "seriesId": "de-treasury-7y",
+      "name": "德国7年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 1614,
+      "missing": 0,
+      "chartIds": [
+        "de-treasury-yields",
+        "de-yield-curve"
+      ]
+    },
+    {
+      "seriesId": "de-treasury-15y",
+      "name": "德国15年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 1615,
+      "missing": 0,
+      "chartIds": [
+        "de-treasury-yields",
+        "de-yield-curve"
+      ]
+    },
+    {
+      "seriesId": "de-treasury-30y",
+      "name": "德国30年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 8286,
+      "missing": 0,
+      "chartIds": [
+        "de-treasury-yields",
+        "de-yield-curve"
+      ]
+    },
+    {
+      "seriesId": "jp-treasury-1y",
+      "name": "日本1年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 12649,
+      "missing": 648,
+      "chartIds": [
+        "jp-treasury-yields",
+        "jp-yield-curve"
+      ]
+    },
+    {
+      "seriesId": "jp-treasury-2y",
+      "name": "日本2年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 12936,
+      "missing": 361,
+      "chartIds": [
+        "jp-treasury-yields",
+        "jp-yield-curve",
+        "additional-term-spreads"
+      ]
+    },
+    {
+      "seriesId": "jp-treasury-3y",
+      "name": "日本3年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 13221,
+      "missing": 76,
+      "chartIds": [
+        "jp-treasury-yields",
+        "jp-yield-curve"
+      ]
+    },
+    {
+      "seriesId": "jp-treasury-5y",
+      "name": "日本5年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 13297,
+      "missing": 0,
+      "chartIds": [
+        "jp-treasury-yields",
+        "jp-yield-curve"
+      ]
+    },
+    {
+      "seriesId": "jp-treasury-7y",
+      "name": "日本7年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 13297,
+      "missing": 0,
+      "chartIds": [
+        "jp-treasury-yields",
+        "jp-yield-curve"
+      ]
+    },
+    {
+      "seriesId": "jp-treasury-30y",
+      "name": "日本30年国债收益率",
+      "unit": "%",
+      "frequency": "daily",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-09-10",
+      "observations": 6620,
+      "missing": 0,
+      "chartIds": [
+        "jp-treasury-yields",
+        "jp-yield-curve"
+      ]
+    },
+    {
+      "seriesId": "wti-monthly",
+      "name": "WTI连续期货月度价格",
+      "unit": "美元/桶",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 522,
+      "missing": 0,
+      "chartIds": [
+        "oil-supply-chain"
+      ]
+    },
+    {
+      "seriesId": "home-sales-mom",
+      "name": "成屋销售环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 331,
+      "missing": 0,
+      "chartIds": [
+        "housing-transactions"
+      ]
+    },
+    {
+      "seriesId": "home-sales-yoy",
+      "name": "成屋销售同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 320,
+      "missing": 0,
+      "chartIds": [
+        "housing-transactions"
+      ]
+    },
+    {
+      "seriesId": "home-sales-single",
+      "name": "单户成屋销售",
+      "unit": "万套",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 704,
+      "missing": 0,
+      "chartIds": [
+        "housing-transactions"
+      ]
+    },
+    {
+      "seriesId": "home-sales-condo",
+      "name": "公寓成屋销售",
+      "unit": "万套",
+      "frequency": "monthly",
+      "adjustment": "sa",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 332,
+      "missing": 0,
+      "chartIds": [
+        "housing-transactions"
+      ]
+    },
+    {
+      "seriesId": "home-price-median",
+      "name": "成屋销售中位价",
+      "unit": "美元",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 320,
+      "missing": 0,
+      "chartIds": [
+        "housing-prices"
+      ]
+    },
+    {
+      "seriesId": "home-price-mom",
+      "name": "成屋中位价环比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 319,
+      "missing": 0,
+      "chartIds": [
+        "housing-prices"
+      ]
+    },
+    {
+      "seriesId": "home-price-yoy",
+      "name": "成屋中位价同比",
+      "unit": "%",
+      "frequency": "monthly",
+      "adjustment": "unknown",
+      "dataKind": "source-observation",
+      "sourceEdition": "2026-09-11",
+      "latestPeriod": "2026-08",
+      "observations": 308,
+      "missing": 0,
+      "chartIds": [
+        "housing-prices"
+      ]
+    }
+  ]
+}

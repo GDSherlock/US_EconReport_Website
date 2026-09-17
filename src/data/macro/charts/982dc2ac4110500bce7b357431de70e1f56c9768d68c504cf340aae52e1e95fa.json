@@ -1,0 +1,1 @@
+{"chartId":"nfib-confidence","version":1,"title":"NFIB小企业乐观指数","topic":"growth","defaultRange":"5y","selectablePanels":false,"note":"小企业调查总体指数；本文件未提供不确定性指数历史列。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。","panels":[{"title":"NFIB小企业乐观指数","type":"line","unit":"指数","seriesIds":["nfib-optimism"],"derive":null}]}

@@ -5,8 +5,10 @@ import IndicatorExplanation from './IndicatorExplanation.astro';
 interface Props { locale?: string; chartId: string; releaseId?: string; }
 const {chartId, releaseId, locale='zh'}=Astro.props;
 const data=resolveChart(DATA_ROOT,releaseId,chartId);
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+const payloadHref=`${base}/chart-data/${data.releaseId}/${locale}/${chartId}.json`;
 ---
 <div class="chart-entry">
- <Fragment set:html={renderChartFigure(data,{locale,mode:'page',instanceId:chartId})} />
+ <Fragment set:html={renderChartFigure(data,{locale,mode:'page',instanceId:chartId,payloadHref})} />
  <IndicatorExplanation locale={locale} chart={data.definition} />
 </div>

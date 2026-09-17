@@ -10,6 +10,7 @@ export const jsonText = value => JSON.stringify(value) + '\n';
 export const validId = value => typeof value === 'string' && /^[a-z0-9][a-z0-9-]*$/.test(value);
 const requireValue = (ok, message) => { if (!ok) throw new Error(message); };
 export function periodEnd(period, frequency) {
+ if (frequency === 'annual' && /^\d{4}$/.test(period)) return `${period}-12-31`;
  if (frequency === 'monthly' && /^\d{4}-(0[1-9]|1[0-2])$/.test(period)) {
   const [y,m]=period.split('-').map(Number); return new Date(Date.UTC(y,m,0)).toISOString().slice(0,10);
  }

@@ -1,0 +1,1 @@
+{"chartId":"money-growth","version":1,"title":"M2增长","topic":"liquidity","defaultRange":"5y","selectablePanels":true,"note":"季调M2环比与同比；文件没有提供M2水平，不能由增速还原金额。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。","panels":[{"title":"M2环比","type":"line","unit":"%","seriesIds":["m2-mom"],"derive":null},{"title":"M2同比","type":"line","unit":"%","seriesIds":["m2-yoy"],"derive":null}]}

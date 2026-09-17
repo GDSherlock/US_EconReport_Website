@@ -1,0 +1,1 @@
+{"chartId":"oil-supply-chain","version":1,"title":"油价与供应链背景","topic":"inflation","defaultRange":"5y","selectablePanels":false,"note":"WTI连续合约月度序列；未完成月隔离，不把连续期货价格当成现货。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。","panels":[{"title":"WTI连续期货月度价格","type":"line","unit":"美元/桶","seriesIds":["wti-monthly"],"derive":null}]}

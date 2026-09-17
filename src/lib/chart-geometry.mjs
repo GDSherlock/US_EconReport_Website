@@ -1,5 +1,6 @@
 export function periodTime(period) {
  let date=period;
+ if (/^\d{4}$/.test(period)) date=period+'-01-01';
  if (/^\d{4}-Q[1-4]$/.test(period)) date=`${period.slice(0,4)}-${String((+period.at(-1)-1)*3+1).padStart(2,'0')}-01`;
  else if (/^\d{4}-\d{2}$/.test(period)) date+='-01';
  const time=Date.parse(date+'T00:00:00Z');
@@ -20,6 +21,7 @@ export function curveDates(panel) {
  return [...sets[0]].filter(p=>sets.every(s=>s.has(p))).sort();
 }
 function missingPeriod(a,b,frequency) {
+ if(frequency==='annual')return +b-+a>1;
  if(frequency==='monthly')return (+b.slice(0,4)-+a.slice(0,4))*12+(+b.slice(5)-+a.slice(5))>1;
  if(frequency==='quarterly')return (+b.slice(0,4)-+a.slice(0,4))*4+(+b.at(-1)-+a.at(-1))>1;
  if(frequency==='weekly')return periodTime(b)-periodTime(a)>7*86400000;

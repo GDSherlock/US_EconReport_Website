@@ -33,15 +33,15 @@ Both homepages select the issue dated most recently among published Chinese repo
 
 | Topic | Main measures |
 | --- | --- |
-| Liquidity | Financial liquidity proxy, Fed liabilities, TGA, reverse repos and weekly contributions |
-| Rates and yield curves | SOFR / OIS, Treasury term structure, real yields and international 10-year sovereign spreads |
-| Growth and demand | Real GDP, ISM, high-frequency retail sales and economic activity |
-| Inflation and costs | CPI / PCE, consumer inflation expectations and supply-chain pressure |
-| Employment and wages | Payrolls, unemployment, average hourly earnings, initial and continued claims |
-| Housing | Existing-home sales, inventory, months supply and mortgage rates |
-| Financial conditions | Financial conditions and stress, MOVE / VIX, dollar indices and major currencies |
+| Liquidity | Financial liquidity proxy, Fed liabilities, TGA, reverse repos, weekly contributions, M2 growth and depository assets |
+| Rates and yield curves | SOFR / OIS, US/German/Japanese yield curves, TIPS, term and international spreads |
+| Growth and demand | GDP and ISM components, retail, income and consumption, NFIB, business activity, trade, productivity and current account |
+| Inflation and costs | CPI components and annual weights, PCE, consumer expectations, supply chains and WTI |
+| Employment and wages | Industry jobs and wages, participation, employment-population ratio, U1–U6, JOLTS and claims |
+| Housing | Home transactions and prices, inventory, months supply, starts, mortgages, vacancies and ownership |
+| Financial conditions | Financial conditions and stress, credit spreads, leverage, MOVE / VIX, dollar indices and currencies |
 
-Charts offer historical range controls, accessible data tables and observation-date selection for the yield curve. “Understanding this indicator” provides a short introduction beneath each chart, with expandable definitions, research uses, interpretation and limitations. Site-constructed or processed measures also explain their calculations and boundaries.
+Charts offer historical range controls, accessible data tables and observation-date selection for yield curves. Research groups with multiple components provide an indicator selector. Default figures and tables are generated statically; versioned JSON histories load near the viewport. “Understanding this indicator” provides a short introduction beneath each chart, with expandable definitions, research uses, interpretation and limitations. Site-constructed or processed measures also explain their calculations and boundaries.
 
 Both languages share chart components, historical observations and data releases. Report charts retain their declared release and date range. “View latest data and full history” opens the corresponding topic in the current language.
 
@@ -49,9 +49,20 @@ After initialization, an Agent adds or revises observations through standardized
 
 Report charts cover every Liquidity and high-frequency indicators and US economy subsection, plus the Federal Reserve section: 19 figures for September 11 and 14 for September 5, identical across languages. Treasury curves are pinned to September 10 and September 4 respectively. Historical charts retain an explicit notice that the later database may differ from the report text.
 
-NFIB, job openings, trade and selected employment, housing and ISM components absent from the historical database use report-excerpt charts. Only explicitly quoted observations are plotted; single points do not imply a trend. Immutable releases `report-excerpts-20260905` / `report-excerpts-20260911` do not replace `current.json`. These figures identify their source as report text excerpts and do not link to nonexistent Chart Pages. Their display translations live in `src/data/report-chart-copy.en.mjs`.
+The existing NFIB, job openings, trade and selected employment, housing and ISM report-excerpt charts remain pinned in both historical issues. Only explicitly quoted observations are plotted; single points do not imply a trend. Immutable releases `report-excerpts-20260905` / `report-excerpts-20260911` do not replace `current.json`. These figures identify their source as report text excerpts and do not link to nonexistent Chart Pages. Their display translations live in `src/data/report-chart-copy.en.mjs`.
 
 See the [report chart acceptance checklist](docs/report-chart-acceptance.md) for manual browser verification.
+
+### Historical data expansion
+
+The current release, `expanded-20260911`, contains **413 historical series and 75 chart definitions** within the same seven topic pages. All 474 source-column locations have a disposition: 347 new series, 66 reused, 14 duplicate or alternative-source comparisons, 22 redundant change columns, nine derived columns and 16 columns awaiting unit confirmation. CPI weights retain annual frequency.
+
+Earlier releases and all 66 existing series objects are unchanged, as are report prose and pinned charts. The disputed OIS observation is not revised and is explicitly identified on its chart. Six future month-end observations are withheld. The 16 ambiguous-unit columns remain unpublished as requested. Missing source histories, including NFIB uncertainty, are recorded as gaps rather than fabricated.
+
+- [Coverage, mapping and quality notes](docs/macro-expansion.md)
+- Explicit mapping: `scripts/macro-expansion-map.json`
+- Historical catalog and quality audit: `src/data/macro/catalog/`
+- Expansion chart explanations and display translations: `src/data/macro-expansion-guides.mjs`, `src/data/macro-expansion-copy.en.mjs`
 
 ## Content and component structure
 
