@@ -87,7 +87,7 @@ Agent prompts for report formatting, English translation and data maintenance ar
 
 ## Local development and validation
 
-Requires Node.js **>= 22.19.0**.
+Requires Node.js **>= 22.19.0** and Python **>= 3.9**. Install backend dependencies before running the site; see the SQLite section below.
 
 ```sh
 npm install
@@ -109,3 +109,16 @@ npm run preview
 For deployment under a subpath, configure `PAGES_BASE_PATH` and set the site URL with `PAGES_SITE`. Pass the corresponding `--base /subpath/` argument to both route-checking scripts. Local data updates, builds and previews do not automatically push or deploy the site.
 
 Content is provided for research and discussion only and does not constitute investment advice. Contact details and the full disclaimer are available on the site’s “About & contact” page.
+
+## SQLite data service and static deployment
+
+Local development uses SQLite and FastAPI; production builds export SQLite to JSON before Astro renders the static GitHub Pages site. The bilingual pages, report embeds, grouped charts and deferred histories remain available. Immutable snapshots in `src/data/macro/` reconstruct the database; builds read `var/export/macro/`.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r backend/requirements.txt
+npm run data:prepare
+npm run test:api
+```
+
+`npm run dev` starts FastAPI and Astro. Chart controls prefer the pinned local API in development and fall back to localized static histories. Production uses static histories only. `npm run build` prepares and validates the export automatically. See [DATA_ARCHITECTURE.md](DATA_ARCHITECTURE.md) for API and recovery details. Provider adapters are contracts only; automated ingestion is not implemented.

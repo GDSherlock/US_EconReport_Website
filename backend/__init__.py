@@ -1,0 +1,1 @@
+"""Local macroeconomic data service."""

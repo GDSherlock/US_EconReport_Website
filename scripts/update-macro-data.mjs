@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { spawnSync } from 'node:child_process';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { DATA_ROOT, jsonText, sha256, validId, validateSeries, validateDefinition, validateRelease, readRelease, readObject } from '../src/lib/chart-data.mjs';
@@ -82,6 +83,10 @@ if (process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) {
   if (!args.includes('--batch') || !(args.includes('--apply')!==args.includes('--dry-run'))) throw new Error('Use --batch FILE and exactly one of --dry-run / --apply');
   const result=prepareUpdate(DATA_ROOT,JSON.parse(fs.readFileSync(file,'utf8')));
   console.log(JSON.stringify({releaseId:result.release.releaseId,changes:result.diff,idempotent:!!result.idempotent},null,2));
-  if (args.includes('--apply')) writeUpdate(DATA_ROOT,result);
+  if (args.includes('--apply')) {
+   writeUpdate(DATA_ROOT,result);
+   const synced=spawnSync(process.execPath,['scripts/data-service.mjs','prepare','--source',DATA_ROOT],{stdio:'inherit'});
+   if(synced.status!==0)throw new Error('Snapshot saved; database sync failed. Fix the error and run npm run data:prepare.');
+  }
  } catch(e) { console.error(e.message); process.exitCode=1; }
 }

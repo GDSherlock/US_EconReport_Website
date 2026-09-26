@@ -1,0 +1,12 @@
+PRAGMA foreign_keys = ON;
+CREATE TABLE IF NOT EXISTS files(path TEXT PRIMARY KEY, content BLOB NOT NULL);
+CREATE TABLE IF NOT EXISTS series(id TEXT PRIMARY KEY);
+CREATE TABLE IF NOT EXISTS series_versions(hash TEXT PRIMARY KEY, series_id TEXT NOT NULL REFERENCES series(id), metadata TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS sources(version_hash TEXT REFERENCES series_versions(hash), ref TEXT, metadata TEXT NOT NULL, PRIMARY KEY(version_hash, ref));
+CREATE TABLE IF NOT EXISTS observations(version_hash TEXT, period TEXT, value REAL, status TEXT NOT NULL CHECK(status IN ('observed','missing','provisional')), source_ref TEXT NOT NULL, payload TEXT NOT NULL, PRIMARY KEY(version_hash, period), FOREIGN KEY(version_hash, source_ref) REFERENCES sources(version_hash, ref), CHECK((value IS NULL AND status='missing') OR (value IS NOT NULL AND status!='missing')));
+CREATE TABLE IF NOT EXISTS releases(id TEXT PRIMARY KEY, metadata TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS release_series(release_id TEXT REFERENCES releases(id), series_id TEXT REFERENCES series(id), version_hash TEXT REFERENCES series_versions(hash), PRIMARY KEY(release_id, series_id));
+CREATE TABLE IF NOT EXISTS charts(hash TEXT PRIMARY KEY, chart_id TEXT NOT NULL, definition TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS release_charts(release_id TEXT REFERENCES releases(id), chart_id TEXT, version_hash TEXT REFERENCES charts(hash), PRIMARY KEY(release_id, chart_id));
+CREATE TABLE IF NOT EXISTS settings(key TEXT PRIMARY KEY, value TEXT NOT NULL);
+PRAGMA user_version = 1;

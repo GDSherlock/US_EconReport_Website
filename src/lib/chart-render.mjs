@@ -1,3 +1,4 @@
+import { publicChart } from './chart-public.mjs';
 import {localizeChart,chartText} from '../data/chart-copy.en.mjs';
 import { buildPanelGeometry, selectRange, curveDates } from './chart-geometry.mjs';
 export const escapeHtml = value => String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -70,5 +71,5 @@ export function renderChartFigure(resolved, options={}) {
 
 // Shared static payload contract for inline fixtures and deferred Chart Pages.
 export function chartPayload(resolved) {
- return {...resolved,panels:resolved.panels.map(p=>({...p,series:p.series.map(s=>({name:s.name,frequency:s.frequency,points:s.points.map(q=>({period:q.period,value:q.value,...q.status==='provisional'?{status:q.status}:{}}))}))})),sources:[]};
+ return publicChart(resolved);
 }

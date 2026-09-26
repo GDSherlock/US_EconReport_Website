@@ -87,7 +87,7 @@
 
 ## 本地开发与校验
 
-需要 Node.js **>= 22.19.0**。
+需要 Node.js **>= 22.19.0** 和 Python **>= 3.9**；首次运行先按下方 SQLite 数据服务章节安装后端依赖。
 
 ```sh
 npm install
@@ -109,3 +109,18 @@ npm run preview
 部署到子路径时，可通过 `PAGES_BASE_PATH` 配置路径，通过 `PAGES_SITE` 配置站点地址；两个路由检查脚本使用相应的 `--base /subpath/` 参数。本地数据写入、构建和预览不会自动推送或部署。
 
 本站内容仅供研究与交流，不构成投资建议。联系信息与完整免责声明见网站「关于与联系」页面。
+
+## SQLite 数据服务与静态部署
+
+本地数据链路为「来源/批次 → SQLite → FastAPI → 图表」；生产链路为「SQLite → JSON 导出 → Astro → GitHub Pages」。保留现有图表、路由和历史版本。`src/data/macro/` 作为不可变快照供审计和 CI 重建数据库，实际构建读取 `var/export/macro/`。
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r backend/requirements.txt
+npm ci
+npm run dev
+```
+
+`npm run dev` 自动迁移/导出并启动 FastAPI 和 Astro；`npm run build` 自动执行数据库导出与静态构建。API 文档位于 `http://127.0.0.1:8000/docs`。新增后端验证：`npm run test:api`。密钥仅放在 `.env` / GitHub Secrets，禁止前端变量前缀。FRED、BLS、BEA、NY Fed 已预留适配器契约，尚未自动抓取。
+
+数据库表、接口参数、更新与故障恢复、CI 流程见 [数据架构文档](DATA_ARCHITECTURE.md)。
