@@ -56,4 +56,19 @@
 
 周报转换与数据更新的 Agent Prompt 保存在本地 `docs/Agent_workbook/`。该目录遵循现有忽略规则，不随代码提交；浏览器验收由用户执行。
 
-开发环境要求 Node.js >=22.19.0。运行 `npm test`、`npm run check` 和 `npm run build` 验证；构建前自动检查全部数据版本。`npm run preview` 启动本地构建预览。数据批次写入和本地构建均不会自动推送或部署。
+开发环境要求 Node.js >=22.19.0 和 Python >=3.9。运行 `npm test`、`npm run check` 和 `npm run build` 验证；构建前自动检查全部数据版本。`npm run preview` 启动本地构建预览。数据批次写入和本地构建均不会自动推送或部署。
+
+## SQLite 数据服务与静态部署
+
+本地数据链路为「来源/批次 → SQLite → FastAPI → 图表」；生产链路为「SQLite → JSON 导出 → Astro → GitHub Pages」。保留现有图表、路由和历史版本。`src/data/macro/` 作为不可变快照供审计和 CI 重建数据库，实际构建读取 `var/export/macro/`。
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r backend/requirements.txt
+npm ci
+npm run dev
+```
+
+`npm run dev` 自动迁移/导出并启动 FastAPI 和 Astro；`npm run build` 自动执行数据库导出与静态构建。API 文档位于 `http://127.0.0.1:8000/docs`。新增后端验证：`npm run test:api`。密钥仅放在 `.env` / GitHub Secrets，禁止前端变量前缀。FRED、BLS、BEA、NY Fed 已预留适配器契约，尚未自动抓取。
+
+数据库表、接口参数、更新与故障恢复、CI 流程见 [数据架构文档](DATA_ARCHITECTURE.md)。

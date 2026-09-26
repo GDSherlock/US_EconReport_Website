@@ -7,3 +7,11 @@ dist/
 !.env.example
 docs/
 
+
+# Local database, derived exports and Python environment
+var/
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3
+*.sqlite3-*

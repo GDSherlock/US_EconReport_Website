@@ -1,19 +1,37 @@
+import { resolveChartData } from '../lib/chart-resolve.mjs';
 import { renderPanels, formatValue } from '../lib/chart-render.mjs';
 import { selectRange, curveDates, periodTime } from '../lib/chart-geometry.mjs';
 
 document.querySelectorAll<HTMLElement>('.macro-chart[data-mode="page"]').forEach(figure => {
  const payload=figure.querySelector('.chart-payload');
  if (!payload?.textContent) return;
- const data=JSON.parse(payload.textContent);
+ let data=JSON.parse(payload.textContent);
  let range=data.definition.defaultRange;
  const curve=data.panels.find((p: any)=>p.type==='yield-curve');
  let selectedPeriod=curve?curveDates(curve).at(-1):undefined;
  let lastWidth=0;
+ if (import.meta.env.DEV) {
+  const url=`${import.meta.env.BASE_URL}api/charts/${encodeURIComponent(data.definition.chartId)}/?release_id=${encodeURIComponent(data.releaseId)}`;
+  fetch(url, {signal:AbortSignal.timeout(5000)}).then(response=>{
+   if(!response.ok)throw new Error(`Macro API: ${response.status}`);
+   return response.json();
+  }).then(result=>{
+   if(result.release.releaseId!==data.releaseId || result.definition.chartId!==data.definition.chartId)throw new Error('Release mismatch');
+   data=resolveChartData(result.release,result.definition,result.series);
+   figure.dataset.dataSource='api';
+   update();
+  }).catch(error=>{
+   figure.dataset.dataSource='static';
+   console.warn('Macro API unavailable; using exported snapshot.',error);
+   fetch(`${import.meta.env.BASE_URL}chart-data/${encodeURIComponent(data.releaseId)}/${encodeURIComponent(data.definition.chartId)}.json`).then(r=>{if(!r.ok)throw new Error(String(r.status));return r.json();}).then(snapshot=>{data=snapshot;update();}).catch(()=>{/* Embedded snapshot remains available offline. */});
+  });
+ }
+
  const update=()=>{
   const width=Math.max(280,Math.round(figure.clientWidth));
   const container=figure.querySelector<HTMLElement>('.chart-panels')!;
   container.innerHTML=renderPanels(data,{range,selectedPeriod,instanceId:figure.id,width});
-  lastWidth=width;
+  lastWidth=figure.clientWidth;
  };
  figure.querySelectorAll<HTMLButtonElement>('[data-range]').forEach(button=>button.addEventListener('click',()=>{
   range=button.dataset.range;
@@ -45,5 +63,5 @@ document.querySelectorAll<HTMLElement>('.macro-chart[data-mode="page"]').forEach
   }
   const readout=section.querySelector('.chart-readout');if(readout)readout.textContent=text;
  });
- new ResizeObserver(()=>{if(Math.abs(figure.clientWidth-lastWidth)>5)update();}).observe(figure);
+ new ResizeObserver(()=>{if(Math.abs(figure.clientWidth-lastWidth)>5)requestAnimationFrame(()=>{if(Math.abs(figure.clientWidth-lastWidth)>5)update();});}).observe(figure);
 });
