@@ -1,0 +1,2963 @@
+{
+  "schemaVersion": 1,
+  "mappings": [
+    {
+      "id": "fed-liabilities",
+      "provider": "fred",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 0,
+      "expected": {
+        "name": "美联储负债",
+        "frequency": "weekly",
+        "unit": "百万美元",
+        "adjustment": "unknown",
+        "measure": "美联储负债"
+      },
+      "series": "WLTLECL",
+      "fredMetadata": {
+        "frequency_short": "W",
+        "units": "Millions of U.S. Dollars",
+        "seasonal_adjustment_short": "NSA"
+      },
+      "frequency": "weekly"
+    },
+    {
+      "id": "tga",
+      "provider": "fred",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 0,
+      "expected": {
+        "name": "财政部一般账户（TGA）",
+        "frequency": "weekly",
+        "unit": "百万美元",
+        "adjustment": "unknown",
+        "measure": "财政部一般账户（TGA）"
+      },
+      "series": "WTREGEN",
+      "fredMetadata": {
+        "frequency_short": "W",
+        "units": "Millions of U.S. Dollars",
+        "seasonal_adjustment_short": "NSA"
+      },
+      "frequency": "weekly"
+    },
+    {
+      "id": "reverse-repo",
+      "provider": "fred",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 0,
+      "expected": {
+        "name": "逆回购",
+        "frequency": "weekly",
+        "unit": "百万美元",
+        "adjustment": "unknown",
+        "measure": "逆回购"
+      },
+      "series": "WLRRAL",
+      "fredMetadata": {
+        "frequency_short": "W",
+        "units": "Millions of U.S. Dollars",
+        "seasonal_adjustment_short": "NSA"
+      },
+      "frequency": "weekly"
+    },
+    {
+      "id": "unemployment-rate",
+      "provider": "bls",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 1,
+      "expected": {
+        "name": "失业率",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "失业率"
+      },
+      "series": "LNS14000000",
+      "frequency": "monthly"
+    },
+    {
+      "id": "payroll-change",
+      "provider": "bls",
+      "version": 1,
+      "transform": "diff",
+      "scale": 0.1,
+      "precision": 1,
+      "expected": {
+        "name": "新增非农就业",
+        "frequency": "monthly",
+        "unit": "万人",
+        "adjustment": "sa",
+        "measure": "新增非农就业"
+      },
+      "series": "CES0000000001",
+      "frequency": "monthly"
+    },
+    {
+      "id": "payroll-change-3m-average",
+      "provider": "bls",
+      "version": 1,
+      "transform": "diff3",
+      "scale": 0.1,
+      "precision": 4,
+      "expected": {
+        "name": "新增非农三个月移动平均",
+        "frequency": "monthly",
+        "unit": "万人",
+        "adjustment": "sa",
+        "measure": "美国:新增非农就业人数:总计:季调:3月移动平均"
+      },
+      "series": "CES0000000001",
+      "frequency": "monthly"
+    },
+    {
+      "id": "wage-mom",
+      "provider": "bls",
+      "version": 1,
+      "transform": "mom",
+      "scale": 1,
+      "precision": 6,
+      "expected": {
+        "name": "平均时薪环比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "平均时薪环比"
+      },
+      "series": "CES0500000003",
+      "frequency": "monthly"
+    },
+    {
+      "id": "wage-yoy",
+      "provider": "bls",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 6,
+      "expected": {
+        "name": "平均时薪同比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "平均时薪同比"
+      },
+      "series": "CES0500000003",
+      "frequency": "monthly"
+    },
+    {
+      "id": "cpi",
+      "provider": "bls",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 1,
+      "expected": {
+        "name": "CPI 同比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "CPI 同比"
+      },
+      "series": "CUUR0000SA0",
+      "frequency": "monthly"
+    },
+    {
+      "id": "core-cpi",
+      "provider": "bls",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 1,
+      "expected": {
+        "name": "核心 CPI 同比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "核心 CPI 同比"
+      },
+      "series": "CUUR0000SA0L1E",
+      "frequency": "monthly"
+    },
+    {
+      "id": "cpi-sa-yoy",
+      "provider": "bls",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "总体CPI季调同比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:CPI:季调:当月同比"
+      },
+      "series": "CUSR0000SA0",
+      "frequency": "monthly"
+    },
+    {
+      "id": "cpi-headline-mom",
+      "provider": "bls",
+      "version": 1,
+      "transform": "mom",
+      "scale": 1,
+      "precision": 1,
+      "expected": {
+        "name": "总体CPI环比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:CPI:季调:环比"
+      },
+      "series": "CUSR0000SA0",
+      "frequency": "monthly"
+    },
+    {
+      "id": "cpi-core-mom",
+      "provider": "bls",
+      "version": 1,
+      "transform": "mom",
+      "scale": 1,
+      "precision": 1,
+      "expected": {
+        "name": "核心CPI环比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:核心CPI:季调:环比"
+      },
+      "series": "CUSR0000SA0L1E",
+      "frequency": "monthly"
+    },
+    {
+      "id": "jolts-openings-total",
+      "provider": "bls",
+      "version": 1,
+      "transform": "identity",
+      "scale": 0.1,
+      "precision": 1,
+      "expected": {
+        "name": "职位空缺总数",
+        "frequency": "monthly",
+        "unit": "万人",
+        "adjustment": "sa",
+        "measure": "美国:职位空缺数:非农:总计:季调"
+      },
+      "series": "JTS000000000000000JOL",
+      "frequency": "monthly"
+    },
+    {
+      "id": "real-gdp-growth",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 1,
+      "expected": {
+        "name": "实际 GDP 环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "实际 GDP 环比折年率"
+      },
+      "table": "T10101",
+      "line": "1",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Gross domestic product",
+        "SeriesCode": "A191RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "real-gdp-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "实际GDP同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国:GDP:不变价:折年数:同比"
+      },
+      "table": "T10106",
+      "line": "1",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Gross domestic product",
+        "SeriesCode": "A191RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-consumption-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "个人消费环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:个人消费支出:季调"
+      },
+      "table": "T10101",
+      "line": "2",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Personal consumption expenditures",
+        "SeriesCode": "DPCERL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-consumption-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "个人消费同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:个人消费支出:季调:同比"
+      },
+      "table": "T10106",
+      "line": "2",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Personal consumption expenditures",
+        "SeriesCode": "DPCERX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-consumption-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "个人消费增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:个人消费支出:季调"
+      },
+      "table": "T10102",
+      "line": "2",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Personal consumption expenditures",
+        "SeriesCode": "DPCERY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-goods-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品消费环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:个人消费支出:商品:季调"
+      },
+      "table": "T10101",
+      "line": "3",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Goods",
+        "SeriesCode": "DGDSRL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-goods-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品消费同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:个人消费支出:商品:季调:同比"
+      },
+      "table": "T10106",
+      "line": "3",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Goods",
+        "SeriesCode": "DGDSRX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-goods-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品消费增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:个人消费支出:商品:季调"
+      },
+      "table": "T10102",
+      "line": "3",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Goods",
+        "SeriesCode": "DGDSRY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-durables-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "耐用品消费环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:个人消费支出:耐用品:季调"
+      },
+      "table": "T10101",
+      "line": "4",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Durable goods",
+        "SeriesCode": "DDURRL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-durables-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "耐用品消费同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:个人消费支出:耐用品:季调:同比"
+      },
+      "table": "T10106",
+      "line": "4",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Durable goods",
+        "SeriesCode": "DDURRX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-durables-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "耐用品消费增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:个人消费支出:耐用品:季调"
+      },
+      "table": "T10102",
+      "line": "4",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Durable goods",
+        "SeriesCode": "DDURRY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-nondurables-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "非耐用品消费环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:个人消费支出:非耐用品:季调"
+      },
+      "table": "T10101",
+      "line": "5",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Nondurable goods",
+        "SeriesCode": "DNDGRL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-nondurables-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "非耐用品消费同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:个人消费支出:非耐用品:季调:同比"
+      },
+      "table": "T10106",
+      "line": "5",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Nondurable goods",
+        "SeriesCode": "DNDGRX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-nondurables-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "非耐用品消费增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:个人消费支出:非耐用品:季调"
+      },
+      "table": "T10102",
+      "line": "5",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Nondurable goods",
+        "SeriesCode": "DNDGRY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-services-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "服务消费环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:个人消费支出:服务:季调"
+      },
+      "table": "T10101",
+      "line": "6",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Services",
+        "SeriesCode": "DSERRL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-services-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "服务消费同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:个人消费支出:服务:季调:同比"
+      },
+      "table": "T10106",
+      "line": "6",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Services",
+        "SeriesCode": "DSERRX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-services-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "服务消费增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:个人消费支出:服务:季调"
+      },
+      "table": "T10102",
+      "line": "6",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Services",
+        "SeriesCode": "DSERRY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-investment-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "私人投资环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:国内私人投资总额:季调"
+      },
+      "table": "T10101",
+      "line": "7",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Gross private domestic investment",
+        "SeriesCode": "A006RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-investment-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "私人投资同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:国内私人投资总额:季调:同比"
+      },
+      "table": "T10106",
+      "line": "7",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Gross private domestic investment",
+        "SeriesCode": "A006RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-investment-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "私人投资增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:国内私人投资总额:季调"
+      },
+      "table": "T10102",
+      "line": "7",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Gross private domestic investment",
+        "SeriesCode": "A006RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-fixed-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "固定投资环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:国内私人投资总额:固定投资:季调"
+      },
+      "table": "T10101",
+      "line": "8",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Fixed investment",
+        "SeriesCode": "A007RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-fixed-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "固定投资同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:国内私人投资总额:固定投资:季调:同比"
+      },
+      "table": "T10106",
+      "line": "8",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Fixed investment",
+        "SeriesCode": "A007RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-fixed-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "固定投资增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:国内私人投资总额:固定投资:季调"
+      },
+      "table": "T10102",
+      "line": "8",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Fixed investment",
+        "SeriesCode": "A007RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-nonresidential-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "非住宅投资环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:国内私人投资总额:非住宅:季调"
+      },
+      "table": "T10101",
+      "line": "9",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Nonresidential",
+        "SeriesCode": "A008RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-nonresidential-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "非住宅投资同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:国内私人投资总额:非住宅:季调:同比"
+      },
+      "table": "T10106",
+      "line": "9",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Nonresidential",
+        "SeriesCode": "A008RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-nonresidential-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "非住宅投资增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:国内私人投资总额:非住宅:季调"
+      },
+      "table": "T10102",
+      "line": "9",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Nonresidential",
+        "SeriesCode": "A008RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-structures-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "建筑投资环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:国内私人投资总额:建筑:季调"
+      },
+      "table": "T10101",
+      "line": "10",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Structures",
+        "SeriesCode": "A009RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-structures-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "建筑投资同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:国内私人投资总额:建筑:季调:同比"
+      },
+      "table": "T10106",
+      "line": "10",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Structures",
+        "SeriesCode": "B009RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-structures-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "建筑投资增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:国内私人投资总额:建筑:季调"
+      },
+      "table": "T10102",
+      "line": "10",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Structures",
+        "SeriesCode": "A009RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-equipment-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "设备投资环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:国内私人投资总额:设备:季调"
+      },
+      "table": "T10101",
+      "line": "11",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Equipment",
+        "SeriesCode": "Y033RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-equipment-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "设备投资同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:国内私人投资总额:设备:季调:同比"
+      },
+      "table": "T10106",
+      "line": "11",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Equipment",
+        "SeriesCode": "Y033RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-equipment-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "设备投资增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:国内私人投资总额:设备:季调"
+      },
+      "table": "T10102",
+      "line": "11",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Equipment",
+        "SeriesCode": "Y033RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-ip-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "知识产权投资环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:国内私人投资总额:知识产权产品:季调"
+      },
+      "table": "T10101",
+      "line": "12",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Intellectual property products",
+        "SeriesCode": "Y001RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-ip-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "知识产权投资同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:国内私人投资总额:知识产权产品:季调:同比"
+      },
+      "table": "T10106",
+      "line": "12",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Intellectual property products",
+        "SeriesCode": "Y001RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-ip-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "知识产权投资增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:国内私人投资总额:知识产权产品:季调"
+      },
+      "table": "T10102",
+      "line": "12",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Intellectual property products",
+        "SeriesCode": "Y001RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-residential-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "住宅投资环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:国内私人投资总额:住宅:季调"
+      },
+      "table": "T10101",
+      "line": "13",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Residential",
+        "SeriesCode": "A011RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-residential-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "住宅投资同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:国内私人投资总额:住宅:季调:同比"
+      },
+      "table": "T10106",
+      "line": "13",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Residential",
+        "SeriesCode": "A011RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-residential-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "住宅投资增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:国内私人投资总额:住宅:季调"
+      },
+      "table": "T10102",
+      "line": "13",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Residential",
+        "SeriesCode": "A011RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-inventories-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "库存变化增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:国内私人投资总额:私人存货变化:季调"
+      },
+      "table": "T10102",
+      "line": "14",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Change in private inventories",
+        "SeriesCode": "A014RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-net-exports-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "净出口增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:商品和服务净出口:季调"
+      },
+      "table": "T10102",
+      "line": "15",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Net exports of goods and services",
+        "SeriesCode": "A019RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-exports-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品服务出口环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:商品和服务出口:季调"
+      },
+      "table": "T10101",
+      "line": "16",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Exports",
+        "SeriesCode": "A020RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-exports-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品服务出口同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:商品和服务出口:季调:同比"
+      },
+      "table": "T10106",
+      "line": "16",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Exports",
+        "SeriesCode": "A020RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-exports-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品服务出口增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:商品和服务出口:季调"
+      },
+      "table": "T10102",
+      "line": "16",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Exports",
+        "SeriesCode": "A020RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-goods-exports-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品出口环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:商品出口:季调"
+      },
+      "table": "T10101",
+      "line": "17",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Goods",
+        "SeriesCode": "A253RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-goods-exports-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品出口同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:商品出口:季调:同比"
+      },
+      "table": "T10106",
+      "line": "17",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Goods",
+        "SeriesCode": "A253RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-goods-exports-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品出口增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:商品出口:季调"
+      },
+      "table": "T10102",
+      "line": "17",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Goods",
+        "SeriesCode": "A253RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-services-exports-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "服务出口环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:服务出口:季调"
+      },
+      "table": "T10101",
+      "line": "18",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Services",
+        "SeriesCode": "A646RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-services-exports-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "服务出口同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:服务出口:季调:同比"
+      },
+      "table": "T10106",
+      "line": "18",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Services",
+        "SeriesCode": "A646RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-services-exports-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "服务出口增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:服务出口:季调"
+      },
+      "table": "T10102",
+      "line": "18",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Services",
+        "SeriesCode": "A646RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-imports-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品服务进口环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:商品和服务进口:季调"
+      },
+      "table": "T10101",
+      "line": "19",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Imports",
+        "SeriesCode": "A021RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-imports-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品服务进口同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:商品和服务进口:季调:同比"
+      },
+      "table": "T10106",
+      "line": "19",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Imports",
+        "SeriesCode": "A021RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-imports-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品服务进口增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:商品和服务进口:季调"
+      },
+      "table": "T10102",
+      "line": "19",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Imports",
+        "SeriesCode": "A021RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-goods-imports-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品进口环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:商品进口:季调"
+      },
+      "table": "T10101",
+      "line": "20",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Goods",
+        "SeriesCode": "A255RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-goods-imports-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品进口同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:商品进口:季调:同比"
+      },
+      "table": "T10106",
+      "line": "20",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Goods",
+        "SeriesCode": "A255RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-goods-imports-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "商品进口增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:商品进口:季调"
+      },
+      "table": "T10102",
+      "line": "20",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Goods",
+        "SeriesCode": "A255RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-services-imports-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "服务进口环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:服务进口:季调"
+      },
+      "table": "T10101",
+      "line": "21",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Services",
+        "SeriesCode": "A656RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-services-imports-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "服务进口同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:服务进口:季调:同比"
+      },
+      "table": "T10106",
+      "line": "21",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Services",
+        "SeriesCode": "B656RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-services-imports-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "服务进口增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:服务进口:季调"
+      },
+      "table": "T10102",
+      "line": "21",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Services",
+        "SeriesCode": "A656RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-government-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "政府消费投资环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:政府消费支出和投资总额:季调"
+      },
+      "table": "T10101",
+      "line": "22",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Government consumption expenditures and gross investment",
+        "SeriesCode": "A822RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-government-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "政府消费投资同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:政府消费支出和投资总额:季调:同比"
+      },
+      "table": "T10106",
+      "line": "22",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Government consumption expenditures and gross investment",
+        "SeriesCode": "A822RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-government-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "政府消费投资增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:政府消费支出和投资总额:季调"
+      },
+      "table": "T10102",
+      "line": "22",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Government consumption expenditures and gross investment",
+        "SeriesCode": "A822RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-federal-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "联邦政府环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:政府消费支出和投资总额:联邦政府:季调"
+      },
+      "table": "T10101",
+      "line": "23",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Federal",
+        "SeriesCode": "A823RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-federal-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "联邦政府同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:政府消费支出和投资总额:联邦政府:季调:同比"
+      },
+      "table": "T10106",
+      "line": "23",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Federal",
+        "SeriesCode": "A823RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-federal-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "联邦政府增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:政府消费支出和投资总额:联邦政府:季调"
+      },
+      "table": "T10102",
+      "line": "23",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Federal",
+        "SeriesCode": "A823RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-defense-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "国防环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:政府消费支出和投资总额:国防:季调"
+      },
+      "table": "T10101",
+      "line": "24",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "National defense",
+        "SeriesCode": "A824RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-defense-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "国防同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:政府消费支出和投资总额:国防:季调:同比"
+      },
+      "table": "T10106",
+      "line": "24",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "National defense",
+        "SeriesCode": "A824RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-defense-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "国防增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:政府消费支出和投资总额:国防:季调"
+      },
+      "table": "T10102",
+      "line": "24",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "National defense",
+        "SeriesCode": "A824RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-nondefense-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "非国防环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:政府消费支出和投资总额:非国防:季调"
+      },
+      "table": "T10101",
+      "line": "25",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Nondefense",
+        "SeriesCode": "A825RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-nondefense-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "非国防同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:政府消费支出和投资总额:非国防:季调:同比"
+      },
+      "table": "T10106",
+      "line": "25",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Nondefense",
+        "SeriesCode": "A825RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-nondefense-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "非国防增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:政府消费支出和投资总额:非国防:季调"
+      },
+      "table": "T10102",
+      "line": "25",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "Nondefense",
+        "SeriesCode": "A825RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-state-local-qoq-saar",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "州地方政府环比折年率",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:环比折年率:政府消费支出和投资总额:州和地方政府:季调"
+      },
+      "table": "T10101",
+      "line": "26",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "State and local",
+        "SeriesCode": "A829RL",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Quantity Index",
+        "CL_UNIT": "Percent change, annual rate"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-state-local-yoy",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "州地方政府同比",
+        "frequency": "quarterly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:GDP:不变价:折年数:政府消费支出和投资总额:州和地方政府:季调:同比"
+      },
+      "table": "T10106",
+      "line": "26",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "State and local",
+        "SeriesCode": "A829RX",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Chained Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gdp-state-local-contribution",
+      "provider": "bea",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "州地方政府增长贡献",
+        "frequency": "quarterly",
+        "unit": "个百分点",
+        "adjustment": "sa",
+        "measure": "美国:GDP环比拉动率:政府消费支出和投资总额:州和地方政府:季调"
+      },
+      "table": "T10102",
+      "line": "26",
+      "beaFrequency": "Q",
+      "beaMetadata": {
+        "LineDescription": "State and local",
+        "SeriesCode": "A829RY",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Quantity Contributions",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "quarterly"
+    },
+    {
+      "id": "pce",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "PCE 同比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "PCE 同比"
+      },
+      "table": "T20804",
+      "line": "1",
+      "beaFrequency": "M",
+      "beaMetadata": {
+        "LineDescription": "Personal consumption expenditures (PCE)",
+        "SeriesCode": "DPCERG",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Price Index",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "monthly"
+    },
+    {
+      "id": "core-pce",
+      "provider": "bea",
+      "version": 1,
+      "transform": "yoy",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "核心 PCE 同比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "核心 PCE 同比"
+      },
+      "table": "T20804",
+      "line": "25",
+      "beaFrequency": "M",
+      "beaMetadata": {
+        "LineDescription": "PCE excluding food and energy",
+        "SeriesCode": "DPCCRG",
+        "UNIT_MULT": "0",
+        "METRIC_NAME": "Fisher Price Index",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "monthly"
+    },
+    {
+      "id": "personal-income-mom",
+      "provider": "bea",
+      "version": 1,
+      "transform": "mom",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "个人收入环比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:个人总收入:季调:折年数:环比"
+      },
+      "table": "T20600",
+      "line": "1",
+      "beaFrequency": "M",
+      "beaMetadata": {
+        "LineDescription": "Personal income",
+        "SeriesCode": "A065RC",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Current Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "monthly"
+    },
+    {
+      "id": "nominal-pce-mom",
+      "provider": "bea",
+      "version": 1,
+      "transform": "mom",
+      "scale": 1,
+      "precision": 4,
+      "expected": {
+        "name": "名义个人消费支出环比",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "sa",
+        "measure": "美国:个人总支出:个人消费支出:季调:折年数:环比"
+      },
+      "table": "T20600",
+      "line": "29",
+      "beaFrequency": "M",
+      "beaMetadata": {
+        "LineDescription": "Personal consumption expenditures",
+        "SeriesCode": "DPCERC",
+        "UNIT_MULT": "6",
+        "METRIC_NAME": "Current Dollars",
+        "CL_UNIT": "Level"
+      },
+      "frequency": "monthly"
+    },
+    {
+      "id": "treasury-1m",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 1个月",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 1个月"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_1MONTH",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-2m",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 2个月",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 2个月"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_2MONTH",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-3m",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 3个月",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 3个月"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_3MONTH",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-6m",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 6个月",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 6个月"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_6MONTH",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-1y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 1年",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 1年"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_1YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-2y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 2年",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 2年"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_2YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-3y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 3年",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 3年"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_3YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-5y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 5年",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 5年"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_5YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-7y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 7年",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 7年"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_7YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-10y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 10年",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 10年"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_10YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-20y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 20年",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 20年"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_20YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "treasury-30y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "美国国债 30年",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国国债 30年"
+      },
+      "dataset": "daily_treasury_yield_curve",
+      "field": "BC_30YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "tips-5y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "TIPS实际收益率 5y",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国:国债收益率:通胀指数国债(TIPS):5年"
+      },
+      "dataset": "daily_treasury_real_yield_curve",
+      "field": "TC_5YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "tips-7y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "TIPS实际收益率 7y",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国:国债收益率:通胀指数国债(TIPS):7年"
+      },
+      "dataset": "daily_treasury_real_yield_curve",
+      "field": "TC_7YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "tips-10y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "10年 TIPS 实际收益率",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "10年 TIPS 实际收益率"
+      },
+      "dataset": "daily_treasury_real_yield_curve",
+      "field": "TC_10YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "tips-20y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "TIPS实际收益率 20y",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国:国债收益率:通胀指数国债(TIPS):20年"
+      },
+      "dataset": "daily_treasury_real_yield_curve",
+      "field": "TC_20YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "tips-30y",
+      "provider": "treasury",
+      "version": 1,
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "expected": {
+        "name": "TIPS实际收益率 30y",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国:国债收益率:通胀指数国债(TIPS):30年"
+      },
+      "dataset": "daily_treasury_real_yield_curve",
+      "field": "TC_30YEAR",
+      "frequency": "daily"
+    },
+    {
+      "id": "sofr-daily-official",
+      "provider": "nyfed",
+      "version": 1,
+      "frequency": "daily",
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "newSeries": {
+        "seriesId": "sofr-daily-official",
+        "name": "SOFR（NY Fed 日度）",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "nsa",
+        "measure": "NY Fed发布的SOFR日度利率，按effectiveDate记录；不填补非发布日，不与历史工作簿周度SOFR混接。"
+      }
+    },
+    {
+      "id": "ism-manufacturing",
+      "provider": "ism",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "ISM 制造业 PMI",
+        "frequency": "monthly",
+        "unit": "指数",
+        "adjustment": "unknown",
+        "measure": "ISM 制造业 PMI"
+      },
+      "maxAgeDays": 65,
+      "sector": "pmi",
+      "precision": 1
+    },
+    {
+      "id": "ism-services",
+      "provider": "ism",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "ISM 非制造业 PMI",
+        "frequency": "monthly",
+        "unit": "指数",
+        "adjustment": "unknown",
+        "measure": "ISM 非制造业 PMI"
+      },
+      "maxAgeDays": 65,
+      "sector": "services",
+      "precision": 1
+    },
+    {
+      "id": "inflation-expectation-1y",
+      "provider": "nyfed-sce",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "1年通胀预期中位数",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "1年通胀预期中位数"
+      },
+      "maxAgeDays": 65,
+      "sheet": "Inflation expectations",
+      "field": "Median one-year ahead expected inflation rate",
+      "precision": 6
+    },
+    {
+      "id": "inflation-expectation-3y",
+      "provider": "nyfed-sce",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "3年通胀预期中位数",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "3年通胀预期中位数"
+      },
+      "maxAgeDays": 65,
+      "sheet": "Inflation expectations",
+      "field": "Median three-year ahead expected inflation rate",
+      "precision": 6
+    },
+    {
+      "id": "inflation-expectation-5y",
+      "provider": "nyfed-sce",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "5年通胀预期中位数",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "5年通胀预期中位数"
+      },
+      "maxAgeDays": 65,
+      "sheet": "Five-year ahead Infl Exp",
+      "field": "Median five-year ahead expected inflation rate",
+      "precision": 6
+    },
+    {
+      "id": "gscpi",
+      "provider": "nyfed-gscpi",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "全球供应链压力指数",
+        "frequency": "monthly",
+        "unit": "指数",
+        "adjustment": "unknown",
+        "measure": "全球供应链压力指数"
+      },
+      "maxAgeDays": 65,
+      "field": "latest available vintage",
+      "precision": 2
+    },
+    {
+      "id": "michigan-sentiment",
+      "provider": "michigan",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "密歇根消费者信心",
+        "frequency": "monthly",
+        "unit": "指数",
+        "adjustment": "unknown",
+        "measure": "美国:密歇根大学消费者信心指数"
+      },
+      "maxAgeDays": 65,
+      "file": "files/tbmics.csv",
+      "field": "ICS_ALL",
+      "precision": 1
+    },
+    {
+      "id": "michigan-current",
+      "provider": "michigan",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "密歇根消费者现状",
+        "frequency": "monthly",
+        "unit": "指数",
+        "adjustment": "unknown",
+        "measure": "美国:密歇根大学消费者现状指数"
+      },
+      "maxAgeDays": 65,
+      "file": "files/tbmiccice.csv",
+      "field": "ICC",
+      "precision": 1
+    },
+    {
+      "id": "michigan-expectations",
+      "provider": "michigan",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "密歇根消费者预期",
+        "frequency": "monthly",
+        "unit": "指数",
+        "adjustment": "unknown",
+        "measure": "美国:密歇根大学消费者预期指数"
+      },
+      "maxAgeDays": 65,
+      "file": "files/tbmiccice.csv",
+      "field": "ICE",
+      "precision": 1
+    },
+    {
+      "id": "michigan-inflation-expected",
+      "provider": "michigan",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "密歇根通胀预期",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国:密歇根大学:通胀预期变化"
+      },
+      "maxAgeDays": 65,
+      "file": "files/tbmpx1px5.csv",
+      "field": "PX_MD",
+      "precision": 1
+    },
+    {
+      "id": "michigan-inflation-5y",
+      "provider": "michigan",
+      "version": 1,
+      "frequency": "monthly",
+      "transform": "identity",
+      "scale": 1,
+      "expected": {
+        "name": "密歇根5年通胀预期",
+        "frequency": "monthly",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "美国:密歇根大学:5年通胀预期"
+      },
+      "maxAgeDays": 65,
+      "file": "files/tbmpx1px5.csv",
+      "field": "PX5_MD",
+      "precision": 1
+    },
+    {
+      "id": "vix-daily-official",
+      "provider": "cboe",
+      "version": 1,
+      "frequency": "daily",
+      "transform": "identity",
+      "scale": 1,
+      "precision": 8,
+      "maxAgeDays": 7,
+      "file": "",
+      "field": "CLOSE",
+      "newSeries": {
+        "seriesId": "vix-daily-official",
+        "name": "VIX（Cboe 日度收盘）",
+        "frequency": "daily",
+        "unit": "指数",
+        "adjustment": "nsa",
+        "measure": "Cboe VIX Index daily closing value"
+      },
+      "chartPanel": {
+        "chartId": "market-volatility",
+        "panel": {
+          "title": "VIX（Cboe 日度收盘）",
+          "unit": "指数",
+          "type": "line",
+          "seriesIds": [
+            "vix-daily-official"
+          ],
+          "derive": null
+        },
+        "note": "Cboe 日度收盘值单独展示，原周度 VIX 与 MOVE 保留历史口径。"
+      }
+    },
+    {
+      "id": "chicago-retail-weekly",
+      "provider": "chicagofed",
+      "version": 1,
+      "frequency": "weekly",
+      "transform": "identity",
+      "scale": 1,
+      "precision": 8,
+      "maxAgeDays": 50,
+      "file": "retail_and_food_services_sales_ex_auto.csv",
+      "field": "Weekly Index of Retail Trade",
+      "newSeries": {
+        "seriesId": "chicago-retail-weekly",
+        "name": "Chicago Fed 零售周指数（名义）",
+        "frequency": "weekly",
+        "unit": "百万美元",
+        "adjustment": "sa",
+        "measure": "Weekly Index of Retail Trade; nominal retail and food services ex auto, seasonally adjusted monthly rate; native four-per-month calendar"
+      },
+      "chartPanel": {
+        "chartId": "weekly-activity",
+        "panel": {
+          "title": "Chicago Fed 零售周指数（名义）",
+          "unit": "百万美元",
+          "type": "line",
+          "seriesIds": [
+            "chicago-retail-weekly"
+          ],
+          "derive": null
+        },
+        "note": "CARTS 名义零售周指数为季调月率，保留官方每月 7、14、21、28 日标记；不导入零售销售预测。"
+      }
+    },
+    {
+      "id": "international-de-10y",
+      "provider": "bundesbank",
+      "version": 1,
+      "frequency": "daily",
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "maxAgeDays": 10,
+      "series": "D.REN.EUR.A630.000000WT1010.A",
+      "expected": {
+        "name": "德国10年期国债收益率",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "主要国家利差原始同日序列；沿用来源日历，包括来源已有的非交易日记录，不与其他交易日序列拼接"
+      }
+    },
+    {
+      "id": "de-treasury-2y",
+      "provider": "bundesbank",
+      "version": 1,
+      "frequency": "daily",
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "maxAgeDays": 10,
+      "series": "D.REN.EUR.A610.000000WT0202.A",
+      "expected": {
+        "name": "德国2年国债收益率",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "德国:国债收益率:2年期"
+      }
+    },
+    {
+      "id": "de-treasury-5y",
+      "provider": "bundesbank",
+      "version": 1,
+      "frequency": "daily",
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "maxAgeDays": 10,
+      "series": "D.REN.EUR.A620.000000WT0505.A",
+      "expected": {
+        "name": "德国5年国债收益率",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "德国:国债收益率:5年期"
+      }
+    },
+    {
+      "id": "de-treasury-7y",
+      "provider": "bundesbank",
+      "version": 1,
+      "frequency": "daily",
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "maxAgeDays": 10,
+      "series": "D.REN.EUR.A607.000000WT7070.A",
+      "expected": {
+        "name": "德国7年国债收益率",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "德国:国债收益率:7年期"
+      }
+    },
+    {
+      "id": "de-treasury-15y",
+      "provider": "bundesbank",
+      "version": 1,
+      "frequency": "daily",
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "maxAgeDays": 10,
+      "series": "D.REN.EUR.A615.000000WT1515.A",
+      "expected": {
+        "name": "德国15年国债收益率",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "德国:国债收益率:15年期"
+      }
+    },
+    {
+      "id": "de-treasury-30y",
+      "provider": "bundesbank",
+      "version": 1,
+      "frequency": "daily",
+      "transform": "identity",
+      "scale": 1,
+      "precision": 2,
+      "maxAgeDays": 10,
+      "series": "D.REN.EUR.A640.000000WT3030.A",
+      "expected": {
+        "name": "德国30年国债收益率",
+        "frequency": "daily",
+        "unit": "%",
+        "adjustment": "unknown",
+        "measure": "德国:国债收益率:30年期"
+      }
+    }
+  ]
+}

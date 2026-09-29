@@ -81,3 +81,9 @@ See [DATA_ARCHITECTURE.md](../DATA_ARCHITECTURE.md).
 - `npm run test:api`: migration, integrity and API tests.
 - CI additionally installs Python dependencies, runs backend tests and checks routes after building.
 - Applying a batch now synchronizes SQLite/export after snapshot publication. If sync fails, recover with `npm run data:prepare`.
+
+## Official-source updates
+
+See [DATA_INGESTION.md](../DATA_INGESTION.md). `npm run data:fetch -- --dry-run` fetches all configured official sources and saves a sanitized batch/report in a temporary directory. `npm run data:fetch -- --apply` also preflights, publishes snapshots and syncs SQLite/export. Use `--providers fred bls bea nyfed treasury` to select sources explicitly. A provider failure aborts publication; a no-op creates no release. The separate `update-data.yml` workflow schedules acquisition, checks, validated data commits and deployment dispatch; deployment itself still builds offline from committed snapshots.
+
+Public publications: `npm run data:publications -- --output var/publications-review` checks ISM, SCE, GSCPI, Michigan, Cboe, CARTS and Bundesbank independently; add `--apply` to publish validated updates. Exit 1 means at least one failed provider, even when others succeeded. See `DATA_INGESTION.md` for optional backend OpenRouter configuration.

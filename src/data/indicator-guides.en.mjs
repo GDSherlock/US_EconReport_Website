@@ -17,6 +17,7 @@ const coverage={
     "reverse-repo"
   ],
   "sofr-ois": [
+    "sofr-daily-official",
     "sofr",
     "ois"
   ],
@@ -51,7 +52,8 @@ const coverage={
   ],
   "weekly-activity": [
     "redbook",
-    "weekly-economic-index"
+    "weekly-economic-index",
+    "chicago-retail-weekly"
   ],
   "cpi-inflation": [
     "cpi",
@@ -101,7 +103,8 @@ const coverage={
   ],
   "market-volatility": [
     "move",
-    "vix"
+    "vix",
+    "vix-daily-official"
   ],
   "international-yield-spreads": [
     "international-cn-10y",
@@ -158,11 +161,11 @@ const rows={
  'ΔL = ΔB − ΔT − ΔR. Contributions are ΔB, −ΔT and −ΔR. Only valid observations exactly seven days apart are compared; multiweek changes do not replace missing weeks. The total requires all three components.'],
  'sofr-ois':[
  'Compare overnight secured funding with swap pricing only after identifying instrument conventions.',
- 'SOFR measures overnight funding secured by US Treasuries. OIS is the fixed rate on an overnight index swap, reflecting pricing of floating overnight rates over its term and potentially risk and liquidity premia.',
+ 'Official daily SOFR is shown separately by NY Fed effective date; the legacy weekly SOFR/OIS series retain their original definitions. SOFR measures overnight funding secured by US Treasuries. OIS is the fixed rate on an overnight index swap, reflecting pricing of floating overnight rates over its term and potentially risk and liquidity premia.',
  'Distinguish spot funding changes from swap-market repricing when studying funding pressure and policy expectations.',
  'Rising SOFR with stable OIS warrants examining settlement, collateral and funding demand. Rising OIS with stable SOFR may reflect higher expected overnight rates. A wider negative spread does not automatically mean tighter spot funding.',
  'The source identifies OIS only as USSOC BGN Curncy. Its tenor and floating-leg convention have not been independently confirmed, so the spread is not a pure credit measure, a meeting-specific hike probability or an exact policy path.',
- 'Spread in bp = [SOFR(%) − OIS(%)] × 100. Match source weekly dates without filling gaps; do not assume the dates denote weekly averages or week-end closes.'],
+ 'Spread in bp = [SOFR(%) − OIS(%)] × 100, using only the historical weekly series. Official daily SOFR is excluded. Match source weekly dates without filling gaps; do not assume the dates denote weekly averages or week-end closes.'],
  'treasury-yields':[
  'Separate outright yield moves from changes between maturities.',
  'Nominal Treasury yields at 2, 10 and 30 years; the 10-year minus 2-year spread describes the slope between those maturities.',
@@ -198,7 +201,7 @@ const rows={
  'Surveys do not measure actual production volumes, and PMI levels cannot directly determine GDP. Slower deliveries may reflect strong demand or supply disruption. Different sector compositions limit point-for-point comparison.'],
  'weekly-activity':[
  'Use retail sample sales and broader real activity as complementary high-frequency perspectives.',
- 'Redbook tracks year-on-year same-store sales at sampled retailers. The Weekly Economic Index combines high-frequency real activity signals and is scaled to four-quarter GDP growth.',
+ 'Redbook tracks year-on-year same-store sales at sampled retailers. The Weekly Economic Index combines high-frequency real activity signals and is scaled to four-quarter GDP growth. CARTS measures nominal retail and food services ex auto in millions of dollars at a seasonally adjusted monthly rate, preserving four native date labels per month.',
  'Look for turning points before monthly and quarterly releases and assess whether a single consumption signal is representative.',
  'Redbook can rise because of prices as well as quantities. Higher WEI indicates stronger composite activity. Divergence warrants examining services, industrial activity and sample coverage.',
  'Redbook is neither total retail sales nor real consumption growth; holidays and base effects matter. WEI is an estimate subject to revision, not published GDP or a precise forecast for one quarter.'],
@@ -286,7 +289,7 @@ const rows={
  'MOVE reflects option-implied US Treasury yield volatility. VIX uses S&P 500 options to measure expected volatility over approximately 30 days.',
  'Compare the pricing of uncertainty across rates and equities to locate risk repricing.',
  'Higher MOVE may reflect greater disagreement over rates; higher VIX may reflect demand for equity tail protection. Joint increases warrant attention, but volatility can also rise during sharp rallies.',
- 'Implied volatility includes risk premia and differs from realized volatility or returns. The indices have different units and construction, so levels cannot be compared directly. Weekly observations can miss intraday extremes.'],
+ 'Implied volatility includes risk premia and differs from realized volatility or returns. The indices have different units and construction, so levels cannot be compared directly. Weekly observations can miss intraday extremes. Official VIX daily closes are shown separately and are not spliced into weekly history.'],
  'international-yield-spreads':[
  'Compare relative nominal rate environments without interpreting spreads as risk-free arbitrage returns.',
  'Local-currency 10-year sovereign yields for China, the US, Germany and Japan, shown as China minus US, US minus Germany and US minus Japan.',

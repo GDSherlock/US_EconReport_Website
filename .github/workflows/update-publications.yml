@@ -1,0 +1,90 @@
+name: Update public macro publications
+
+on:
+  schedule:
+    # 02:15 UTC / 10:15 China time; weekends are normally no-ops.
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: official-macro-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: update
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: python -m pip install -r backend/requirements.txt
+      - run: npm ci
+      - name: Fetch independent official publications
+        id: acquisition
+        continue-on-error: true
+        run: python -m backend.publication_refresh --apply --output "$RUNNER_TEMP/macro-ingestion"
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+      - name: Check for a new release
+        id: changes
+        shell: bash
+        run: |
+          if git diff --quiet -- src/data/macro/current.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Verify updated snapshots, API and frontend
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          ASTRO_TELEMETRY_DISABLED: '1'
+        run: |
+          python -m unittest discover -s tests/backend -v
+          npm test
+          npm run check
+          npm run build
+          node scripts/check-chart-routes.mjs
+      - name: Persist validated snapshots and request Pages deployment
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- src/data/macro/current.json src/data/macro/releases src/data/macro/series src/data/macro/charts
+          git commit -m 'data: refresh official macro publications'
+          # Reject concurrent branch updates; never force-push data history.
+          git push origin HEAD:update
+          # Token-generated pushes do not trigger push workflows; dispatch explicitly.
+          gh workflow run deploy.yml --ref update
+      - name: Retain sanitized ingestion report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: publication-audit-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/macro-ingestion/report.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Surface failed or stale providers after preserving verified updates
+        if: always() && steps.acquisition.outcome == 'failure'
+        run: |
+          echo 'One or more publication providers failed. Inspect the sanitized audit artifact.'
+          exit 1

@@ -121,4 +121,6 @@ npm run data:prepare
 npm run test:api
 ```
 
-`npm run dev` starts FastAPI and Astro. Chart controls prefer the pinned local API in development and fall back to localized static histories. Production uses static histories only. `npm run build` prepares and validates the export automatically. See [DATA_ARCHITECTURE.md](DATA_ARCHITECTURE.md) for API and recovery details. Provider adapters are contracts only; automated ingestion is not implemented.
+`npm run dev` starts FastAPI and Astro. Chart controls prefer the pinned local API in development and fall back to localized static histories. Production uses static histories only. `npm run build` prepares and validates the export automatically. See [DATA_ARCHITECTURE.md](DATA_ARCHITECTURE.md) for API and recovery details. Official clients support FRED, BLS, BEA, NY Fed SOFR and U.S. Treasury yield curves. Run `npm run data:fetch -- --dry-run` to preflight or `--apply` to publish validated snapshots. See [DATA_INGESTION.md](DATA_INGESTION.md) for exact coverage, revision safeguards and prerequisites for activating scheduled GitHub updates.
+
+Public official sources: `npm run data:publications -- --output var/publications-review` checks ISM, NY Fed SCE/GSCPI, Michigan, Cboe, Chicago Fed and Bundesbank independently. Add `--apply` to publish verified updates. Any provider failure makes the run fail while other providers continue. Optional OpenRouter assistance is restricted to evidence selection after ISM parsing fails; see [DATA_INGESTION.md](DATA_INGESTION.md).

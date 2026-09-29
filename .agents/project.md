@@ -45,7 +45,7 @@ These items fit the site's long-term direction but **do not exist** in this chec
 
 - **Evaluation** page or section (e.g. scoring past calls against outcomes). No route, data, or component exists.
 - A dedicated **About** route. About content currently lives at `/contact/`.
-- **Automated data ingestion.** New data arrives only as hand-prepared batch JSON applied with `scripts/update-macro-data.mjs`. Provider contracts exist, but there is no scheduled fetch or live external API ingestion. The local FastAPI service is implemented.
+- **Provider coverage beyond the configured registry.** Official fetching exists for FRED, BLS, BEA, NY Fed SOFR, Treasury and six Bundesbank yields; additional data sources still need reviewed mappings/adapters. See `DATA_INGESTION.md`. Remote scheduling requires GitHub activation; local code alone is not a deployed schedule.
 - **Forecast data.** The data model has no forecast/consensus field. Point statuses are only `observed`, `missing`, `provisional`.
 - Note: `origin/master` has commits not on this `update` branch (e.g. bilingual pages and an English brand name). If those are merged, re-verify these docs.
 
@@ -53,7 +53,7 @@ These items fit the site's long-term direction but **do not exist** in this chec
 
 - Reports: one Markdown file per report in `src/content/reports/`. The frontmatter is validated by `src/content.config.ts`.
 - Chart data: SQLite in `var/macro.sqlite3`, generated build inputs in `var/export/macro/`, and immutable migration snapshots in `src/data/macro/` (`current.json`, `releases/`, `series/`, `charts/`). See [architecture.md](architecture.md).
-- Published source attribution on charts is fixed to "Wind、Bloomberg". Internal workbook filenames and cell locators are stored in the data but deliberately not rendered.
+- Published source attribution uses allowlisted provider names, retaining Wind/Bloomberg for legacy observations. Internal workbook filenames and cell locators are never rendered.
 
 ## Deployment target
 

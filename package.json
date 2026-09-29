@@ -17,7 +17,9 @@
     "data:migrate": "node scripts/data-service.mjs migrate",
     "data:export": "node scripts/data-service.mjs export",
     "test:api": ".venv/bin/python -m unittest discover -s tests/backend -v",
-    "api": ".venv/bin/python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000"
+    "api": ".venv/bin/python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000",
+    "data:fetch": "node scripts/fetch-official-data.mjs",
+    "data:publications": "node scripts/fetch-publications.mjs"
   },
   "dependencies": {
     "astro": "^7.3.2",

@@ -45,7 +45,7 @@
 
 中英文版本共用图表组件、历史时间序列和数据版本。报告内图表固定引用其声明的数据版本与期间；「查看最新数据与完整历史」进入当前语言的对应主题页。
 
-历史数据初始化后，通过标准化批次由 Agent 新增或修订。更新保留旧报告引用的版本。页面数据来源标注 Wind、Bloomberg；数据更新日期与各指标统计截止期分别呈现。指标解释中的定义与方法参考链接用于说明概念，与历史数据来源区分。
+历史数据初始化后，已配置的官方来源通过自动获取、标准化批次与校验新增或修订。更新保留旧报告引用的版本。页面按实际来源标注官方机构及历史 Wind、Bloomberg；数据更新日期与各指标统计截止期分别呈现。指标解释中的定义与方法参考链接用于说明概念，与历史数据来源区分。
 
 报告内图表已覆盖两期的「流动性与高频」「美国经济」全部小节，以及美联储政策段落：2026-09-11 为 19 张，2026-09-05 为 14 张，中英文一致。美国国债收益率曲线分别固定于 2026-09-10、2026-09-04。历史序列用于背景对照，保留正文与后补数据可能不同的说明。
 
@@ -121,6 +121,8 @@ npm ci
 npm run dev
 ```
 
-`npm run dev` 自动迁移/导出并启动 FastAPI 和 Astro；`npm run build` 自动执行数据库导出与静态构建。API 文档位于 `http://127.0.0.1:8000/docs`。新增后端验证：`npm run test:api`。密钥仅放在 `.env` / GitHub Secrets，禁止前端变量前缀。FRED、BLS、BEA、NY Fed 已预留适配器契约，尚未自动抓取。
+`npm run dev` 自动迁移/导出并启动 FastAPI 和 Astro；`npm run build` 自动执行数据库导出与静态构建。API 文档位于 `http://127.0.0.1:8000/docs`。新增后端验证：`npm run test:api`。密钥仅放在 `.env` / GitHub Secrets，禁止前端变量前缀。FRED、BLS、BEA、NY Fed SOFR 和美国财政部收益率曲线已实现获取适配器。使用 `npm run data:fetch -- --dry-run` 预检，`npm run data:fetch -- --apply` 写入；范围、历史差异隔离和 GitHub 定时更新启用条件见 [DATA_INGESTION.md](DATA_INGESTION.md)。
 
 数据库表、接口参数、更新与故障恢复、CI 流程见 [数据架构文档](DATA_ARCHITECTURE.md)。
+
+官方公开数据更新：`npm run data:publications -- --output var/publications-review` 可分别检查 ISM、NY Fed SCE/GSCPI、密歇根大学、Cboe、Chicago Fed 和德国央行。加 `--apply` 发布已验证且有变化的数据；任一来源失败会返回失败状态，其余来源继续处理。ISM 从公开 PMI Reports 首页发现 `View Report` 链接，优先解析月报 `At a Glance` 表；公开报告不可用时检查官方 Reports 首页、直达月报和 Inside Supply Management 当月文章。认证跳转会在请求前拦截。OpenRouter 仅保留为独立证据诊断工具，配置及限制见 [DATA_INGESTION.md](DATA_INGESTION.md)。

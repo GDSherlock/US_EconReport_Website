@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { validateSeries, validateDefinition, derivePoints, resolveChart, readRelease, readObject } from '../src/lib/chart-data.mjs';
-import { prepareUpdate, writeUpdate } from '../scripts/update-macro-data.mjs';
+import { prepareUpdate, writeUpdate, validatePreparedGuides } from '../scripts/update-macro-data.mjs';
 import { buildInventory } from '../scripts/macro-inventory.mjs';
 
 const point = (period, value) => ({ period, value, status: value === null ? 'missing' : 'observed', sourceRef: 'test', sourcePublishedAt: null });
@@ -43,6 +43,13 @@ test('revisions preserve old release and chart definition, dry run is read only,
  try {
   const initial={releaseId:'a',sourceEdition:'test only',newSeries:[series()],chartDefinitions:[chart],updates:[]};
   const a=prepareUpdate(root,initial); assert.deepEqual(fs.readdirSync(root),[]); writeUpdate(root,a);
+  const empty=prepareUpdate(root,{releaseId:'unused-fetch',sourceEdition:'test',expectedParentReleaseId:'a',updates:[],newSeries:[],chartDefinitions:[]});
+  assert.equal(empty.noOp,true); writeUpdate(root,empty);
+  assert.equal(readRelease(root).releaseId,'a');
+  assert.equal(fs.existsSync(path.join(root,'releases','unused-fetch.json')),false);
+  const unchanged=prepareUpdate(root,{releaseId:'unused-overlap',sourceEdition:'test',expectedParentReleaseId:'a',updates:[{seriesId:'test-rate',points:[point('2026-09-04',3.65)]}]});
+  assert.equal(unchanged.noOp,true); writeUpdate(root,unchanged);
+  assert.equal(fs.existsSync(path.join(root,'releases','unused-overlap.json')),false);
   const before=resolveChart(root,'a','test-chart');
   assert.match(buildInventory(root),/2026-09-04 \| 3\.65 \| test-chart/);
   assert.throws(()=>prepareUpdate(root,{releaseId:'bad',sourceEdition:'test',updates:[{seriesId:'test-rate',points:[point('2026-09-04',4)]}]}),/reason/i);
@@ -65,4 +72,14 @@ test('annual source weights retain annual periods rather than fabricated monthly
  const s={...series(),frequency:'annual',points:[point('2023',13.743),point('2024',13.698)]};
  assert.doesNotThrow(()=>validateSeries(s,'2026-09-11'));
  assert.throws(()=>validateSeries({...s,points:[point('2026',13)]},'2026-09-11'),/future/);
+});
+
+test('preflight catches missing guide coverage before writing a new chart snapshot',()=>{
+ const root=path.resolve('src/data/macro');
+ const release=readRelease(root);
+ const chart=structuredClone(readObject(root,release.charts['sofr-ois']));
+ chart.panels.push({title:'Synthetic fixture',unit:'%',type:'line',seriesIds:['unexplained-fixture'],derive:null});
+ const prepared={release:{charts:{test:{path:'charts/pending.json'}}},newFiles:[{path:'charts/pending.json',text:JSON.stringify(chart)}]};
+ assert.throws(()=>validatePreparedGuides(root,prepared),/explanation coverage/);
+ assert.equal(readRelease(root).releaseId,release.releaseId);
 });

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { selectRange, buildPanelGeometry } from '../src/lib/chart-geometry.mjs';
-import { renderChartFigure, renderPanels } from '../src/lib/chart-render.mjs';
+import { renderChartFigure, renderPanels, chartPayload } from '../src/lib/chart-render.mjs';
 const panel={title:'Test',unit:'%',type:'line',series:[{name:'rate',frequency:'monthly',points:[{period:'2025-01',value:1},{period:'2025-02',value:null},{period:'2025-03',value:3}]}]};
 test('missing observations split the line; negative bars retain a zero baseline',()=>{
  const g=buildPanelGeometry(panel); assert.equal(g.lines[0].segments.length,2);
@@ -76,4 +76,12 @@ test('deferred data keeps the default figure and table while excluding full hist
  assert.ok(html.includes('"src":"/research/chart-data/test/en/deferred.json"'));
  assert.ok(!html.includes('"points":'));
  assert.ok(html.includes('disabled'));
+});
+
+test('mixed official attribution survives public sanitization without source locators',()=>{
+ const resolved={releaseId:'test',sourceEdition:'test',definition:{chartId:'mixed',title:'Mixed',defaultRange:'all'},panels:[panel],sources:[{label:'private.xlsx',locator:'secret A1'}, {provider:'bea',label:'BEA',url:'https://example.invalid/key=private'}, {provider:'treasury',label:'Treasury'}]};
+ const payload=chartPayload(resolved);
+ assert.deepEqual(payload.sourceLabels,['Wind','Bloomberg','BEA','U.S. Treasury']);
+ assert.ok(!JSON.stringify(payload).includes('private'));
+ assert.match(renderChartFigure(payload,{mode:'report'}),/Wind、Bloomberg、BEA、U.S. Treasury/);
 });

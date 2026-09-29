@@ -49,7 +49,7 @@ These rules are durable. When a task conflicts with one of them, stop and ask th
 - Chart definitions are data. Add or change them through a batch's `chartDefinitions` with an increased `version`, not through page code.
 - Keep units, periods, and provenance intact. Series in one panel must share frequency and unit. Split them into separate panels otherwise.
 - Do not duplicate a dataset under a second `seriesId` or copy data into other files.
-- The public source line is fixed in `chart-render.mjs` as `Wind、Bloomberg`, and tests require that workbook filenames and cell locators never reach the HTML. If a new series comes from a different source, raise it with the user rather than mislabeling it.
+- Public source labels come from the allowlist in `chart-public.mjs`: legacy Wind/Bloomberg plus actual official providers. Workbook filenames, cell locators and credential-bearing URLs must never reach public payloads or HTML. Add provenance and review attribution when introducing a provider.
 - Reuse the existing SVG renderer (`chart-render.mjs`, `chart-geometry.mjs`, `chart-controls.ts`). Keep both wide and narrow (≤480px) outputs working.
 
 ## Git and deployment
@@ -66,4 +66,4 @@ These rules are durable. When a task conflicts with one of them, stop and ask th
 - Preserve release-version links, nulls and provenance. Import conflicts must roll back.
 - Build/dev use generated `var/export/macro/`; never hand-edit it. Keep SQLite and `.venv` out of Git and `dist`.
 - Run backend tests alongside Node tests/check/build/route checks.
-- Keys are backend environment variables only. Provider contracts are reserved; do not claim live ingestion until implemented and verified.
+- Keys are backend environment variables only. Official ingestion uses `backend/ingestion.py` and `backend/providers/series-mappings.json`; see `DATA_INGESTION.md`. Never claim a live fetch, scheduled run or deployment succeeded based only on offline tests.

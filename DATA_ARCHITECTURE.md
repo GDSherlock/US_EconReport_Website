@@ -2,7 +2,7 @@
 
 ## Two execution paths
 
-Local: source evidence / future provider → validated batch → SQLite → FastAPI → existing chart renderer.
+Local: official provider / source evidence → validated batch → SQLite → FastAPI → existing chart renderer.
 
 Production: SQLite → lossless JSON export → Astro build → public chart JSON + HTML/SVG → GitHub Pages. Pages never runs Python or contacts a provider.
 
@@ -67,7 +67,7 @@ Interactive documentation: `http://127.0.0.1:8000/docs`.
 
 Omitted `release_id` uses the current pointer. Observations accept inclusive `start` / `end` in the series' native period format (`YYYY-MM-DD`, `YYYY-MM`, `YYYY-Qn`), `limit` (1–100000, default 10000), `offset` (>=0). Unknown release/series/chart returns 404; invalid bounds/pagination 422; absent database 503. Chart and series detail endpoints return complete histories; paginate observations for analytical clients.
 
-The API is a local research service, not an authenticated public deployment. Public GitHub Pages exposes only sanitized `/chart-data/{releaseId}/{chartId}.json`; raw provenance and source locators are excluded, using the same sanitizer as embedded payloads.
+The API is a local research service, not an authenticated public deployment. Public GitHub Pages exposes only sanitized `/chart-data/{releaseId}/{locale}/{chartId}.json`; raw provenance and source locators are excluded, using the same sanitizer as embedded payloads.
 
 ## Updating data and recovery
 
@@ -81,9 +81,11 @@ Snapshot publication and SQLite sync span two storage systems. If synchronizatio
 
 ## Providers and secrets
 
-`backend/providers/` defines a typed adapter contract and registrations for FRED, BLS, BEA and NY Fed. These are extension points, **not implemented live ingestion clients**. A future adapter produces the existing batch format and uses the same dry-run/apply validation path; it must not insert SQL rows directly. Add fixtures and verify mappings, units, revisions, frequency, missing values and publication dates before enabling fetches. Existing chart attribution remains Wind/Bloomberg; review attribution before introducing other providers.
+`backend/providers/clients.py` implements FRED, BLS, BEA, NY Fed SOFR and U.S. Treasury clients. `backend/providers/series-mappings.json` specifies 122 reviewed target mappings. `backend/ingestion.py` fetches, transforms and compares data, then calls the existing batch updater; it never writes SQL directly. See [DATA_INGESTION.md](DATA_INGESTION.md) for exact coverage, revision safeguards, commands and scheduling.
 
-Copy `.env.example` to `.env` for backend-only keys. Never use `PUBLIC_` / `VITE_` prefixes, embed keys in source URLs, log them, or put them in batches/snapshots. CI provider jobs, if added, read GitHub Secrets in the Python ingestion step only. Current deployment requires no provider credentials or network data fetches. `.env`, database files and derived exports are ignored and are outside `dist/`.
+Run `npm run data:fetch -- --dry-run` to fetch and preflight, or add `--apply` to publish and synchronize SQLite/export. Legacy observations are preserved; only matching API-owned mappings receive automatic revisions. Daily official SOFR is a separate series/panel because the historical weekly definition cannot be inferred. All-provider failures prevent batch publication; no-op runs still pass the Node preflight and create no release. The audit records a candidate ID but reports an actual release ID only after successful apply. SQLite import writes observations, releases and its current setting in one transaction; immutable snapshot publication and SQLite synchronization remain sequential and recoverable as described above. Chart attribution uses allowlisted official provider names alongside legacy Wind/Bloomberg sources.
+
+Keep `FRED_API_KEY`, `BLS_API_KEY` and `BEA_API_KEY` in backend `.env` or GitHub Secrets. SOFR/Treasury need no key. Never use frontend environment prefixes. `update-data.yml` runs acquisition and verification daily, persists validated snapshots on `update`, and explicitly dispatches `deploy.yml`. Deploy/build itself still works entirely offline from snapshots. Enabling the remote schedule requires the workflow on the default branch, code on `update`, configured Secrets and suitable repository permissions; adding a workflow locally does not activate it.
 
 ## Verification and deployment
 
@@ -100,3 +102,5 @@ node scripts/check-chart-routes.mjs --base /macro
 CI installs Node/Python dependencies, runs backend and Node tests, checks Astro, imports/exports data through `prebuild`, builds and validates the configured base-path routes, then uploads only `dist/` to Pages. No service, SQLite file or private snapshot archive is deployed.
 
 Implementation references: [FastAPI testing](https://fastapi.tiangolo.com/tutorial/testing/) and [Vite proxy configuration](https://vite.dev/config/server-options/#server-proxy).
+
+Public ISM, NY Fed SCE/GSCPI, Michigan, Cboe and Chicago Fed adapters live in `backend/providers/publications.py`; the six Bundesbank yield mappings use `backend/providers/clients.py`. `npm run data:publications -- --output var/publications-review` checks each source independently. ISM ingestion requires the public report's `At a Glance` table; the optional OpenRouter evidence selector is separate from ingestion and cannot write data. See [DATA_INGESTION.md](DATA_INGESTION.md) for calendar, provenance, scheduling and current-month rules.

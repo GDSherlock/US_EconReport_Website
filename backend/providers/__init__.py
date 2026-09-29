@@ -1,7 +1,6 @@
-"""Provider contracts: adapters produce existing validated update batches.
+"""Official data adapters produce validated batches; see clients.py, series-mappings.json and ingestion.py.
 
-No live fetching is enabled until endpoint/series mappings and source attribution
-are reviewed. Secrets belong only in environment variables, never source metadata.
+Secrets belong only in environment variables, never source metadata.
 """
 from dataclasses import dataclass
 from typing import Protocol
@@ -21,6 +20,7 @@ PROVIDERS = {
     'bls': ProviderConfig('bls', 'https://api.bls.gov/publicAPI/v2/', 'BLS_API_KEY'),
     'bea': ProviderConfig('bea', 'https://apps.bea.gov/api/data/', 'BEA_API_KEY'),
     'nyfed': ProviderConfig('nyfed', 'https://markets.newyorkfed.org/api/', 'NYFED_API_KEY'),
+    'treasury': ProviderConfig('treasury', 'https://home.treasury.gov/', ''),
 }
 
 class Provider(Protocol):
@@ -32,3 +32,6 @@ class Provider(Protocol):
         Apply through update-macro-data.mjs, never write observations directly.
         """
         ...
+
+from .clients import PUBLICATION_URLS
+PROVIDERS.update({name: ProviderConfig(name, url, '') for name, url in PUBLICATION_URLS.items()})

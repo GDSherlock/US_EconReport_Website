@@ -1,7 +1,11 @@
 import expansionCopy from './macro-expansion-copy.en.mjs';
 import reportChartCopy from './report-chart-copy.en.mjs';
 // Display-only translations. Never alter the immutable data objects or numeric units.
-const pairs=`金融流动性规模|Financial liquidity
+const pairs=`VIX（Cboe 日度收盘）|VIX (Cboe daily close)
+Chicago Fed 零售周指数（名义）|Chicago Fed Weekly Index of Retail Trade (nominal)
+Cboe 日度收盘值单独展示，原周度 VIX 与 MOVE 保留历史口径。|Cboe daily closes are shown separately; legacy weekly VIX and MOVE retain their original definitions.
+CARTS 名义零售周指数为季调月率，保留官方每月 7、14、21、28 日标记；不导入零售销售预测。|CARTS nominal retail trade is a seasonally adjusted monthly rate with native day 7, 14, 21 and 28 labels; sales projections are excluded.
+金融流动性规模|Financial liquidity
 按工作簿口径：美联储负债 − TGA − 逆回购。该口径是研究用代理指标。|Federal Reserve liabilities minus TGA and reverse repos; a research proxy.
 金融流动性|Financial liquidity
 美联储负债|Federal Reserve liabilities
@@ -116,6 +120,10 @@ VIX 指数|VIX index
 美元兑其他欧洲货币|US dollar against other European currencies
 美元兑其他亚洲与美洲货币|US dollar against other Asian and American currencies`;
 export const chartCopyEn={...Object.fromEntries(pairs.split('\n').map(line=>line.split('|'))),...reportChartCopy,...expansionCopy};
+chartCopyEn['SOFR（NY Fed 日度）']='SOFR (NY Fed daily)';
+chartCopyEn['NY Fed发布的SOFR日度利率，按effectiveDate记录；不填补非发布日，不与历史工作簿周度SOFR混接。']='Official NY Fed daily SOFR by effective date. No filling of non-publication days or splicing with the historical weekly source.';
+const legacySofrNote='2026-09-04 OIS存在未解决冲突：历史区3.8092%、摘要区3.65245%、9月5日报告3.7933%。保留历史区既有值，不代表已确认；SOFR−OIS利差同样受影响。OIS期限仍待核实。';
+chartCopyEn[legacySofrNote+' 官方日度SOFR独立展示；原周度SOFR与OIS保留历史口径，暂停自动更新。']=chartCopyEn[legacySofrNote]+' Official daily SOFR is shown separately. Historical weekly SOFR and OIS retain their original definitions and are not automatically updated.';
 for (const n of [1,2,3,6]) chartCopyEn[`美国国债 ${n}个月`]=`US Treasury ${n}-month`;
 for (const n of [1,2,3,5,7,10,20,30]) chartCopyEn[`美国国债 ${n}年`]=`US Treasury ${n}-year`;
 for (const n of [1,3,5]) chartCopyEn[`${n}年通胀预期中位数`]=`${n}-year median inflation expectation`;
@@ -138,3 +146,7 @@ export function localizeChart(resolved,locale='zh') {
  if(locale==='zh')return resolved;
  return {...resolved,definition:{...resolved.definition,title:chartText(resolved.definition.title,locale),note:chartText(resolved.definition.note,locale)},panels:resolved.panels.map(p=>({...p,title:chartText(p.title,locale),...(p.tenors?{tenors:p.tenors.map(t=>({...t,label:t.months<12?`${t.months}M`:`${t.months/12}Y`}))}:{}),series:p.series.map(s=>({...s,name:chartText(s.name,locale)}))})),metadata:resolved.metadata.map(s=>({...s,name:chartText(s.name,locale),measure:chartText(s.measure,locale)}))};
 }
+
+chartCopyEn["两个波动率指数分别展示；沿用附件周度观测，不推断日收盘或周均口径。 Cboe 日度收盘值单独展示，原周度 VIX 与 MOVE 保留历史口径。"]=chartCopyEn["两个波动率指数分别展示；沿用附件周度观测，不推断日收盘或周均口径。"]+' '+chartCopyEn["Cboe 日度收盘值单独展示，原周度 VIX 与 MOVE 保留历史口径。"];
+
+chartCopyEn["不同口径分面展示，不将两个指标的数值直接比较。 CARTS 名义零售周指数为季调月率，保留官方每月 7、14、21、28 日标记；不导入零售销售预测。"]=chartCopyEn["不同口径分面展示，不将两个指标的数值直接比较。"]+' '+chartCopyEn["CARTS 名义零售周指数为季调月率，保留官方每月 7、14、21、28 日标记；不导入零售销售预测。"];
