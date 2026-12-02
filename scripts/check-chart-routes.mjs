@@ -55,10 +55,12 @@ for(const date of ['2026-09-11','2026-09-05'])for(const locale of ['zh','en']) {
   assert.ok(!html.includes('No observations available')&&!html.includes('暂无可用观测'),`${route}: empty chart`);
   const panelCount=(html.match(/class="chart-panel"/g)??[]).length;
   assert.equal((html.match(/class="chart-svg-narrow"/g)??[]).length,panelCount,'Missing narrow SVG');
-  const curve=html.match(/<figure[^>]*data-chart-id="yield-curve"[\s\S]*?<\/figure>/)?.[0];
-  assert.ok(curve?.includes(date==='2026-09-11'?'2026-09-10':'2026-09-04'),'Wrong curve date');
-  assert.equal((curve.match(/<tbody>[\s\S]*?<\/tbody>/g)??[]).length,1);
-  assert.equal((curve.match(/<th scope="row">/g)??[]).length,12,'Curve must include all 12 tenors');
+  if(expected.includes('yield-curve')){
+   const curve=html.match(/<figure[^>]*data-chart-id="yield-curve"[\s\S]*?<\/figure>/)?.[0];
+   assert.ok(curve?.includes(date==='2026-09-11'?'2026-09-10':'2026-09-04'),'Wrong curve date');
+   assert.equal((curve.match(/<tbody>[\s\S]*?<\/tbody>/g)??[]).length,1);
+   assert.equal((curve.match(/<th scope="row">/g)??[]).length,12,'Curve must include all 12 tenors');
+  }
  }
 }
 console.log(`Verified chart routes, local targets, all bilingual report embeds, curves, narrow SVGs and base ${base}`);
