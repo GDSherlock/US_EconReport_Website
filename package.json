@@ -19,7 +19,18 @@
     "test:api": ".venv/bin/python -m unittest discover -s tests/backend -v",
     "api": ".venv/bin/python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000",
     "data:fetch": "node scripts/fetch-official-data.mjs",
-    "data:publications": "node scripts/fetch-publications.mjs"
+    "data:publications": "node scripts/fetch-publications.mjs",
+    "report:prepare": "node scripts/report.mjs prepare",
+    "report:baseline": "node scripts/report.mjs baseline",
+    "report:calendar": "node scripts/report-calendar.mjs",
+    "report:readiness": "node scripts/report-readiness.mjs",
+    "report:research-plan": "node scripts/research.mjs plan",
+    "report:research-capture": "node scripts/research.mjs capture",
+    "report:research-validate": "node scripts/research.mjs validate",
+    "report:write": "node scripts/write-report.mjs",
+    "report:review-plan": "node scripts/publish-report.mjs review-plan",
+    "report:review": "node scripts/publish-report.mjs review",
+    "report:publish": "node scripts/publish-report.mjs publish"
   },
   "dependencies": {
     "astro": "^7.3.2",

@@ -87,6 +87,18 @@
 
 ## 本地开发与校验
 
+### 周报正文自动化
+
+已实现完整 release baseline、确定性更新检测和 Weekly Fact Pack。历史周报没有可证明的原始数据快照，首次只能显式初始化：
+
+```sh
+npm run report:prepare -- --start 2026-09-12 --end 2026-09-29 --initial
+```
+
+产物保存在 `var/report-runs/<hash>/`；相同输入重复运行复用原产物，不创建数据 release。未来正式报告明确 `dataReleaseId` / `dataCutoff` 后，可用 `npm run report:baseline -- --report YYYY-MM-DD` 保存完整 baseline，之后 prepare 自动选择上一期。架构见 [REPORT_AUTOMATION.md](REPORT_AUTOMATION.md)。
+
+第二阶段提供 `report:research-plan`、`report:research-capture`、`report:research-validate`：生成检索任务、抓取指定公开URL、验证结构化证据，通过后导出分节写作输入。完整搜索需联网研究员/agent执行；版本化Prompt独立保存，失败保留审计记录。LLM正文生成与本地发布尚未实现，所有运行仍禁止发布。详见 [REPORT_RESEARCH.md](REPORT_RESEARCH.md)。
+
 需要 Node.js **>= 22.19.0** 和 Python **>= 3.9**；首次运行先按下方 SQLite 数据服务章节安装后端依赖。
 
 ```sh
@@ -125,4 +137,10 @@ npm run dev
 
 数据库表、接口参数、更新与故障恢复、CI 流程见 [数据架构文档](DATA_ARCHITECTURE.md)。
 
-官方公开数据更新：`npm run data:publications -- --output var/publications-review` 可分别检查 ISM、NY Fed SCE/GSCPI、密歇根大学、Cboe、Chicago Fed 和德国央行。加 `--apply` 发布已验证且有变化的数据；任一来源失败会返回失败状态，其余来源继续处理。ISM 从公开 PMI Reports 首页发现 `View Report` 链接，优先解析月报 `At a Glance` 表；公开报告不可用时检查官方 Reports 首页、直达月报和 Inside Supply Management 当月文章。认证跳转会在请求前拦截。OpenRouter 仅保留为独立证据诊断工具，配置及限制见 [DATA_INGESTION.md](DATA_INGESTION.md)。
+官方公开数据更新：`npm run data:publications -- --output var/publications-review` 可分别检查 ISM、NY Fed SCE/GSCPI、密歇根大学、Cboe、Chicago Fed 和德国央行。加 `--apply` 发布已验证且有变化的数据；任一来源失败会返回失败状态，其余来源继续处理。ISM 从公开 PMI Reports 首页发现 `View Report` 链接，优先解析月报 `At a Glance` 表；公开报告不可用时检查官方 Reports 首页、直达月报和 Inside Supply Management 当月文章。认证跳转会在请求前拦截。在数据采集链路中，OpenRouter 仅用作独立证据诊断工具，配置及限制见 [DATA_INGESTION.md](DATA_INGESTION.md)。
+
+第三阶段已提供本地结构化写作、受控数值引用、独立语义审查与不可变缓存。使用 `npm run report:write -- --run <data-run> --research <validated-research-run>`；复用现有 OpenRouter 配置，生成草稿只保存在 `var/`，仍禁止正式发布。真实研究包未完成前不会绕过门槛调用写作。操作与限制见 [REPORT_WRITING.md](REPORT_WRITING.md)。
+
+第四阶段新增综合判断与摘要、报告级审查、人审内容绑定及可恢复本地发布。入口为 `report:review-plan`、`report:review`、`report:publish`；发布成功同步登记下一期使用的 baseline，初始化数据和缺少人审的报告仍被阻断。操作与真实数据限制见 [REPORT_PUBLICATION.md](REPORT_PUBLICATION.md)。
+
+月度发布覆盖审计：`report:calendar` 准备全量清单和待审 manifest；`report:readiness` 检查官方证据、缺期、空值及截止期，不将“数据库未变化”当作“没有发布”。尚未接入所有窗口的写作/发布绑定；2026-09-29 已按用户要求设持久发布阻断。契约见 [REPORT_READINESS.md](REPORT_READINESS.md)，第一批实跑缺口和边界见 [REPORT_DATA_PREPARATION.md](REPORT_DATA_PREPARATION.md)。

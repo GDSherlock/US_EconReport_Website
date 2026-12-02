@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "version": "3.0.0",
+  "modelIndependent": true,
+  "templates": [
+    {
+      "id": "research-fed",
+      "file": "research-fed.md",
+      "version": "1.0.0",
+      "stage": "research",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "research-evidence/v1",
+      "sha256": "067f11b615ad15a3e5055a85ce7c6d1517fa4c54e3c7efa9624ce0460d107078"
+    },
+    {
+      "id": "research-ecb-boj",
+      "file": "research-ecb-boj.md",
+      "version": "1.0.0",
+      "stage": "research",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "research-evidence/v1",
+      "sha256": "3565c1d61ba8bcaafbae5946bd12ae215f87f8d37e328869f7410cc9f66e4fee"
+    },
+    {
+      "id": "research-news",
+      "file": "research-news.md",
+      "version": "1.0.0",
+      "stage": "research",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "research-evidence/v1",
+      "sha256": "bbfcbd2ff7b24d491eef80c93f62ea993de13e83f1e64b6e16b74bde78fc7adf"
+    },
+    {
+      "id": "write-us-data",
+      "file": "write-us-data.md",
+      "version": "2.0.0",
+      "stage": "writing",
+      "inputSchema": "writing-task/v2",
+      "outputSchema": "section-claims/v2",
+      "sha256": "d4ab8e059d3b124216d6bcbea490d2b73ef85eafb7b8f235cfd99408fe329304"
+    },
+    {
+      "id": "write-fed",
+      "file": "write-fed.md",
+      "version": "2.0.0",
+      "stage": "writing",
+      "inputSchema": "writing-task/v2",
+      "outputSchema": "section-claims/v2",
+      "sha256": "6733b86d5434c0ca411ee979efaaa97f7da2c946afd188dc08a6dc5d0e2e17e2"
+    },
+    {
+      "id": "write-ecb-boj",
+      "file": "write-ecb-boj.md",
+      "version": "2.0.0",
+      "stage": "writing",
+      "inputSchema": "writing-task/v2",
+      "outputSchema": "section-claims/v2",
+      "sha256": "c10aa31ea455b59a6a5e7b32d8e8dcbfb23a7b00ddf343e36962bb880b928003"
+    },
+    {
+      "id": "write-news",
+      "file": "write-news.md",
+      "version": "2.0.0",
+      "stage": "writing",
+      "inputSchema": "writing-task/v2",
+      "outputSchema": "section-claims/v2",
+      "sha256": "2e6879ee7eaa77c5e206e52dec937b3e61dfb5926496b64b5f95ee8472a5291f"
+    },
+    {
+      "id": "review-writing",
+      "file": "review-writing.md",
+      "version": "2.0.0",
+      "stage": "review",
+      "inputSchema": "writing-task/v2",
+      "outputSchema": "writing-review/v2",
+      "sha256": "6616e0fd2dac5922d203742af4bc515d0b04582124025e3c0600fe8b814378c4"
+    },
+    {
+      "id": "write-synthesis",
+      "file": "write-synthesis.md",
+      "version": "3.0.0",
+      "stage": "writing",
+      "inputSchema": "synthesis-context/v3",
+      "outputSchema": "synthesis/v3",
+      "sha256": "3c2cd2e0c119b4b0ff704c6431daf1a5d9f495ee81ba2c7df13ba30a4a157db0"
+    },
+    {
+      "id": "review-report",
+      "file": "review-report.md",
+      "version": "3.0.0",
+      "stage": "review",
+      "inputSchema": "synthesis-context/v3",
+      "outputSchema": "report-review/v3",
+      "sha256": "88dae911d665e533e82d843f4bfe513b6c6929d57642de512de1d83657127060"
+    }
+  ]
+}

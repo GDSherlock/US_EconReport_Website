@@ -1,0 +1,1070 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "description": "Reviewed release-family identities, not an update allowlist. New or semantically changed series remain blocked until mapped. Discovery URLs do not prove release dates.",
+  "groups": [
+    {
+      "groupId": "employment",
+      "institution": "BLS",
+      "discoveryUrl": "https://www.bls.gov/schedule/2026/09_sched.htm",
+      "series": [
+        {
+          "seriesId": "employment-population-ratio",
+          "semanticHash": "36a37a8d82f74a941cc4508516538b887f99e9fd8af1b0409f0a41954f378079"
+        },
+        {
+          "seriesId": "participation-rate",
+          "semanticHash": "d37143a0e43c1e96bb2f400d24b5f622b00153e0e69139431ca2101f6d783387"
+        },
+        {
+          "seriesId": "payroll-change",
+          "semanticHash": "3369e0e8e345c8ec134449cbeab813cc6d135fbe02e73dec6537a6cd6ac8a51f"
+        },
+        {
+          "seriesId": "payroll-change-3m-average",
+          "semanticHash": "aa781528e414790ef96daf530cf84d1053dfa05e7384e462cb1596e347ff4436"
+        },
+        {
+          "seriesId": "payroll-construction",
+          "semanticHash": "6a64a9f773940a04686cea5bada5e6104168806bc2ab5f567ec94f77a5da7d15"
+        },
+        {
+          "seriesId": "payroll-durable",
+          "semanticHash": "fce647eed91bb7eae899eb8024b0ba5a31876b0e312fe939c11feabbea787cf9"
+        },
+        {
+          "seriesId": "payroll-education-health",
+          "semanticHash": "b708bba9512c128430fb820430baed14b7660d38de4d577d92d2b08d85bfb94a"
+        },
+        {
+          "seriesId": "payroll-finance",
+          "semanticHash": "e5f403b1fe05ddd27eb4d5e4970acbea7f2838861cf4a058d5bdba3adb6cafa1"
+        },
+        {
+          "seriesId": "payroll-government",
+          "semanticHash": "e5ad8f45df971676ba5d423cf5c041e69aaa287abe4494b52d2e3b2b032075b7"
+        },
+        {
+          "seriesId": "payroll-health-social",
+          "semanticHash": "144dfc577dcfe4eaffd6de04f9286c348c870e79c9646187dc95812e09340340"
+        },
+        {
+          "seriesId": "payroll-information",
+          "semanticHash": "5987105021a1a628506bb66c63fd95f4e6c1ccde4cab238f327ec165c4b32e82"
+        },
+        {
+          "seriesId": "payroll-leisure",
+          "semanticHash": "f22b3b63be3163b108c7ad0670c4324c4b738ecb8da7bab8f822e639dc9a9252"
+        },
+        {
+          "seriesId": "payroll-manufacturing",
+          "semanticHash": "932e48dbd00e12fa660e26bc44b6952362fc333e2c36c16abec2b09380d62a35"
+        },
+        {
+          "seriesId": "payroll-mining",
+          "semanticHash": "bcd05f12738d7e3b567c005b53fbc5cf46de312630b0a6fff0b737704c972019"
+        },
+        {
+          "seriesId": "payroll-nondurable",
+          "semanticHash": "9b8bc6dcc7ba3bf84e77ef0513486cb312372f0f3cd586973be94767b7c747b3"
+        },
+        {
+          "seriesId": "payroll-other",
+          "semanticHash": "91581eeb167d2f24b127eb1508717bbaf00e34c100672765fe71a4bf13d50506"
+        },
+        {
+          "seriesId": "payroll-professional",
+          "semanticHash": "6f59642af5b0387e694274c1516d4a830958b391a73b69651c25276380840848"
+        },
+        {
+          "seriesId": "payroll-retail",
+          "semanticHash": "743890c1f25ff1bde451bab05fb6c611ff44175c982ac69f6660b3b0cf28fb07"
+        },
+        {
+          "seriesId": "payroll-temporary",
+          "semanticHash": "9fb51799fde31dd339d21d02323ed51a07d183bf62fa78a0eb865feab8b76800"
+        },
+        {
+          "seriesId": "payroll-transport",
+          "semanticHash": "6988fb8aa587616d3dc708a086657a61f8efd49cd9872105b1118a93ace147d6"
+        },
+        {
+          "seriesId": "payroll-utilities",
+          "semanticHash": "6581aafa1cf0f64fa27da1230e42b5284a6c7b44739a7ee424989b1e703beb9b"
+        },
+        {
+          "seriesId": "payroll-wholesale",
+          "semanticHash": "0466fa7f5a19b82d9ab7f2f875de0aaf85c594ca8238d328ac84bb2cadcef1e6"
+        },
+        {
+          "seriesId": "unemployment-asian",
+          "semanticHash": "11a7461dca4fc3b377c1e792e0fca05bcf3fad7ca5d51128ee822f11b9772369"
+        },
+        {
+          "seriesId": "unemployment-black",
+          "semanticHash": "a81e708c6628dd74e1da2d73de96104ac1a0af72f56913a8afeac3e50d4d1a47"
+        },
+        {
+          "seriesId": "unemployment-hispanic",
+          "semanticHash": "ffb0ede0a1e207b4b807e54fde6273b15118579ad82233965d5d675747bdf7f0"
+        },
+        {
+          "seriesId": "unemployment-rate",
+          "semanticHash": "2884c9b23cad5774283e3c6f2c7bcab73584bfac1aded74511e90e7b9053877f"
+        },
+        {
+          "seriesId": "unemployment-u1",
+          "semanticHash": "b78943108054c9a97145f79b8b6c21980d6475ade5b17fae33e41c9bf23c7d68"
+        },
+        {
+          "seriesId": "unemployment-u2",
+          "semanticHash": "ac8bdf360e7de31c3e0653e608777d2a00c585d5370cee97e84117fd6afaff2d"
+        },
+        {
+          "seriesId": "unemployment-u4",
+          "semanticHash": "0b84422497cfb9a67e649806d799b71e5f97bc572c178a9c749f3110b7740b8e"
+        },
+        {
+          "seriesId": "unemployment-u5",
+          "semanticHash": "4012938e4bc1dfc39198290291621c0aff6b4be255b926e78099495866e49642"
+        },
+        {
+          "seriesId": "unemployment-u6",
+          "semanticHash": "77a050c2a9d71edd8a94e457aa9948d30d14705d314d99ab4b1ba7b682016877"
+        },
+        {
+          "seriesId": "unemployment-white",
+          "semanticHash": "cfb983d7f985c6fa85b720373ef376af6f9effa4f730f4a30ed6749c56b2b670"
+        },
+        {
+          "seriesId": "wage-construction-mom",
+          "semanticHash": "3b777a7e978afb9bbdbe0402f25e1ae2a431469f6f7b14044646eac15a1d3779"
+        },
+        {
+          "seriesId": "wage-construction-yoy",
+          "semanticHash": "7cc01607519829605bbab539c791527aeb47dbd7f44bb0d12fa93d9f85e50ee2"
+        },
+        {
+          "seriesId": "wage-durable-mom",
+          "semanticHash": "923b135b7f56a67165b846cb36aa013fe4b9088d50e92bc815e8ea2b8bccabf1"
+        },
+        {
+          "seriesId": "wage-durable-yoy",
+          "semanticHash": "07ae45e486bf769d2cf5165bea3c587cb2489f64c1a6b746f9630bf921147915"
+        },
+        {
+          "seriesId": "wage-education-health-mom",
+          "semanticHash": "322072bf2b1d7a1254d7136c7e37e1e6a6f972f31fbcc9842fea3b59faf49804"
+        },
+        {
+          "seriesId": "wage-education-health-yoy",
+          "semanticHash": "beb7accfa06e25b993cee84abc64417f592b2b901cb5d0f596fd8d98d4cbd3d2"
+        },
+        {
+          "seriesId": "wage-finance-mom",
+          "semanticHash": "678a858fbdea6ec91f17f07118baf860b868bb6cf9a41a11d8301b58a0754845"
+        },
+        {
+          "seriesId": "wage-finance-yoy",
+          "semanticHash": "93a4af5989ed05041c0fd1b14065bd4b119726b4dedcec4a755cd380a721aea7"
+        },
+        {
+          "seriesId": "wage-goods-mom",
+          "semanticHash": "d45582012687284f077f9b168178195b95a61b2e5554f0ff0012ca01fcb49bf2"
+        },
+        {
+          "seriesId": "wage-goods-yoy",
+          "semanticHash": "fc49a49afb2fff84ffe4904d18b019c0418e1c831ee6c8bbbfe3ee1e3793952e"
+        },
+        {
+          "seriesId": "wage-information-mom",
+          "semanticHash": "2fa8ca8d19abd499d4f146a412fea3476ebfc37b50afc8972658962f290db057"
+        },
+        {
+          "seriesId": "wage-information-yoy",
+          "semanticHash": "33a63c817dc12e4cb67b5500c9a150e96441d40125bd6563c52c2440aa02304b"
+        },
+        {
+          "seriesId": "wage-leisure-mom",
+          "semanticHash": "5ebbe787de56eef50df2b1e9b05570e23613ae83579a440414f051d38370f743"
+        },
+        {
+          "seriesId": "wage-leisure-yoy",
+          "semanticHash": "98ef19bb20c005e4846f5d02f2f2f21ef867dadf769e51ade7aa9941a448ea14"
+        },
+        {
+          "seriesId": "wage-manufacturing-mom",
+          "semanticHash": "c0cf8ea553d03771405ae05b6184613c728704eb366f9796ee72398440530bca"
+        },
+        {
+          "seriesId": "wage-manufacturing-yoy",
+          "semanticHash": "a23fda1405913e7e09bc5a6b54dcac165cbf2003c1536835b4e4b15233d2afb3"
+        },
+        {
+          "seriesId": "wage-mining-mom",
+          "semanticHash": "b953cdb7d8383e46278cbb2be7be34f98e520ff01d16672430f21e9366df0c22"
+        },
+        {
+          "seriesId": "wage-mining-yoy",
+          "semanticHash": "ec3093b77fd884276999527d28329f8fd16d8bef44cc4f20d40c9682bfe55a86"
+        },
+        {
+          "seriesId": "wage-mom",
+          "semanticHash": "d0b0977044f6cf86140d81dee7052a1392c60938a323edea73a61ec5add70c3f"
+        },
+        {
+          "seriesId": "wage-nondurable-mom",
+          "semanticHash": "5a880fcbc2594e6c6870d1aa7a2007fb5298a4bd70f4f82f69bef09996f62714"
+        },
+        {
+          "seriesId": "wage-nondurable-yoy",
+          "semanticHash": "93410a0eb45061ad627158fac5b4d18a66b699346bc4bb917de8106065fcc8a2"
+        },
+        {
+          "seriesId": "wage-other-mom",
+          "semanticHash": "f9a2e5c6bfaf05350f489e8677cc60d05d20a44a018f961d3f562b7702734571"
+        },
+        {
+          "seriesId": "wage-other-yoy",
+          "semanticHash": "eb7bc6d1c0290aba10187da8eca212e312f33ea99c7582f365f02f76b548527a"
+        },
+        {
+          "seriesId": "wage-professional-mom",
+          "semanticHash": "ad2b13e9d979522640c6c3964df74caac8eb56712b8e7cc13865da1738dd1414"
+        },
+        {
+          "seriesId": "wage-professional-yoy",
+          "semanticHash": "2c1c480cbb6e316318ceb57df68e80135f068c750b5f7e5fa057123f99ee6a4f"
+        },
+        {
+          "seriesId": "wage-retail-mom",
+          "semanticHash": "711ad40227e35ee7fe705154e51b17b9e2b27a78af478c2ea99d6fd6bc09329f"
+        },
+        {
+          "seriesId": "wage-retail-yoy",
+          "semanticHash": "2159a016ce485176f9d78e66cde5fc7f7ecf0b28e9a9e9b45e08f7c7f2331228"
+        },
+        {
+          "seriesId": "wage-services-mom",
+          "semanticHash": "6856dad9af8f2ea381c61bf4445824dd46a5509e3b2efec3cd51387929163ed2"
+        },
+        {
+          "seriesId": "wage-services-yoy",
+          "semanticHash": "d1405e1678b79f68a96d6101e28139772e3a8b1a67abc29d909fb479c1589f2b"
+        },
+        {
+          "seriesId": "wage-trade-transport-utilities-mom",
+          "semanticHash": "3ba5182b7026d8f7d0cdd437cc243b47cd11b74d404713685c843c77e4bcf074"
+        },
+        {
+          "seriesId": "wage-trade-transport-utilities-yoy",
+          "semanticHash": "6ac0a7afd66b5f810ef153cc11029559762a05fb31f47de0580029d5e5ff7ce1"
+        },
+        {
+          "seriesId": "wage-transport-mom",
+          "semanticHash": "758e2437926f4d5f6aa34b14f02152a5de8743bab2ab3ca5496db190df27924a"
+        },
+        {
+          "seriesId": "wage-transport-yoy",
+          "semanticHash": "ecc25c0deea471d149414d8d121fe65054368bc2df4301bb85621ccea6f12822"
+        },
+        {
+          "seriesId": "wage-utilities-mom",
+          "semanticHash": "cca6edc25f2eee2f8980abcd72e6825cbd000a5ce4a10668500613c4c307472c"
+        },
+        {
+          "seriesId": "wage-utilities-yoy",
+          "semanticHash": "53791ac44b00b29c3ab66cd7a554cd4e64b9f2eb97c5e98b1cd27f5dd5994400"
+        },
+        {
+          "seriesId": "wage-wholesale-mom",
+          "semanticHash": "881c470c2c289a61239518ace0f3d9a49744866bcb6037c4798cfc3351cf49f4"
+        },
+        {
+          "seriesId": "wage-wholesale-yoy",
+          "semanticHash": "b86dda80a7ea7d85d18cff8f1bb56848dda08eadba2cc92ea7dd441535a733a6"
+        },
+        {
+          "seriesId": "wage-yoy",
+          "semanticHash": "22284cabca016e5be2a0300381897948cc77c544c93c599bcd40a084dcdb5ffe"
+        }
+      ]
+    },
+    {
+      "groupId": "cpi",
+      "institution": "BLS",
+      "discoveryUrl": "https://www.bls.gov/schedule/2026/09_sched.htm",
+      "series": [
+        {
+          "seriesId": "core-cpi",
+          "semanticHash": "95c6f2ab2729c21ec799211ec37e6b1d15fd940dcf7f2181f53a4870d01c8f63"
+        },
+        {
+          "seriesId": "cpi",
+          "semanticHash": "29010eab4badeeeb717a2dfd93e0a0d1fdb0ff8ffd3cb578d3249a479021ea31"
+        },
+        {
+          "seriesId": "cpi-apparel-mom",
+          "semanticHash": "a36cb9f20e5af232d567994413e432252c18331e3ffe51ca70eaf23cc47e6b2c"
+        },
+        {
+          "seriesId": "cpi-apparel-yoy",
+          "semanticHash": "df6391dccc9ede8709ebcf0152dc6024faa2668e534aa912df36c1e6d75e0c63"
+        },
+        {
+          "seriesId": "cpi-core-goods-mom",
+          "semanticHash": "df0889a57a40bf67f5be498bb0857c4e74fb55378e17354ecb719b230970e2c8"
+        },
+        {
+          "seriesId": "cpi-core-goods-yoy",
+          "semanticHash": "e5dda8730edddde518125736cd62678a076621eeb7503709ea6dc5b34c1ca0a4"
+        },
+        {
+          "seriesId": "cpi-core-mom",
+          "semanticHash": "da1d79140aa25e5b1b8b41f6b6cc9a487f0deb97f638926dc0c8b966ce9db87d"
+        },
+        {
+          "seriesId": "cpi-core-services-mom",
+          "semanticHash": "f79b502932739c82dbfac3f8975c680b0d8481570ce095756de98f13b2704431"
+        },
+        {
+          "seriesId": "cpi-core-services-yoy",
+          "semanticHash": "6f8b9c8fc18715b3542f089e7c50ae0f2c888f04a2548aef73e3ad503fce193d"
+        },
+        {
+          "seriesId": "cpi-electricity-mom",
+          "semanticHash": "b561ff577eac698f3a1a21105edbbcee065e95672747d0035f7616943f6ff567"
+        },
+        {
+          "seriesId": "cpi-electricity-yoy",
+          "semanticHash": "f95d19574781ed45c0ade457ff531c8ea06dba34737ae09fff1bb0d2289efc67"
+        },
+        {
+          "seriesId": "cpi-energy-goods-mom",
+          "semanticHash": "c42ff6a5760bd15c7e4b8e4925349da6365c71a8384a9dd94906749ff398007b"
+        },
+        {
+          "seriesId": "cpi-energy-goods-yoy",
+          "semanticHash": "b895d0d2f64fea6a059a78082df8d320195df829b6594a6236f9b5013a1c2d3e"
+        },
+        {
+          "seriesId": "cpi-energy-mom",
+          "semanticHash": "83422fd4d06aff75c7363d0d11e943f48a961219bf1058c2874411a82826027c"
+        },
+        {
+          "seriesId": "cpi-energy-services-mom",
+          "semanticHash": "a5375b9ebdb0ee7ddab0d70fd5f22027a2984ab40df6211bb99ece6e423c98e4"
+        },
+        {
+          "seriesId": "cpi-energy-services-yoy",
+          "semanticHash": "b600455240e0ba6d929b5de4cbf242bf6aecac66e1b8fa042a91a1626f5c2dc7"
+        },
+        {
+          "seriesId": "cpi-energy-yoy",
+          "semanticHash": "aec26fa20a07db6ebfdf429b6f77a2b1bde327216fc0402b4cc6ebad31685467"
+        },
+        {
+          "seriesId": "cpi-food-away-mom",
+          "semanticHash": "1e3d9466eab1bb477e1b8dff635c2b52d9ed1562aaecbbb4f629977c25022196"
+        },
+        {
+          "seriesId": "cpi-food-away-yoy",
+          "semanticHash": "dcf2ae1472cf16b776aa906411bbb800559789483b431bf0c8718af0912ba142"
+        },
+        {
+          "seriesId": "cpi-food-home-mom",
+          "semanticHash": "8cabdd5a579de1a3db660e1898457b9105896802490aa3262ab3a24f20f0a09b"
+        },
+        {
+          "seriesId": "cpi-food-home-yoy",
+          "semanticHash": "7614b2e7ba3fdb26521fc5e7fc8148d838b7e2a28f7c245518758201e03dd33c"
+        },
+        {
+          "seriesId": "cpi-food-mom",
+          "semanticHash": "1815c7b6563421a5ace26850b1479033f20ea4dcb9d4e00ea5effa1aac5b5f5d"
+        },
+        {
+          "seriesId": "cpi-food-yoy",
+          "semanticHash": "d98b17e5f7bda03b969c603e958d7bf75cdab5aa91c972986c2c0df066abbfaa"
+        },
+        {
+          "seriesId": "cpi-fuel-oil-mom",
+          "semanticHash": "039aac887875b81a07061548f6b3e0d023bdcca31032a852bb31097280eb3a66"
+        },
+        {
+          "seriesId": "cpi-fuel-oil-yoy",
+          "semanticHash": "82a8abd030f913dafd15e18212a526c50e45860a61f7327929bab514c95b516a"
+        },
+        {
+          "seriesId": "cpi-gas-service-mom",
+          "semanticHash": "0b4008fdf0312a53865ed04ac3783f76945e2626c62a07ec894225883293feca"
+        },
+        {
+          "seriesId": "cpi-gas-service-yoy",
+          "semanticHash": "22ee37baed393dca8b6a29a62c5f2772aa90233019b7402fa21077af236b7712"
+        },
+        {
+          "seriesId": "cpi-gasoline-mom",
+          "semanticHash": "28ca488e8481333f9f66775dcd52a9d44b78eece06e8e41c12000645b6d22e62"
+        },
+        {
+          "seriesId": "cpi-gasoline-yoy",
+          "semanticHash": "31aac05e1b0999cc2c2361bc8c901467a34f61d06c878ca6d8305b487bda6929"
+        },
+        {
+          "seriesId": "cpi-headline-mom",
+          "semanticHash": "fdc3309c53e6759aa4a48a2774b47bf61b2531af59525baffcca89d7fff6b988"
+        },
+        {
+          "seriesId": "cpi-medical-goods-mom",
+          "semanticHash": "87d9c0199418753f77fe2ca92550a6e2c12a8a11e18a95aacb11d5e30b24be0a"
+        },
+        {
+          "seriesId": "cpi-medical-goods-yoy",
+          "semanticHash": "feb8c7ddd450b7937f8cbad7a9fac2e0039b9f996b6dcc0b78fa258fca2fbfd2"
+        },
+        {
+          "seriesId": "cpi-medical-services-mom",
+          "semanticHash": "38aa813faab43dfb29c190967c6c98acbaf9d933bafe4f6fecd061f58f1a0a76"
+        },
+        {
+          "seriesId": "cpi-medical-services-yoy",
+          "semanticHash": "68f8f05cb8a97f939ff1a185f0464e964638e0769cc8530f47dd6ca3d705e36a"
+        },
+        {
+          "seriesId": "cpi-new-vehicles-mom",
+          "semanticHash": "e631c2865dc3b615611d7ffc9da96c5efd94490f9915366ca26c8336db60afe1"
+        },
+        {
+          "seriesId": "cpi-new-vehicles-yoy",
+          "semanticHash": "7dfb9b1424fd791e2d1c75e1c0f9819063b6d300270d0de22e9dc11a2f64b70d"
+        },
+        {
+          "seriesId": "cpi-oer-mom",
+          "semanticHash": "bcac68e997d9c05ab8c322b4e112304998809350e14e2b0d00b4eefd077fabdc"
+        },
+        {
+          "seriesId": "cpi-oer-yoy",
+          "semanticHash": "147f68271a735cfb10efa16ffebf703668a61c7390d8ad29a4e1e5d2a5c9dc16"
+        },
+        {
+          "seriesId": "cpi-rent-mom",
+          "semanticHash": "17f47e93390652b601da5deb202fd93a0c2227824ccb537cd7094549b802edc6"
+        },
+        {
+          "seriesId": "cpi-rent-yoy",
+          "semanticHash": "daa444b8441d8d50f9c540d4203b5ce8be7f269b6647b59006efbd01c13e51a8"
+        },
+        {
+          "seriesId": "cpi-sa-yoy",
+          "semanticHash": "65a38214a063231f9d5bed913f5f9b72dd7e66d0bea8966ddb52fa21e22f8b07"
+        },
+        {
+          "seriesId": "cpi-shelter-mom",
+          "semanticHash": "39cdd60a3988df6393d565a56daadf307c638cc653307eee40a94a9e5e9ff8ed"
+        },
+        {
+          "seriesId": "cpi-shelter-yoy",
+          "semanticHash": "8e5e6bc3d9cfb93fc36a132d6e6a57c4bf7eb978b02f12fcf3bca027ae3b1798"
+        },
+        {
+          "seriesId": "cpi-transport-services-mom",
+          "semanticHash": "a941c4b6ea40d3c189a2cc372170c7d1fffd5fab6902c871dbcf63641e103c32"
+        },
+        {
+          "seriesId": "cpi-transport-services-yoy",
+          "semanticHash": "5edd7594277263035a1f12ac3a115bb00196f3d2a282db59123209da77b1bd07"
+        },
+        {
+          "seriesId": "cpi-used-vehicles-mom",
+          "semanticHash": "eb59b592831f76a525451081996e4cd24a09c5c95c39fe0df42a24cede3c3417"
+        },
+        {
+          "seriesId": "cpi-used-vehicles-yoy",
+          "semanticHash": "c55485e7923764f9b39477c192f4f8b33880774665eb00c616a82befeb21590d"
+        }
+      ]
+    },
+    {
+      "groupId": "jolts",
+      "institution": "BLS",
+      "discoveryUrl": "https://www.bls.gov/schedule/2026/09_sched.htm",
+      "series": [
+        {
+          "seriesId": "jolts-hiring-rate",
+          "semanticHash": "321b67484af62ddc19b0cdfd112e96e2ad22a2476c4908746e3f16c43592c76d"
+        },
+        {
+          "seriesId": "jolts-openings-accommodation-food",
+          "semanticHash": "05eb73c2ea99b2b15896ae5352d3e4659563b98919c4852deaa5021cd02990e7"
+        },
+        {
+          "seriesId": "jolts-openings-arts",
+          "semanticHash": "2eb67fa28d4879ba5eba7b192744ca9f05c4040b5da86da340b51f33b9b75c7a"
+        },
+        {
+          "seriesId": "jolts-openings-construction",
+          "semanticHash": "f4c0a7c758d0716bb719413b54f963f373b30b8db9aac9fe4c4eb5150c950851"
+        },
+        {
+          "seriesId": "jolts-openings-education-health",
+          "semanticHash": "60cd1dce4c47b28bc33d9f598afe3e83b2a8d358dc21085450e4a446fd349863"
+        },
+        {
+          "seriesId": "jolts-openings-government",
+          "semanticHash": "3b2adf2118b303644e78e4846750146bafd0416696e6663496d53d9d6fadd800"
+        },
+        {
+          "seriesId": "jolts-openings-health-social",
+          "semanticHash": "b934a7b5ff159883dc6d23d07aeaa98f703dce8fd5f1eaf9c10906b3f1907f80"
+        },
+        {
+          "seriesId": "jolts-openings-leisure",
+          "semanticHash": "c7fee3161cf33225473e68145bb19db7000746a33c704228d0ef58a2708719d7"
+        },
+        {
+          "seriesId": "jolts-openings-manufacturing",
+          "semanticHash": "0f738e8118b7f8989f26815bef7e3616b819b204969ee5fe4c09f47c8e909fce"
+        },
+        {
+          "seriesId": "jolts-openings-private",
+          "semanticHash": "9afe1f07da6d5d20b0199345467ccdb007a72782beebe943d0d1ed155606dcee"
+        },
+        {
+          "seriesId": "jolts-openings-professional",
+          "semanticHash": "e067f1ba6159d42fc528b54f31aba92fdc4f8a4ee437517a9a7a1dfb6be08ba0"
+        },
+        {
+          "seriesId": "jolts-openings-rate",
+          "semanticHash": "be833dbb1f01b2d8f759c775e5656649c363624f6118c159dcda70e3081e49ed"
+        },
+        {
+          "seriesId": "jolts-openings-retail",
+          "semanticHash": "493717cc9e444237ba464c36e10160f60e68c0c691049be490d53dd824c08118"
+        },
+        {
+          "seriesId": "jolts-openings-state-local",
+          "semanticHash": "0ffe2fcaa89627335d85fc343c12a6024b6ccca9f16acd2656b4748dedad0099"
+        },
+        {
+          "seriesId": "jolts-openings-total",
+          "semanticHash": "79af0466c73ce4e1ed34bcbb8235e74d53dd8b07ff7731f2e73db8d001639085"
+        },
+        {
+          "seriesId": "jolts-openings-trade-transport-utilities",
+          "semanticHash": "92526fb159b49b5c78650053bd0cdc4bd3d47710ed146fa881bf1b91f8416b82"
+        }
+      ]
+    },
+    {
+      "groupId": "retail",
+      "institution": "Census",
+      "discoveryUrl": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "series": [
+        {
+          "seriesId": "retail-auto-mom",
+          "semanticHash": "5d3ab4f8d96a496d01847fb35a345b5ee7c6282405efa990f82987b04ffb0c33"
+        },
+        {
+          "seriesId": "retail-auto-yoy",
+          "semanticHash": "f051bd98cb1ae15a539b515ddc4346a35e2f39e955a25c21a8e9e3be1e562f5b"
+        },
+        {
+          "seriesId": "retail-building-mom",
+          "semanticHash": "3d25f89b02e1774ef8602c1d03b2e41242d40e8a86389888a56fd0315ad6e7ad"
+        },
+        {
+          "seriesId": "retail-building-yoy",
+          "semanticHash": "1c20582f4fce265bf7981ae025ed09033d17e30e611c8b14544e9c4c25b55418"
+        },
+        {
+          "seriesId": "retail-clothing-mom",
+          "semanticHash": "e778af0ee7d2c70d687f657fb804a03d2a5cea9289c27d7e9ad71d8d960dcf91"
+        },
+        {
+          "seriesId": "retail-clothing-yoy",
+          "semanticHash": "a7ad44da69d0ae4fc14c57a9d4ea095e918082e0e38454ea89233e703099ac97"
+        },
+        {
+          "seriesId": "retail-electronics-mom",
+          "semanticHash": "d547b403bfab2bbb7aef2cdd0fa3e18a05b3332dd848c40f511442b15a9c5e53"
+        },
+        {
+          "seriesId": "retail-electronics-yoy",
+          "semanticHash": "ba1b05a743a5ffc7d3e80bfed29403674e5ca5d01a944c98e81d8d706c513baa"
+        },
+        {
+          "seriesId": "retail-food-beverage-mom",
+          "semanticHash": "8da5b43578a10999807a07353dd6412589d7cc7ea7756f5702b3b33bf83ddab6"
+        },
+        {
+          "seriesId": "retail-food-beverage-yoy",
+          "semanticHash": "61086b0d6c0d33b22ce92fcc9ca95c8d5f1d36b38c5b3c15944264cd0999f606"
+        },
+        {
+          "seriesId": "retail-food-service-mom",
+          "semanticHash": "71e8172518a61f7dcba723ee92d662ccf13502d8a3c1e27d4f0f3cd9267ecb62"
+        },
+        {
+          "seriesId": "retail-food-service-yoy",
+          "semanticHash": "19af8749b31abe0eb10c40d917294195a2db413508070787ec9086ee66d713a3"
+        },
+        {
+          "seriesId": "retail-furniture-mom",
+          "semanticHash": "47f963c62630427c62a1a91124ff12e61b616bdfa49a9a449a4d85404be9ceab"
+        },
+        {
+          "seriesId": "retail-furniture-yoy",
+          "semanticHash": "7f499b179d07fa15eb5e2ce1987289126dc7da7a2f333288b5c41e05dd7964cd"
+        },
+        {
+          "seriesId": "retail-gasoline-mom",
+          "semanticHash": "6d05ec0498347366e8237876c72d4845045e40b4cda68a19fadf0cad7626a40f"
+        },
+        {
+          "seriesId": "retail-gasoline-yoy",
+          "semanticHash": "c668c00d91427aecff62cdcbe34b895a53880962b9f46ebf1c923265b43216e9"
+        },
+        {
+          "seriesId": "retail-general-mom",
+          "semanticHash": "6a101f1d0f7127909687ea50643583ccb5e5110991e97dba1a08e2d05761813b"
+        },
+        {
+          "seriesId": "retail-general-yoy",
+          "semanticHash": "2293f3305c62f34a866e842bb2449371d0123babc56c36c38bfa611b3930597a"
+        },
+        {
+          "seriesId": "retail-health-mom",
+          "semanticHash": "14cdc23bd4aacf7d761a10ce644512c10d97ee53a58ce22851cf428f95dc1e12"
+        },
+        {
+          "seriesId": "retail-health-yoy",
+          "semanticHash": "7758e164c71aab8b118d746eecc6c7306e56f232d9a5744368569ec5f94138da"
+        },
+        {
+          "seriesId": "retail-misc-mom",
+          "semanticHash": "eee37030cca3f4e908acc0bb58b33c100e5b4e49515df4c3bc96ba4decc9ad0e"
+        },
+        {
+          "seriesId": "retail-misc-yoy",
+          "semanticHash": "4d49b3bb2ce9f68041f6c45d0948397e2e54224c63618622d57348fb00c79ab0"
+        },
+        {
+          "seriesId": "retail-nonstore-mom",
+          "semanticHash": "fbcc8daa16cdab129cf380cbc7b012aedeed95278627bb62ee74975d9d7e8578"
+        },
+        {
+          "seriesId": "retail-nonstore-yoy",
+          "semanticHash": "cc7fb9cba2995a5ae7b9d94441f50b8b36e87d77136a1f72d1dd4e7e10685907"
+        },
+        {
+          "seriesId": "retail-sport-mom",
+          "semanticHash": "1d7823c4cc11028204e9b8e88d0561b914f87f1449180e3bb41eb30d5dad6890"
+        },
+        {
+          "seriesId": "retail-sport-yoy",
+          "semanticHash": "57dc0e457a7223ed7fa4e550704375ab18ceb73a56594f834316a3782afaa788"
+        },
+        {
+          "seriesId": "retail-total-mom",
+          "semanticHash": "0a31adffc573dc0baa9a1f040ec118c7ff892a04e0c138d5b6b6757b6ecdca24"
+        },
+        {
+          "seriesId": "retail-total-yoy",
+          "semanticHash": "c67e231a7fb4fc26ddc99215fdc8125718099585d91316f37873910c2318b67b"
+        }
+      ]
+    },
+    {
+      "groupId": "housing",
+      "institution": "Census",
+      "discoveryUrl": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "series": [
+        {
+          "seriesId": "housing-starts",
+          "semanticHash": "a3316ae26900353222a28d82a463678942766d04bfd6e5073cebe4f597f156fc"
+        },
+        {
+          "seriesId": "housing-starts-mom",
+          "semanticHash": "3b6816bd28dcea78df0d20ce93f45b172b9d4c0e5a6a6159d4576fa1c0679abc"
+        }
+      ]
+    },
+    {
+      "groupId": "durable",
+      "institution": "Census",
+      "discoveryUrl": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "series": [
+        {
+          "seriesId": "durable-ex-transport-yoy",
+          "semanticHash": "0a3264536f648a5257ead7aea7fe7dfe336732f7a593d4086794a80bc8bbf269"
+        },
+        {
+          "seriesId": "durable-nondefense-yoy",
+          "semanticHash": "117b4ad86937a77c434500703ae2583decafd28fe50917ed85b11608a946b28a"
+        },
+        {
+          "seriesId": "durable-orders-mom",
+          "semanticHash": "f67d4735f2f34335ec9d8c376fc39a9320e83e44201da93d84a19ae1122507d3"
+        },
+        {
+          "seriesId": "durable-orders-yoy",
+          "semanticHash": "e63890d58ed1b1e7b1eb8d7f08880364e57f0237f4c78fe57bb348493f6d5ab8"
+        },
+        {
+          "seriesId": "nondefense-shipments-minus-inventory",
+          "semanticHash": "00cdf9aa8055016bf0c35781597f893026717ee96b485aa0a4a4178bf3d5c5a2"
+        }
+      ]
+    },
+    {
+      "groupId": "construction",
+      "institution": "Census",
+      "discoveryUrl": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "series": [
+        {
+          "seriesId": "construction-spending-mom",
+          "semanticHash": "a629572a0c506a27398d40902e2428fdd473402f67f41c1896db8542b0843da9"
+        }
+      ]
+    },
+    {
+      "groupId": "trade",
+      "institution": "Census/BEA",
+      "discoveryUrl": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "series": [
+        {
+          "seriesId": "exports-yoy",
+          "semanticHash": "f1fcd3119b39b1e2fb5a1fe91d8d1be1c5a2d608090987602cdb1c6912b9a016"
+        },
+        {
+          "seriesId": "imports-yoy",
+          "semanticHash": "be330bd50fe24d8546f9fd7c8d2fc2dbe718bf51bb94a4aac6455e51bda771b7"
+        },
+        {
+          "seriesId": "trade-balance",
+          "semanticHash": "22da3541e3bd8e132f65e424a261fb7a943408c388c43e2383c99f75bfd3896e"
+        }
+      ]
+    },
+    {
+      "groupId": "pce-income",
+      "institution": "BEA",
+      "discoveryUrl": "https://www.bea.gov/news/schedule/full",
+      "series": [
+        {
+          "seriesId": "core-pce",
+          "semanticHash": "23fdd8a7d88f0e23e2613f249b615dbebcff800c98ee2c908a98fd7c0f8064c3"
+        },
+        {
+          "seriesId": "nominal-pce-mom",
+          "semanticHash": "cb973c0bf8ae5e7e7310512b309b494ac555b0d12a96132919fe7f9b76df0d63"
+        },
+        {
+          "seriesId": "pce",
+          "semanticHash": "cb10b649a4a5e688a91877531f680ab275cb2b0fd57626c5b398fdad53bd325c"
+        },
+        {
+          "seriesId": "personal-income-mom",
+          "semanticHash": "2b6b22a84ac6163cbc5ca8f4af71ad2566931f8e9a9b9e772b935ea0eacf3e8c"
+        }
+      ]
+    },
+    {
+      "groupId": "industrial",
+      "institution": "Federal Reserve",
+      "discoveryUrl": "https://www.federalreserve.gov/releases/g17/20260918/default.htm",
+      "series": [
+        {
+          "seriesId": "capacity-manufacturing",
+          "semanticHash": "6854628130035b6bb04a254e03408c55eed6a50132fc188f834f96bf8b8bc585"
+        },
+        {
+          "seriesId": "capacity-total",
+          "semanticHash": "e3c0e26fc06f67f53eb1445ec8da97eb83c0c99ab3d58e488df1e95f505554bc"
+        }
+      ]
+    },
+    {
+      "groupId": "chicago-activity",
+      "institution": "Chicago Fed",
+      "discoveryUrl": "https://www.chicagofed.org/research/data/data-release-calendar",
+      "series": [
+        {
+          "seriesId": "chicago-activity",
+          "semanticHash": "9f77e898c1c8779650ea6ff3b6ffaafd8151883219a6d2b8238d1f773ed65ed2"
+        }
+      ]
+    },
+    {
+      "groupId": "ism",
+      "institution": "ISM",
+      "discoveryUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/",
+      "series": [
+        {
+          "seriesId": "ism-manufacturing",
+          "semanticHash": "24595e6948f4af61bf6cbdd462fed48a473de1f3845ab3e180a242ec742d31e8"
+        },
+        {
+          "seriesId": "ism-mfg-backlog",
+          "semanticHash": "14b24502c5ec1377bf5767674d49bbafa73af4a538958a7559fbe1267430618e"
+        },
+        {
+          "seriesId": "ism-mfg-customer-inventory",
+          "semanticHash": "4c4081a7824f790d770dca0855cd48b6a41b77f73205c92aa4458262601c4da4"
+        },
+        {
+          "seriesId": "ism-mfg-deliveries",
+          "semanticHash": "6ff75a63f651385187bafb583e2d79501d1adfe2b375ca80a64f4f0fb3de34c6"
+        },
+        {
+          "seriesId": "ism-mfg-employment",
+          "semanticHash": "bc6768064438ae64badec1bfe4139404e6b99eb4b9590f1f68f833b1501f51b4"
+        },
+        {
+          "seriesId": "ism-mfg-export-orders",
+          "semanticHash": "3bcff38cfa9664027f75421cd0a48d4204e9c72fa3b15a0788f2aaa39c2fb9c3"
+        },
+        {
+          "seriesId": "ism-mfg-imports",
+          "semanticHash": "d00d45983d5705653bbc5e47afd32afc8c78922f71b8ebfec0a6799e3e3bacde"
+        },
+        {
+          "seriesId": "ism-mfg-inventory",
+          "semanticHash": "66fe4ac2962bcfc8eb60afa03a1095ba97491f8cd495f01837267ed85d2d2fb1"
+        },
+        {
+          "seriesId": "ism-mfg-orders",
+          "semanticHash": "423a7a42784d41492d0969499847fe0b5365b0c6c01b3437f6e7725416ae4bfd"
+        },
+        {
+          "seriesId": "ism-mfg-output",
+          "semanticHash": "52209cc91b9e8f6c5384d39f017bed46b8c7f9aa87e13139950594ebc407d3a5"
+        },
+        {
+          "seriesId": "ism-mfg-prices",
+          "semanticHash": "17db423c6d120eeff4ccc75300de7ec7a21d0657e8e7ce8577e8a006755e8a94"
+        },
+        {
+          "seriesId": "ism-services",
+          "semanticHash": "340407d4b29ef9cc621e9eec03131023b6dfa8197eca1f2314b20bed78d6fe1d"
+        },
+        {
+          "seriesId": "ism-services-activity",
+          "semanticHash": "14901bda3bc650cb20deb84c3d96ced57f9873c220a5f34fe88db0bbac87bd21"
+        },
+        {
+          "seriesId": "ism-services-backlog",
+          "semanticHash": "3ac710e8c0623eaba56441e86de915b1f91216513dc9753a1c1edbfaaf851a2b"
+        },
+        {
+          "seriesId": "ism-services-deliveries",
+          "semanticHash": "558eb2395b657296e33302afe7b81b316d2b864efb0509eb6303240224487f80"
+        },
+        {
+          "seriesId": "ism-services-employment",
+          "semanticHash": "6fd3b37a431c93fff8c126118708c09a1e196b158f61b087fd26c8982782c1be"
+        },
+        {
+          "seriesId": "ism-services-export-orders",
+          "semanticHash": "e450985e705435f2675af52e03be87d5a553fff46c9a37ad229231f4b8f1999a"
+        },
+        {
+          "seriesId": "ism-services-imports",
+          "semanticHash": "6f0eecf93aeac82cd8a63718d0b8f0ca942d6e567799cc4b9236cc97ef586d59"
+        },
+        {
+          "seriesId": "ism-services-inventory",
+          "semanticHash": "174bf3b10b0678a32ba911a36f2dbcd6c5b611b79ba3f03ffe2c1acc799c69f9"
+        },
+        {
+          "seriesId": "ism-services-inventory-sentiment",
+          "semanticHash": "ea83a196929725659564e98d3f482336397f8f37b4ab238fc4e4e414f76fe7a7"
+        },
+        {
+          "seriesId": "ism-services-orders",
+          "semanticHash": "616ca57a8de62ba6ff5bb38914c118927224d8db992edc96a35d4d68a5678da0"
+        },
+        {
+          "seriesId": "ism-services-prices",
+          "semanticHash": "160961fe0db44bd2b7da5ff13e4728dda956ecac3fe970eac87592f9c042d304"
+        }
+      ]
+    },
+    {
+      "groupId": "existing-home",
+      "institution": "NAR",
+      "discoveryUrl": "https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales",
+      "series": [
+        {
+          "seriesId": "home-inventory",
+          "semanticHash": "54e5b63992c468e6de1e85c54b9da21aefba975a629acf1f172add300b5bba32"
+        },
+        {
+          "seriesId": "home-months-supply",
+          "semanticHash": "60ec60c9ea44875eef632e85ef7f6978bb882bec3d8f784c81625e298858993f"
+        },
+        {
+          "seriesId": "home-price-median",
+          "semanticHash": "b03abb4c161d096e040825a3e66440eabd400f6e51fa85816199fc80632bd935"
+        },
+        {
+          "seriesId": "home-price-mom",
+          "semanticHash": "75e5790198138864bc211eb46c57510c3d7fb27b139e4de5e9eb3ccb70c639b6"
+        },
+        {
+          "seriesId": "home-price-yoy",
+          "semanticHash": "57564c23ca080612637ee6a1b870c8f455664ac12b4112bf6bfa40d5d943a426"
+        },
+        {
+          "seriesId": "home-sales",
+          "semanticHash": "a25c8a1dbdf010921184c443da97e827d24420d59038ade19b35e07b9caee957"
+        },
+        {
+          "seriesId": "home-sales-condo",
+          "semanticHash": "42749660baf888c20d9bbec18412b5cd90fd27b9a4f9995eef68b9c5bad91f5a"
+        },
+        {
+          "seriesId": "home-sales-mom",
+          "semanticHash": "0211c3e13992a1a74113f9e8aa720ab77d8f69e2783b56f7bbef5cd55089fbec"
+        },
+        {
+          "seriesId": "home-sales-single",
+          "semanticHash": "f8b4ab3dd67e3b8c249ae779a19419433f04b5b7cf281b5d522f030201949c38"
+        },
+        {
+          "seriesId": "home-sales-yoy",
+          "semanticHash": "00373af2f4d7614ae2c0059dcea0262b06a9e40773b8e862483da1604376e074"
+        }
+      ]
+    },
+    {
+      "groupId": "sce",
+      "institution": "New York Fed",
+      "discoveryUrl": "https://www.newyorkfed.org/microeconomics/sce",
+      "series": [
+        {
+          "seriesId": "inflation-expectation-1y",
+          "semanticHash": "a594d4a14cf20c3f953546c6639be75983c8028758e7a2493dccca29847aec49"
+        },
+        {
+          "seriesId": "inflation-expectation-3y",
+          "semanticHash": "e3c3d6506a0442555b26694fc28fd70b96407c2e4247e2c01cdb09b013e3d2b9"
+        },
+        {
+          "seriesId": "inflation-expectation-5y",
+          "semanticHash": "6d11f66b1d2e95d926ae96ac9603430959c3878ac1c6521d24e75953ad370890"
+        }
+      ]
+    },
+    {
+      "groupId": "michigan",
+      "institution": "University of Michigan",
+      "discoveryUrl": "https://www.sca.isr.umich.edu/",
+      "series": [
+        {
+          "seriesId": "michigan-current",
+          "semanticHash": "83d3974b370440f542ab110124584dcf41d84f7d51a2e4a1cab42b8a722b4698"
+        },
+        {
+          "seriesId": "michigan-expectations",
+          "semanticHash": "64881031d17fb20cd91aa3de18d99d0c548d62a36f1401ccee8c8ecc65e13050"
+        },
+        {
+          "seriesId": "michigan-inflation-5y",
+          "semanticHash": "059abc0fab32b797ece866dbab3b82a6df5a36de3d218bd8710fbd0ec635e2e8"
+        },
+        {
+          "seriesId": "michigan-inflation-expected",
+          "semanticHash": "08e063c04571f8098c95c131a58965c5979161d9c8b3512b5f3c658dc38edd17"
+        },
+        {
+          "seriesId": "michigan-sentiment",
+          "semanticHash": "01b4c7434d2c42a8c633e417562a60f7ca17a24bfa2323ec957cb0f3b17f6abb"
+        }
+      ]
+    },
+    {
+      "groupId": "m2",
+      "institution": "Federal Reserve",
+      "discoveryUrl": "https://www.federalreserve.gov/releases/h6/",
+      "series": [
+        {
+          "seriesId": "m2-mom",
+          "semanticHash": "cd3d6ddc4ce20bf064622ed1ff0b4af714a8885db22404c18b38481098514ae3"
+        },
+        {
+          "seriesId": "m2-yoy",
+          "semanticHash": "28d280cd39d94f3731e960f9f3a82905c501a84f0c35ea906da337debcde74af"
+        }
+      ]
+    },
+    {
+      "groupId": "case-shiller",
+      "institution": "S&P Dow Jones Indices",
+      "discoveryUrl": "https://www.spglobal.com/spdji/en/index-family/indicators/sp-corelogic-case-shiller/",
+      "series": [
+        {
+          "seriesId": "case-shiller-20-yoy",
+          "semanticHash": "84ed7098dab94b38233e80a893fc8915a04ea44aa53148cfffae1a51aac8ce86"
+        }
+      ]
+    },
+    {
+      "groupId": "nfib",
+      "institution": "NFIB",
+      "discoveryUrl": "https://www.nfib.com/surveys/small-business-economic-trends/",
+      "series": [
+        {
+          "seriesId": "nfib-optimism",
+          "semanticHash": "d31f4ada41fcac4888d62e3c562f89022e597f8e31216f3938b8afdf7f6e39a0"
+        }
+      ]
+    },
+    {
+      "groupId": "sentix",
+      "institution": "Sentix",
+      "discoveryUrl": "https://www.sentix.de/",
+      "series": [
+        {
+          "seriesId": "sentix-current",
+          "semanticHash": "80765c84e0160ad00543a8486d2d2347821a9fe6e0a36ad55800f76ebc76ec63"
+        },
+        {
+          "seriesId": "sentix-expectations",
+          "semanticHash": "d225822b69889d0f6c0291c38e0d99c24f552740778cc154bad89f52617a968a"
+        },
+        {
+          "seriesId": "sentix-total",
+          "semanticHash": "2dd19290d18825f96f564fd2a3a9be129dae6ba674491224c334e1c7320feff0"
+        }
+      ]
+    },
+    {
+      "groupId": "kansas",
+      "institution": "Kansas City Fed",
+      "discoveryUrl": "https://www.kansascityfed.org/research/kcfsi-archive/",
+      "series": [
+        {
+          "seriesId": "kansas-stress",
+          "semanticHash": "c88dd41607481d363f9a2d0e99caa04e6b6037e608a23a3319d5ac702d8e2580"
+        }
+      ]
+    },
+    {
+      "groupId": "monthly-financial",
+      "institution": "legacy monthly aggregation",
+      "discoveryUrl": "https://www.chicagofed.org/research/data/nfci/current-data",
+      "series": [
+        {
+          "seriesId": "nfci-monthly",
+          "semanticHash": "b080cee6682d110c1276487ea1d1189edcb4ea26e6376981b4020f29b657af7c"
+        },
+        {
+          "seriesId": "stl-stress-monthly",
+          "semanticHash": "067585bb0624bfc460d2b036c7fc9a7b5d789e27c6f9fea8bc13c1d5a8f2ba59"
+        }
+      ]
+    }
+  ]
+}

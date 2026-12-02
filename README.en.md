@@ -87,6 +87,18 @@ Agent prompts for report formatting, English translation and data maintenance ar
 
 ## Local development and validation
 
+### Report automation
+
+The local reporting CLI now supports full-release baselines, deterministic update detection and a Weekly Fact Pack. Historical reports have no authentic body-wide data baseline; use explicit initialization for the first inventory:
+
+```sh
+npm run report:prepare -- --start 2026-09-12 --end 2026-09-29 --initial
+```
+
+Artifacts live in `var/report-runs/<hash>/`; identical inputs reuse the same artifacts without creating data releases. Once a future published report explicitly pins `dataReleaseId` and `dataCutoff`, save its baseline with `npm run report:baseline -- --report YYYY-MM-DD`. Subsequent preparation selects the previous published report automatically. See [REPORT_AUTOMATION.md](REPORT_AUTOMATION.md) for architecture.
+
+Phase two adds `report:research-plan`, `report:research-capture` and `report:research-validate`: export search tasks, fetch explicit public URLs, validate structured evidence, and produce section-specific writing inputs. Searches still require a connected researcher/agent; prompts are versioned separately and failed runs retain their audit artifacts. LLM prose generation and local publication remain unimplemented and publication stays disabled. See [REPORT_RESEARCH.md](REPORT_RESEARCH.md).
+
 Requires Node.js **>= 22.19.0** and Python **>= 3.9**. Install backend dependencies before running the site; see the SQLite section below.
 
 ```sh
@@ -124,3 +136,9 @@ npm run test:api
 `npm run dev` starts FastAPI and Astro. Chart controls prefer the pinned local API in development and fall back to localized static histories. Production uses static histories only. `npm run build` prepares and validates the export automatically. See [DATA_ARCHITECTURE.md](DATA_ARCHITECTURE.md) for API and recovery details. Official clients support FRED, BLS, BEA, NY Fed SOFR and U.S. Treasury yield curves. Run `npm run data:fetch -- --dry-run` to preflight or `--apply` to publish validated snapshots. See [DATA_INGESTION.md](DATA_INGESTION.md) for exact coverage, revision safeguards and prerequisites for activating scheduled GitHub updates.
 
 Public official sources: `npm run data:publications -- --output var/publications-review` checks ISM, NY Fed SCE/GSCPI, Michigan, Cboe, Chicago Fed and Bundesbank independently. Add `--apply` to publish verified updates. Any provider failure makes the run fail while other providers continue. Optional OpenRouter assistance is restricted to evidence selection after ISM parsing fails; see [DATA_INGESTION.md](DATA_INGESTION.md).
+
+Phase 3 adds structured local writing, controlled fact rendering, independent semantic review and immutable response caching. Run `npm run report:write -- --run <data-run> --research <validated-research-run>` with the existing OpenRouter configuration. Drafts stay in `var/`; publication remains disabled. A fully validated research bundle is required. See [REPORT_WRITING.md](REPORT_WRITING.md) for boundaries and recovery.
+
+Phase 4 adds evidence-bound synthesis, report-level review, human approval tied to exact content, and recoverable local publication with automatic baseline registration. Commands: `report:review-plan`, `report:review`, `report:publish`. Initialization and unreviewed reports remain blocked. See [REPORT_PUBLICATION.md](REPORT_PUBLICATION.md).
+
+Monthly release coverage: `report:calendar` prepares the full inventory and a draft calendar manifest; `report:readiness` checks official evidence, missing periods, nulls and cutoffs. Unchanged snapshots do not imply no official releases. Universal writing/publication binding is pending; a durable user-directed hold blocks the historical September 29 report. See [REPORT_READINESS.md](REPORT_READINESS.md) and [REPORT_DATA_PREPARATION.md](REPORT_DATA_PREPARATION.md) for live gaps and boundaries.

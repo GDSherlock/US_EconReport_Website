@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "description": "Reporting semantics only; never an indicator update allowlist. Unknown geography remains a review item.",
+  "usSeries": ["fed-liabilities", "tga", "reverse-repo", "sofr", "ois", "tips-10y", "real-gdp-growth", "ism-manufacturing", "ism-services", "redbook", "weekly-economic-index", "cpi", "core-cpi", "pce", "core-pce", "inflation-expectation-1y", "inflation-expectation-3y", "inflation-expectation-5y", "payroll-change", "unemployment-rate", "wage-yoy", "wage-mom", "initial-claims", "continued-claims", "home-sales", "home-inventory", "home-months-supply", "mortgage-30y", "nfci", "stl-stress", "move", "vix", "dollar-index", "broad-dollar-index", "advanced-dollar-index", "emerging-dollar-index", "sofr-daily-official", "vix-daily-official", "chicago-retail-weekly"],
+  "globalSeries": ["gscpi", "wti-monthly"],
+  "relativeChangeSeries": ["fed-liabilities", "tga", "reverse-repo", "initial-claims", "continued-claims", "home-sales", "home-inventory", "home-sales-single", "home-sales-condo", "home-price-median", "jolts-openings-total", "chicago-retail-weekly"],
+  "nativeCalendarSeries": ["chicago-retail-weekly"],
+  "warnings": {
+    "ois": "Legacy weekly OIS definition/value conflict is unresolved; do not substitute official daily SOFR or infer a policy expectation.",
+    "sofr": "Legacy weekly sampling is not interchangeable with official daily SOFR."
+  }
+}

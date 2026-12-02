@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "modelIndependent": true,
+  "templates": [
+    {
+      "id": "research-fed",
+      "file": "research-fed.md",
+      "version": "1.0.0",
+      "stage": "research",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "research-evidence/v1",
+      "sha256": "067f11b615ad15a3e5055a85ce7c6d1517fa4c54e3c7efa9624ce0460d107078"
+    },
+    {
+      "id": "research-ecb-boj",
+      "file": "research-ecb-boj.md",
+      "version": "1.0.0",
+      "stage": "research",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "research-evidence/v1",
+      "sha256": "3565c1d61ba8bcaafbae5946bd12ae215f87f8d37e328869f7410cc9f66e4fee"
+    },
+    {
+      "id": "research-news",
+      "file": "research-news.md",
+      "version": "1.0.0",
+      "stage": "research",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "research-evidence/v1",
+      "sha256": "bbfcbd2ff7b24d491eef80c93f62ea993de13e83f1e64b6e16b74bde78fc7adf"
+    },
+    {
+      "id": "write-us-data",
+      "file": "write-us-data.md",
+      "version": "1.0.0",
+      "stage": "writing",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "section-claims/v1",
+      "sha256": "9449287ec2dac77509658533ec239f3016feb5dd0fd9c69893a88e052311a37d"
+    },
+    {
+      "id": "write-fed",
+      "file": "write-fed.md",
+      "version": "1.0.0",
+      "stage": "writing",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "section-claims/v1",
+      "sha256": "5807299f139243950ef274d4013bfdcfe10aaf153b3572f42ef2319fafe45dde"
+    },
+    {
+      "id": "write-ecb-boj",
+      "file": "write-ecb-boj.md",
+      "version": "1.0.0",
+      "stage": "writing",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "section-claims/v1",
+      "sha256": "80f122877544aaccffafa262aaf1b8469b02950ef501403d886c4aa66a9fdf93"
+    },
+    {
+      "id": "write-news",
+      "file": "write-news.md",
+      "version": "1.0.0",
+      "stage": "writing",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "section-claims/v1",
+      "sha256": "bf84deca9b02f778812e3a2bcd7d02d4b9e52347bdab62d58fca4407ada2064e"
+    },
+    {
+      "id": "review-writing",
+      "file": "review-writing.md",
+      "version": "1.0.0",
+      "stage": "review",
+      "inputSchema": "reporting-context/v1",
+      "outputSchema": "section-claims/v1",
+      "sha256": "294d30946e75f51502fcbc12daafd0571b2d136295e8dbce8fc1b02ea90b53b5"
+    }
+  ]
+}

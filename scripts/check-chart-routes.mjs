@@ -1,10 +1,17 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import { parseFrontmatter } from 'astro/markdown';
+import { readReports } from '../reporting/storage.mjs';
+import { publishedReports } from '../src/lib/report-utils.mjs';
 import { DATA_ROOT, readRelease, readObject } from '../src/lib/chart-data.mjs';
 const args=process.argv.slice(2);
 const arg=(name,fallback)=>args.includes(name)?args[args.indexOf(name)+1]:fallback;
 const root=path.resolve(arg('--dist','dist'));
+const reportsRoot=path.resolve(arg('--reports-root','src/content/reports'));
+const reports=publishedReports(readReports(reportsRoot));
+assert.ok(reports.length,'No published report to verify');
+const latest=reports[0].data.date;
 const base=arg('--base','/').replace(/\/?$/,'/');
 const topics=['liquidity','rates','growth','inflation','labor','housing','financial-conditions'];
 const read=route=>fs.readFileSync(path.join(root,route,'index.html'),'utf8');
@@ -42,11 +49,24 @@ for(const file of walk(root).filter(f=>f.endsWith('.html'))) {
  }
 }
 // Verify every authored embed instead of a fixed count for one issue.
-for(const date of ['2026-09-11','2026-09-05'])for(const locale of ['zh','en']) {
+for(const report of reports)for(const locale of ['zh','en']) {
+ const date=report.data.date;
  const prefix=locale==='en'?'en/':'';
- const source=fs.readFileSync(`src/content/reports/${prefix}${date}.md`,'utf8');
+ const sourceFile=path.join(reportsRoot,prefix,date+'.md');
+ const routes=[`${prefix}report/${date}`,...date===latest?[prefix]:[]];
+ if(!fs.existsSync(sourceFile)){
+  assert.equal(locale,'en','Missing Chinese report source');
+  for(const route of routes)assert.ok(read(route).includes('class="translation-pending"'),`${route}: missing translation pending notice`);
+  continue;
+ }
+ const source=fs.readFileSync(sourceFile,'utf8');
+ const metadata=parseFrontmatter(source).frontmatter;
+ if(metadata.draft){
+  assert.equal(locale,'en','Published Chinese source cannot be a draft');
+  for(const route of routes)assert.ok(read(route).includes('class="translation-pending"'),`${route}: draft translation requires pending notice`);
+  continue;
+ }
  const expected=[...source.matchAll(/<!-- chart: ([a-z0-9-]+) -->/g)].map(m=>m[1]);
- const routes=[`${prefix}report/${date}`,...date==='2026-09-11'?[prefix]:[]];
  for(const route of routes){
   const html=read(route);
   assert.ok(!html.includes('class="indicator-explanation"'),'Full guides belong on Chart Pages');
@@ -55,11 +75,13 @@ for(const date of ['2026-09-11','2026-09-05'])for(const locale of ['zh','en']) {
   assert.ok(!html.includes('No observations available')&&!html.includes('暂无可用观测'),`${route}: empty chart`);
   const panelCount=(html.match(/class="chart-panel"/g)??[]).length;
   assert.equal((html.match(/class="chart-svg-narrow"/g)??[]).length,panelCount,'Missing narrow SVG');
+  const curve=html.match(/<figure[^>]*data-chart-id="yield-curve"[\s\S]*?<\/figure>/)?.[0];
   if(expected.includes('yield-curve')){
-   const curve=html.match(/<figure[^>]*data-chart-id="yield-curve"[\s\S]*?<\/figure>/)?.[0];
-   assert.ok(curve?.includes(date==='2026-09-11'?'2026-09-10':'2026-09-04'),'Wrong curve date');
-   assert.equal((curve.match(/<tbody>[\s\S]*?<\/tbody>/g)??[]).length,1);
-   assert.equal((curve.match(/<th scope="row">/g)??[]).length,12,'Curve must include all 12 tenors');
+   assert.ok(curve,'Missing declared curve');
+   const selectedPeriod=metadata.charts?.find(c=>c.chartId==='yield-curve')?.selectedPeriod;
+   if(selectedPeriod)assert.ok(curve.includes(selectedPeriod),'Wrong curve date');
+  assert.equal((curve.match(/<tbody>[\s\S]*?<\/tbody>/g)??[]).length,1);
+  assert.equal((curve.match(/<th scope="row">/g)??[]).length,12,'Curve must include all 12 tenors');
   }
  }
 }

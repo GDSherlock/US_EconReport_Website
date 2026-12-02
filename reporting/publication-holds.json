@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "holds": [
+    {
+      "reportDate": "2026-09-29",
+      "reason": "User retained September 29 for historical audit and required unresolved historical gaps to block publication. Official monthly coverage and historical vintages remain incomplete. Resolve and review the evidence before explicitly removing this hold.",
+      "readinessRunId": "3d982f84522cce3738c8aec89059466745d9af53a8f8f0f6e3aa7067e11540b8"
+    }
+  ]
+}
