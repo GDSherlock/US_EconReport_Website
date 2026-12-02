@@ -1,0 +1,70 @@
+name: Guanlan private-data preflight
+on:
+  push:
+    branches: [codex/guanlan-actions-preflight]
+    paths: ['.github/workflows/guanlan-preflight.yml']
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare isolated runner
+        run: |
+          npm ci --no-audit --no-fund
+          python -m venv .venv
+          .venv/bin/pip install -r backend/requirements.txt
+      - name: Test configured providers without publishing or exposing data
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+          BEA_API_KEY: ${{ secrets.BEA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          ASTRO_TELEMETRY_DISABLED: '1'
+        shell: bash
+        run: |
+          umask 077
+          mkdir -p "$RUNNER_TEMP/guanlan"
+          state=0
+          for name in FRED_API_KEY BLS_API_KEY BEA_API_KEY OPENROUTER_API_KEY OPENROUTER_MODEL; do
+            if [ -n "${!name}" ]; then
+              printf '%s: configured\n' "$name"
+            else
+              printf '%s: missing\n' "$name"
+              state=1
+            fi
+          done
+          for p in fred bls bea nyfed treasury; do
+            dir="$RUNNER_TEMP/guanlan/$p"
+            if npm run data:fetch -- --dry-run --providers "$p" --output "$dir" >"$dir.log" 2>&1; then
+              printf '%s: preflight passed\n' "$p"
+            else
+              printf '%s: preflight failed\n' "$p"
+              state=1
+            fi
+          done
+          if [ -n "$OPENROUTER_API_KEY" ]; then
+            if .venv/bin/python - <<'PY'
+          import httpx, os
+          try:
+              r = httpx.get('https://openrouter.ai/api/v1/key', headers={'Authorization':'Bearer '+os.environ['OPENROUTER_API_KEY']}, timeout=15)
+          except httpx.HTTPError:
+              raise SystemExit(1)
+          raise SystemExit(0 if r.status_code == 200 else 1)
+          PY
+            then echo 'OpenRouter: key accepted (no model call)'
+            else echo 'OpenRouter: authentication check failed'; state=1
+            fi
+          fi
+          exit "$state"
