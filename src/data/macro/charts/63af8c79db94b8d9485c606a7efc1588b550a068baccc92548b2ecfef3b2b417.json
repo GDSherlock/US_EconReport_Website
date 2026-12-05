@@ -1,1 +1,0 @@
-{"chartId":"weekly-labor-release","version":1,"title":"非农就业与失业率","topic":"labor","defaultRange":"1y","note":"非农与失业率来自不同调查，分面展示；初值可能修订。","panels":[{"title":"新增非农就业","type":"bar","unit":"万人","seriesIds":["payroll-change"],"derive":null},{"title":"失业率","type":"line","unit":"%","seriesIds":["unemployment-rate"],"derive":null}]}

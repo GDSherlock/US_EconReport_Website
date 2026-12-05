@@ -1,1 +1,0 @@
-{"chartId":"weekly-financial-monthly","version":1,"title":"金融条件与金融压力（月均）","topic":"financial-conditions","defaultRange":"1y","note":"原始周度读数的完整日历月均值；两项指标口径不同，不是实时指标。","panels":[{"title":"金融状况月均","type":"line","unit":"指数","seriesIds":["nfci-monthly"],"derive":null},{"title":"金融压力月均","type":"line","unit":"指数","seriesIds":["stl-stress-monthly"],"derive":null}]}

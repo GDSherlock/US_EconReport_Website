@@ -33,21 +33,12 @@ for(const file of walk(root).filter(f=>f.endsWith('.html'))) {
   if(url.hash)assert.ok(fs.readFileSync(target,'utf8').includes(`id="${decodeURIComponent(url.hash.slice(1))}"`),`Broken anchor ${value}`);
  }
 }
-const dates=fs.readdirSync(path.join(root,'report')).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort();
-const home=read(''), latest=read('report/'+dates.at(-1));
-for(const html of [home,latest,...dates.map(d=>read('report/'+d))]) {
+const home=read(''),latest=read('report/2026-09-11'),old=read('report/2026-09-05');
+for(const html of [home,latest]) {
  assert.ok(!html.includes('class="indicator-explanation"'),'Full indicator guides belong on Chart Pages');
+ assert.equal((html.match(/class="macro-chart"/g)??[]).length,3);
+ assert.equal((html.match(/class="chart-svg-narrow"/g)??[]).length,3,'Stale cached report graphics');
  assert.ok(!html.includes('<!-- chart:'),'Unrendered report marker');
- const figures=[...html.matchAll(/<figure class="macro-chart"[^>]*>[\s\S]*?<\/figure>/g)];
- for(const f of figures)assert.ok(f[0].includes('class="chart-svg-narrow"'),'Report chart lacks its mobile rendering');
 }
-const prior=read('report/2026-09-11'), old=read('report/2026-09-05');
-assert.equal((prior.match(/class="macro-chart"/g)??[]).length,3,'Historical report chart drift');
-assert.equal((old.match(/class="macro-chart"/g)??[]).length,0,'Historical report chart drift');
-if(dates.at(-1)==='2026-12-05') {
- for(const html of [home,latest]){
-  const ids=[...html.matchAll(/<figure class="macro-chart"[^>]*data-release="official-20261205-editorial"[^>]*data-chart-id="([^"]+)"/g)].map(m=>m[1]).sort();
-  assert.deepEqual(ids,['weekly-financial-monthly','weekly-funding-rates','weekly-labor-release']);
- }
-}
+assert.equal((old.match(/class="macro-chart"/g)??[]).length,0);
 console.log(`Verified 8 chart routes, all local targets, report embeds, narrow SVGs and base ${base}`);

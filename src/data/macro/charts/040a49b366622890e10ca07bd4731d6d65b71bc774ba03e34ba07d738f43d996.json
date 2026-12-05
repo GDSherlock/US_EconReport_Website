@@ -1,1 +1,0 @@
-{"chartId":"weekly-tips-curve","version":1,"title":"实际国债收益率","topic":"rates","defaultRange":"1y","note":"美国财政部原始 TIPS 实际收益率，同一日期比对期限。","panels":[{"title":"实际国债收益率","type":"line","unit":"%","seriesIds":["tips-5y","tips-7y","tips-10y","tips-20y","tips-30y"],"derive":null}]}

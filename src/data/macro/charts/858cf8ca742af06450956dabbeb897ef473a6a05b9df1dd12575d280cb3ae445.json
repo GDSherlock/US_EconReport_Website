@@ -1,1 +1,0 @@
-{"chartId":"payroll-trend","version":1,"title":"非农就业短期趋势","topic":"labor","defaultRange":"5y","selectablePanels":false,"note":"来源提供的三个月移动平均用于平滑月度增量，保留来源计算结果。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。","panels":[{"title":"新增非农三个月移动平均","type":"line","unit":"万人","seriesIds":["payroll-change-3m-average"],"derive":null}]}
