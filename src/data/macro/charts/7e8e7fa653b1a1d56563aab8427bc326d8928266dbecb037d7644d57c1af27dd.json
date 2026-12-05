@@ -1,0 +1,1 @@
+{"chartId":"weekly-funding-rates","version":1,"title":"隔夜资金与美债利率","topic":"rates","defaultRange":"1y","note":"采用已核实的官方日度数据；缺失日期不补值，SOFR 和美债序列的最新日不同。","panels":[{"title":"隔夜资金与美债利率","type":"line","unit":"%","seriesIds":["sofr-daily-official","treasury-2y","treasury-10y"],"derive":null}]}

@@ -1,3 +1,4 @@
+import editorialGuides from './december-editorial-guides.json' with {type:'json'};
 // Editorial explanations, independent of immutable observations. References describe
 // economic concepts; they are not the source of the site's Wind/Bloomberg observations.
 const refs={
@@ -239,3 +240,5 @@ for(const [id,ids] of [
  '数值上升表示美元升值、对应外币贬值；下降相反。同一次美元升值，对美元债务人和以美元收款者的影响可能相反，不能统一归为利好或利空。',
  '现货变化不包含利息、远期点或交易成本，不等于投资总回报；双边名义汇率也不等于实际有效汇率。单一驱动因素与汇率的历史关系可能改变，下面的研究线索不是因果结论。',
  {calculation:'本站保留来源的每美元报价。欧元、英镑和澳元的来源序列已是常见反向报价的倒数，不再次取倒数。若需反向报价，需对非零数值取1/x，百分比变化不能简单取负号；本站未额外生成反向系列。',nuances:ids.split(' ').map(id=>({title:fxNotes[id][0],text:fxNotes[id][1]})),references:id==='fx-europe'?[refs.dollar,refs.dk]:[refs.dollar]});
+
+Object.assign(indicatorGuides,editorialGuides.zh);

@@ -1,3 +1,4 @@
+import editorialGuides from './december-editorial-guides.json' with {type:'json'};
 // Independently editable English research copy, keyed by the same stable chart IDs.
 import {indicatorGuides as zh} from './indicator-guides.mjs';
 const coverage={
@@ -322,3 +323,5 @@ export const indicatorGuidesEn=Object.fromEntries(Object.entries(rows).map(([id,
  ...(fxNotes[id]?{nuances:fxNotes[id].map(([title,text])=>({title,text}))}:{}),
  references:(zh[id].references??[]).map(ref=>({...ref,title:refTitles[ref.url]})),
 }]));
+
+Object.assign(indicatorGuidesEn,editorialGuides.en);

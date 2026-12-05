@@ -1,0 +1,588 @@
+{
+  "zh": {
+    "weekly-funding-rates": {
+      "covers": [
+        "sofr-daily-official",
+        "treasury-2y",
+        "treasury-10y"
+      ],
+      "summary": "隔夜回购与不同期限名义国债收益率，日历可能不同。",
+      "definition": "采用已核实的官方日度数据；缺失日期不补值，SOFR 和美债序列的最新日不同。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+        }
+      ]
+    },
+    "weekly-labor-release": {
+      "covers": [
+        "payroll-change",
+        "unemployment-rate"
+      ],
+      "summary": "新增非农和失业率来自不同调查，初值可能修订。",
+      "definition": "非农与失业率来自不同调查，分面展示；初值可能修订。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "weekly-financial-monthly": {
+      "covers": [
+        "nfci-monthly",
+        "stl-stress-monthly"
+      ],
+      "summary": "完整日历月的周度读数算术平均，不是独立官方月度发布。",
+      "definition": "原始周度读数的完整日历月均值；两项指标口径不同，不是实时指标。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://fred.stlouisfed.org/series/STLFSI4"
+        }
+      ]
+    },
+    "labor-participation": {
+      "covers": [
+        "participation-rate",
+        "employment-population-ratio"
+      ],
+      "summary": "劳动参与率和就业人口比来自住户调查，均以非机构平民人口为分母。",
+      "definition": "家庭调查中的劳动力供给与就业覆盖；参与率与就业人口比的分母相同，但分子不同。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "labor-underutilization": {
+      "covers": [
+        "unemployment-white",
+        "unemployment-black",
+        "unemployment-hispanic",
+        "unemployment-asian",
+        "unemployment-u1",
+        "unemployment-u2",
+        "unemployment-rate",
+        "unemployment-u4",
+        "unemployment-u5",
+        "unemployment-u6"
+      ],
+      "summary": "各口径覆盖不同的失业或劳动力利用不足人群，不可混用。",
+      "definition": "U1至U6及族群失业率保留各自定义，不将不同分母或范围的比例相加。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "industry-payrolls": {
+      "covers": [
+        "payroll-mining",
+        "payroll-construction",
+        "payroll-manufacturing",
+        "payroll-durable",
+        "payroll-nondurable",
+        "payroll-wholesale",
+        "payroll-retail",
+        "payroll-transport",
+        "payroll-utilities",
+        "payroll-information",
+        "payroll-finance",
+        "payroll-professional",
+        "payroll-temporary",
+        "payroll-education-health",
+        "payroll-health-social",
+        "payroll-leisure",
+        "payroll-other",
+        "payroll-government"
+      ],
+      "summary": "行业新增就业为季调后的月度岗位变化；上级行业与细分行业不可相加。",
+      "definition": "机构调查的月度就业增量；行业含上下级分类，不将所有分项直接加总。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "industry-wages-mom": {
+      "covers": [
+        "wage-goods-mom",
+        "wage-mining-mom",
+        "wage-construction-mom",
+        "wage-manufacturing-mom",
+        "wage-durable-mom",
+        "wage-nondurable-mom",
+        "wage-services-mom",
+        "wage-trade-transport-utilities-mom",
+        "wage-wholesale-mom",
+        "wage-retail-mom",
+        "wage-transport-mom",
+        "wage-utilities-mom",
+        "wage-information-mom",
+        "wage-finance-mom",
+        "wage-professional-mom",
+        "wage-education-health-mom",
+        "wage-leisure-mom",
+        "wage-other-mom"
+      ],
+      "summary": "按行业列示平均时薪环比变化；行业构成会影响平均值。",
+      "definition": "平均时薪增速，不是工资水平；行业结构变化也会影响平均工资。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "industry-wages-yoy": {
+      "covers": [
+        "wage-goods-yoy",
+        "wage-mining-yoy",
+        "wage-construction-yoy",
+        "wage-manufacturing-yoy",
+        "wage-durable-yoy",
+        "wage-nondurable-yoy",
+        "wage-services-yoy",
+        "wage-trade-transport-utilities-yoy",
+        "wage-wholesale-yoy",
+        "wage-retail-yoy",
+        "wage-transport-yoy",
+        "wage-utilities-yoy",
+        "wage-information-yoy",
+        "wage-finance-yoy",
+        "wage-professional-yoy",
+        "wage-education-health-yoy",
+        "wage-leisure-yoy",
+        "wage-other-yoy"
+      ],
+      "summary": "按行业列示平均时薪同比变化，不能当作同一工人的加薪率。",
+      "definition": "平均时薪增速，不是工资水平；行业结构变化也会影响平均工资。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "jolts-openings": {
+      "covers": [
+        "jolts-openings-total",
+        "jolts-openings-private",
+        "jolts-openings-construction",
+        "jolts-openings-manufacturing",
+        "jolts-openings-trade-transport-utilities",
+        "jolts-openings-retail",
+        "jolts-openings-professional",
+        "jolts-openings-education-health",
+        "jolts-openings-health-social",
+        "jolts-openings-leisure",
+        "jolts-openings-arts",
+        "jolts-openings-accommodation-food",
+        "jolts-openings-government",
+        "jolts-openings-state-local"
+      ],
+      "summary": "职位空缺是招聘需求，不是已录用人数；上级行业与细分行业不可相加。",
+      "definition": "职位空缺总量和行业分项反映未填补职位需求，不能替代实际招聘。 行业区块缺失2017年部分月份，私人总量采用完整的重复区块。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://www.bls.gov/jlt/"
+        }
+      ]
+    },
+    "jolts-rates": {
+      "covers": [
+        "jolts-openings-rate",
+        "jolts-hiring-rate"
+      ],
+      "summary": "区分职位空缺率与招聘率；分母口径不同。",
+      "definition": "对照岗位需求与招聘流量；职位空缺率和雇佣率的统计定义不同。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://www.bls.gov/jlt/"
+        }
+      ]
+    },
+    "payroll-trend": {
+      "covers": [
+        "payroll-change-3m-average"
+      ],
+      "summary": "三个月平均平滑月度噪声，也可能掩盖最新转折。",
+      "definition": "来源提供的三个月移动平均用于平滑月度增量，保留来源计算结果。 保留来源频率、季调和缺失值；不补零，不前向填充。历史修订另建版本。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "weekly-construction-spending": {
+      "covers": [
+        "construction-spending-mom"
+      ],
+      "summary": "总营建支出季调折年值的环比变化，不等同实际产出。",
+      "definition": "营建支出环比采用季调口径；初值可能修订。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://www.census.gov/construction/c30/current/"
+        }
+      ]
+    },
+    "weekly-tips-curve": {
+      "covers": [
+        "tips-5y",
+        "tips-7y",
+        "tips-10y",
+        "tips-20y",
+        "tips-30y"
+      ],
+      "summary": "按同一交易日期比较不同期限的实际收益率。",
+      "definition": "美国财政部原始 TIPS 实际收益率，同一日期比对期限。",
+      "purpose": "交叉核对正文中的数据判断。",
+      "reading": "先核对统计期、单位和季调口径，再比较同一序列。",
+      "limits": "缺失值不补；初值可能修订。",
+      "references": [
+        {
+          "title": "官方统计口径",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+        }
+      ]
+    }
+  },
+  "en": {
+    "weekly-funding-rates": {
+      "covers": [
+        "sofr-daily-official",
+        "treasury-2y",
+        "treasury-10y"
+      ],
+      "summary": "Secured overnight repo and nominal Treasury yields may follow different calendars.",
+      "definition": "Secured overnight repo and nominal Treasury yields may follow different calendars.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+        }
+      ]
+    },
+    "weekly-labor-release": {
+      "covers": [
+        "payroll-change",
+        "unemployment-rate"
+      ],
+      "summary": "Payrolls and unemployment come from different surveys. Preliminary observations may be revised.",
+      "definition": "Payrolls and unemployment come from different surveys. Preliminary observations may be revised.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "weekly-financial-monthly": {
+      "covers": [
+        "nfci-monthly",
+        "stl-stress-monthly"
+      ],
+      "summary": "Arithmetic means of weekly readings in full calendar months; not separate official monthly releases.",
+      "definition": "Arithmetic means of weekly readings in full calendar months; not separate official monthly releases.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://fred.stlouisfed.org/series/STLFSI4"
+        }
+      ]
+    },
+    "labor-participation": {
+      "covers": [
+        "participation-rate",
+        "employment-population-ratio"
+      ],
+      "summary": "Participation and the employment-population ratio both use the civilian noninstitutional population.",
+      "definition": "Participation and the employment-population ratio both use the civilian noninstitutional population.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "labor-underutilization": {
+      "covers": [
+        "unemployment-white",
+        "unemployment-black",
+        "unemployment-hispanic",
+        "unemployment-asian",
+        "unemployment-u1",
+        "unemployment-u2",
+        "unemployment-rate",
+        "unemployment-u4",
+        "unemployment-u5",
+        "unemployment-u6"
+      ],
+      "summary": "Alternative labor underutilization rates cover different populations and are not interchangeable.",
+      "definition": "Alternative labor underutilization rates cover different populations and are not interchangeable.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "industry-payrolls": {
+      "covers": [
+        "payroll-mining",
+        "payroll-construction",
+        "payroll-manufacturing",
+        "payroll-durable",
+        "payroll-nondurable",
+        "payroll-wholesale",
+        "payroll-retail",
+        "payroll-transport",
+        "payroll-utilities",
+        "payroll-information",
+        "payroll-finance",
+        "payroll-professional",
+        "payroll-temporary",
+        "payroll-education-health",
+        "payroll-health-social",
+        "payroll-leisure",
+        "payroll-other",
+        "payroll-government"
+      ],
+      "summary": "Seasonally adjusted monthly changes in industry jobs; broad industries and their subindustries overlap.",
+      "definition": "Seasonally adjusted monthly changes in industry jobs; broad industries and their subindustries overlap.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "industry-wages-mom": {
+      "covers": [
+        "wage-goods-mom",
+        "wage-mining-mom",
+        "wage-construction-mom",
+        "wage-manufacturing-mom",
+        "wage-durable-mom",
+        "wage-nondurable-mom",
+        "wage-services-mom",
+        "wage-trade-transport-utilities-mom",
+        "wage-wholesale-mom",
+        "wage-retail-mom",
+        "wage-transport-mom",
+        "wage-utilities-mom",
+        "wage-information-mom",
+        "wage-finance-mom",
+        "wage-professional-mom",
+        "wage-education-health-mom",
+        "wage-leisure-mom",
+        "wage-other-mom"
+      ],
+      "summary": "Monthly changes in average hourly earnings by industry; composition can affect the averages.",
+      "definition": "Monthly changes in average hourly earnings by industry; composition can affect the averages.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "industry-wages-yoy": {
+      "covers": [
+        "wage-goods-yoy",
+        "wage-mining-yoy",
+        "wage-construction-yoy",
+        "wage-manufacturing-yoy",
+        "wage-durable-yoy",
+        "wage-nondurable-yoy",
+        "wage-services-yoy",
+        "wage-trade-transport-utilities-yoy",
+        "wage-wholesale-yoy",
+        "wage-retail-yoy",
+        "wage-transport-yoy",
+        "wage-utilities-yoy",
+        "wage-information-yoy",
+        "wage-finance-yoy",
+        "wage-professional-yoy",
+        "wage-education-health-yoy",
+        "wage-leisure-yoy",
+        "wage-other-yoy"
+      ],
+      "summary": "Annual changes in average hourly earnings by industry, not individual wage growth.",
+      "definition": "Annual changes in average hourly earnings by industry, not individual wage growth.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "jolts-openings": {
+      "covers": [
+        "jolts-openings-total",
+        "jolts-openings-private",
+        "jolts-openings-construction",
+        "jolts-openings-manufacturing",
+        "jolts-openings-trade-transport-utilities",
+        "jolts-openings-retail",
+        "jolts-openings-professional",
+        "jolts-openings-education-health",
+        "jolts-openings-health-social",
+        "jolts-openings-leisure",
+        "jolts-openings-arts",
+        "jolts-openings-accommodation-food",
+        "jolts-openings-government",
+        "jolts-openings-state-local"
+      ],
+      "summary": "Job openings reflect unmet demand, not completed hires. Broad industries and subindustries overlap.",
+      "definition": "Job openings reflect unmet demand, not completed hires. Broad industries and subindustries overlap.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://www.bls.gov/jlt/"
+        }
+      ]
+    },
+    "jolts-rates": {
+      "covers": [
+        "jolts-openings-rate",
+        "jolts-hiring-rate"
+      ],
+      "summary": "Distinguish openings rates from hires rates; they use different denominators.",
+      "definition": "Distinguish openings rates from hires rates; they use different denominators.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://www.bls.gov/jlt/"
+        }
+      ]
+    },
+    "payroll-trend": {
+      "covers": [
+        "payroll-change-3m-average"
+      ],
+      "summary": "The three-month average smooths noise but may obscure recent turning points.",
+      "definition": "The three-month average smooths noise but may obscure recent turning points.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://www.bls.gov/bls/empsitquickguide.htm"
+        }
+      ]
+    },
+    "weekly-construction-spending": {
+      "covers": [
+        "construction-spending-mom"
+      ],
+      "summary": "Seasonally adjusted change in the annual-rate estimate of total construction spending; not real output.",
+      "definition": "Seasonally adjusted change in the annual-rate estimate of total construction spending; not real output.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://www.census.gov/construction/c30/current/"
+        }
+      ]
+    },
+    "weekly-tips-curve": {
+      "covers": [
+        "tips-5y",
+        "tips-7y",
+        "tips-10y",
+        "tips-20y",
+        "tips-30y"
+      ],
+      "summary": "Inflation-indexed Treasury yields at different maturities on matching dates.",
+      "definition": "Inflation-indexed Treasury yields at different maturities on matching dates.",
+      "purpose": "Cross-check the report against the source observations.",
+      "reading": "Match period, units and seasonal adjustment before comparing observations.",
+      "limits": "Missing points are not imputed. Preliminary observations may be revised.",
+      "references": [
+        {
+          "title": "Official methodology",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+        }
+      ]
+    }
+  }
+}

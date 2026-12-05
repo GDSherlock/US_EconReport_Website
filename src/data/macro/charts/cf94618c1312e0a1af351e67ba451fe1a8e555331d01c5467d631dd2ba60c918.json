@@ -1,0 +1,1 @@
+{"chartId":"weekly-construction-spending","version":1,"title":"营建支出月度变化","topic":"housing","defaultRange":"1y","note":"营建支出环比采用季调口径；初值可能修订。","panels":[{"title":"营建支出月度变化","type":"line","unit":"%","seriesIds":["construction-spending-mom"],"derive":null}]}
