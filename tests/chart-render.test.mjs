@@ -47,3 +47,11 @@ test('FX axes retain enough decimals to distinguish nearby exchange rates',()=>{
  const axis=html.match(/class="chart-axis">([\s\S]*?)<\/g>/)[1];
  assert.ok(axis.includes('0.861'));
 });
+test('December 5 charts show the update date without internal edition wording in either locale',()=>{
+ const resolved={releaseId:'supplement-20261205-20261208',sourceEdition:'2026-12-05 supplemental research; underlying cutoff independently checked',importedAt:'2026-12-08T05:14:48.408Z',definition:{chartId:'test',title:'Test',defaultRange:'all'},panels:[panel],sources:[],metadata:[]};
+ for(const locale of ['zh','en']) for(const mode of ['page','report']){
+  const html=renderChartFigure(resolved,{mode,locale});
+  assert.match(html,/(Data updated: |数据更新日期：)2026-12-08/);
+  assert.doesNotMatch(html,/supplemental research|underlying cutoff/);
+ }
+});

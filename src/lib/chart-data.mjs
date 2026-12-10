@@ -112,5 +112,5 @@ export function resolveChart(root=DATA_ROOT, releaseId, chartId) {
  });
  const sources=[...new Map(Object.values(all).flatMap(s=>Object.values(s.sources)).map(s=>[JSON.stringify(s),s])).values()];
  const metadata=Object.values(all).map(({seriesId,name,unit,frequency,adjustment,measure})=>({seriesId,name,unit,frequency,adjustment,measure}));
- return {releaseId:release.releaseId,sourceEdition:release.sourceEdition,definition,panels,sources,metadata};
+ return {releaseId:release.releaseId,sourceEdition:release.sourceEdition,importedAt:release.importedAt,definition,panels,sources,metadata};
 }

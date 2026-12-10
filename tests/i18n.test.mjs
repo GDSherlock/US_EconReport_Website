@@ -35,7 +35,7 @@ test('all charts have complete English explanations and translated labels withou
   const html=renderChartFigure(original,{locale:'en'});
   const visible=html.replace(/<script[\s\S]*?<\/script>/g,'').replace(/<[^>]*>/g,'');
   assert.ok(!/[\u3400-\u9fff]/u.test(visible),id+' contains untranslated chart text');
-  assert.ok(html.includes('Data updated: '+original.sourceEdition));
+  assert.ok(html.includes('Data updated: '+(r.releaseId==='supplement-20261205-20261208'?r.importedAt.slice(0,10):original.sourceEdition)));
   assert.ok(renderPanels(translated,{locale:'en',range:'1y',width:320}).includes('View data table'));
  }
 });

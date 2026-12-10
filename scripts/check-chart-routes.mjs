@@ -33,11 +33,13 @@ for(const file of walk(root).filter(f=>f.endsWith('.html'))) {
   if(url.hash)assert.ok(fs.readFileSync(target,'utf8').includes(`id="${decodeURIComponent(url.hash.slice(1))}"`),`Broken anchor ${value}`);
  }
 }
-const home=read(''),latest=read('report/2026-09-11'),old=read('report/2026-09-05');
-for(const html of [home,latest]) {
+const currentDate=fs.readdirSync(path.join(root,'report')).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort().at(-1);
+const old=read('report/2026-09-05');
+for(const html of ['', 'en/', 'report/'+currentDate, 'en/report/'+currentDate, 'report/2026-09-11', 'en/report/2026-09-11'].map(read)) {
  assert.ok(!html.includes('class="indicator-explanation"'),'Full indicator guides belong on Chart Pages');
  assert.equal((html.match(/class="macro-chart"/g)??[]).length,3);
- assert.equal((html.match(/class="chart-svg-narrow"/g)??[]).length,3,'Stale cached report graphics');
+ const figures=[...html.matchAll(/<figure[^>]*class="macro-chart"[\s\S]*?<\/figure>/g)];
+ assert.ok(figures.every(([figure])=>figure.includes('class="chart-svg-narrow"')),'A chart lacks narrow-screen graphics');
  assert.ok(!html.includes('<!-- chart:'),'Unrendered report marker');
 }
 assert.equal((old.match(/class="macro-chart"/g)??[]).length,0);
