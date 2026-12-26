@@ -35,9 +35,13 @@ for(const file of walk(root).filter(f=>f.endsWith('.html'))) {
 }
 const currentDate=fs.readdirSync(path.join(root,'report')).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort().at(-1);
 const old=read('report/2026-09-05');
-for(const html of ['', 'en/', 'report/'+currentDate, 'en/report/'+currentDate, 'report/2026-09-11', 'en/report/2026-09-11'].map(read)) {
+for(const [route,locale,date] of [['','zh',currentDate],['en/','en',currentDate],['report/'+currentDate,'zh',currentDate],['en/report/'+currentDate,'en',currentDate],['report/2026-09-11','zh','2026-09-11'],['en/report/2026-09-11','en','2026-09-11']]) {
+ const html=read(route);
+ const markdown=fs.readFileSync(path.join('src/content/reports',locale==='en'?'en':'',date+'.md'),'utf8');
+ const expected=[...markdown.matchAll(/<!-- chart: ([a-z0-9-]+) -->/g)].map(m=>m[1]);
  assert.ok(!html.includes('class="indicator-explanation"'),'Full indicator guides belong on Chart Pages');
- assert.equal((html.match(/class="macro-chart"/g)??[]).length,3);
+ assert.equal((html.match(/class="macro-chart"/g)??[]).length,expected.length);
+ for(const id of expected) assert.ok(html.includes(`data-chart-id="${id}"`),`Missing expected report chart ${id}`);
  const figures=[...html.matchAll(/<figure[^>]*class="macro-chart"[\s\S]*?<\/figure>/g)];
  assert.ok(figures.every(([figure])=>figure.includes('class="chart-svg-narrow"')),'A chart lacks narrow-screen graphics');
  assert.ok(!html.includes('<!-- chart:'),'Unrendered report marker');

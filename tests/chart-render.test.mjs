@@ -55,3 +55,12 @@ test('December 5 charts show the update date without internal edition wording in
   assert.doesNotMatch(html,/supplemental research|underlying cutoff/);
  }
 });
+test('December 26 public chart date and attribution do not leak staging metadata',()=>{
+ const resolved={releaseId:'official-20261226-private-v2',sourceEdition:'private staging only cutoff',importedAt:'2026-12-26T01:11:00Z',definition:{chartId:'test',title:'Test',defaultRange:'all'},panels:[panel],sources:[{label:'美国数据库20260911.xlsx',locator:'private detail'},{label:'U.S. Department of Labor',locator:'internal record'}],metadata:[]};
+ for(const locale of ['zh','en']) for(const mode of ['page','report']){
+  const html=renderChartFigure(resolved,{mode,locale});
+  assert.match(html,/(Data updated: |数据更新日期：)2026-12-26/);
+  assert.match(html,/U\.S\. Department of Labor/);
+  assert.doesNotMatch(html,/private staging only|private detail|internal record|\.xlsx/);
+ }
+});

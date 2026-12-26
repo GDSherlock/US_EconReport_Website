@@ -1,0 +1,1 @@
+{"chartId":"new-home-sales","version":1,"title":"美国新屋销售","topic":"housing","defaultRange":"5y","panels":[{"type":"line","title":"新建独栋住宅销量（季调年率）","unit":"千套","seriesIds":["new-home-sales-saar"],"derive":null}]}

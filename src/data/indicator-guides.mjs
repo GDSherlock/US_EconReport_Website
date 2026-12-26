@@ -29,6 +29,7 @@ const liquidity='fed-liabilities tga reverse-repo';
 const tenors='treasury-1m treasury-2m treasury-3m treasury-6m treasury-1y treasury-2y treasury-3y treasury-5y treasury-7y treasury-10y treasury-20y treasury-30y';
 
 export const indicatorGuides={
+ 'new-home-sales':g('new-home-sales-saar','新屋成交量衡量购房者对新建独栋住宅的需求。','美国人口普查局与HUD发布的新建独栋住宅销售，季调年率，千套。','结合按揭利率、住宅开工及住宅投资理解需求与供给。','观察多月趋势及同比；环比波动可能较大。','初值会修订，抽样误差较大；不同于成屋成交。2027年1月起调查样本调整。',{references:[{title:'Census：新屋销售',url:'https://www.census.gov/construction/nrs/'}]}),
  'net-liquidity':g(liquidity,
   '把央行负债、财政现金与逆回购合在一起观察，但不把它当成流入股市的资金量。',
   '本站构造的金融流动性代理量，从美联储负债规模中扣除财政部一般账户（TGA）和来源中的逆回购余额。它不是官方货币总量或银行准备金指标。',

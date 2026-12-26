@@ -1,5 +1,9 @@
 // Display-only translations. Never alter the immutable data objects or numeric units.
-const pairs=`金融流动性规模|Financial liquidity
+const pairs=`美国新屋销售|U.S. new-home sales
+新建独栋住宅销量（季调年率）|New single-family homes sold (SAAR)
+千套|Thousands of homes
+美国新建独栋住宅销售季调年率（SAAR）|US new single-family homes sold, seasonally adjusted annual rate (SAAR)
+金融流动性规模|Financial liquidity
 按工作簿口径：美联储负债 − TGA − 逆回购。该口径是研究用代理指标。|Federal Reserve liabilities minus TGA and reverse repos; a research proxy.
 金融流动性|Financial liquidity
 美联储负债|Federal Reserve liabilities

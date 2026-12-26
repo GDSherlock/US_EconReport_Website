@@ -1,6 +1,7 @@
 // Independently editable English research copy, keyed by the same stable chart IDs.
 import {indicatorGuides as zh} from './indicator-guides.mjs';
 const coverage={
+ "new-home-sales":["new-home-sales-saar"],
   "net-liquidity": [
     "fed-liabilities",
     "tga",
@@ -136,6 +137,7 @@ const coverage={
   ]
 };
 const rows={
+ 'new-home-sales':['New-home sales gauge demand for newly built single-family homes.','US Census Bureau and HUD sales of new single-family houses, thousands at a seasonally adjusted annual rate.','Compare with mortgage rates, starts and residential investment.','Use multi-month trends and year-on-year changes; monthly estimates can be volatile.','Preliminary estimates may be revised and have sampling error; this is not existing-home sales. The survey sample changes from January 2027.'],
  'net-liquidity':[
  'Trace balance-sheet and Treasury cash flows without treating the result as money flowing into equities.',
  'A site-constructed liquidity proxy: Federal Reserve liabilities less the Treasury General Account (TGA) and source reverse repo balances. It is neither an official monetary aggregate nor bank reserves.',

@@ -8,5 +8,9 @@ const data=resolveChart(DATA_ROOT,releaseId,chartId);
 ---
 <div class="chart-entry">
  <Fragment set:html={renderChartFigure(data,{locale,mode:'page',instanceId:chartId})} />
+ {chartId === 'inflation-expectations' && <aside class="chart-source" aria-label={locale === 'en' ? 'Data attribution' : '数据来源'}>
+  <p>Source: Survey of Consumer Expectations, New York Fed.</p>
+  <p>Source: Survey of Consumer Expectations, © 2013-2026 Federal Reserve Bank of New York (FRBNY). The SCE data are available without charge at <a href="https://www.newyorkfed.org/microeconomics/sce">https://www.newyorkfed.org/microeconomics/sce</a> and may be used subject to license terms posted there. FRBNY disclaims any responsibility for this analysis and interpretation of Survey of Consumer Expectations data.</p>
+ </aside>}
  <IndicatorExplanation locale={locale} chart={data.definition} />
 </div>
